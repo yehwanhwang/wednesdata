@@ -8,6 +8,7 @@ claude.ai 'Wednesdata' 프로젝트에서 Claude가 작업할 때 읽는 규칙 
 | [charts.md](charts.md) | 리드 차트를 별도 제작·재가공하거나 본문 보조 차트를 그릴 때 |
 | [derivatives.md](derivatives.md) | 노트, 링크드인, 인스타그램 이미지 게시물, 커뮤니티 공유, 데이터 카탈로그(리드 차트 데이터셋 엑셀) |
 | [motion.md](motion.md) | 인스타그램 릴스(움직이는 차트·흐르는 차트) |
+| [drive.md](drive.md) | Drive에 파일을 두거나 옮길 때, 발행 뒤 정리(폴더 번호·log 시트) |
 | [scan.md](scan.md) | 소재 스캔과 공모·지원 기회. 목요일 예약 작업의 지시문에도 같은 규칙이 있어 함께 고칩니다 |
 | [examples/](examples/) | 표준 구조의 완성 예시(11/4호)와 링크드인 게시물 예시(10/14호) |
 | [checker/](checker/) | 하우스 스타일 체커(wednesdata-house-style) v12 원본. 설치된 스킬을 갱신할 때 이 SKILL.md를 씁니다 |

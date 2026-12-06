@@ -237,11 +237,12 @@
     var card = el('div', 'wp-card');
     card.appendChild(el('p', 'wp-card-eyebrow', '또래 100명 · ' + who()));
     var head = el('p', 'wp-card-head');
+    // A group that rounds to 0 of 100 still has people in it (55~59세 여자, 미혼·생각 있음 is 0.5%)
     head.appendChild(document.createTextNode('100명 가운데 '));
-    head.appendChild(el('strong', '', m.mine + '명'));
-    head.appendChild(document.createTextNode('이'));
+    head.appendChild(el('strong', '', m.mine ? m.mine + '명' : '1명'));
+    head.appendChild(document.createTextNode(m.mine ? '이' : '이 안 되는'));
     head.appendChild(el('br'));
-    head.appendChild(document.createTextNode('나와 같은 자리에 있습니다'));
+    head.appendChild(document.createTextNode(m.mine ? '나와 같은 자리에 있습니다' : '드문 자리에 있습니다'));
     card.appendChild(head);
     card.appendChild(grid(m.counts.map(function (c) { return [c[0], c[1]]; }), true));
     var rows = el('ul', 'wp-card-rows');
@@ -313,10 +314,11 @@
     var first = '100명 가운데 ';
     x.fillText(first, pad, 232);
     var w1 = x.measureText(first).width;
-    x.fillStyle = C.accent; x.fillText(m.mine + '명', pad + w1, 232);
-    var w2 = x.measureText(m.mine + '명').width;
-    x.fillStyle = C.text; x.fillText('이', pad + w1 + w2, 232);
-    x.fillText('나와 같은 자리에 있습니다', pad, 316);
+    var count = m.mine ? m.mine + '명' : '1명';
+    x.fillStyle = C.accent; x.fillText(count, pad + w1, 232);
+    var w2 = x.measureText(count).width;
+    x.fillStyle = C.text; x.fillText(m.mine ? '이' : '이 안 되는', pad + w1 + w2, 232);
+    x.fillText(m.mine ? '나와 같은 자리에 있습니다' : '드문 자리에 있습니다', pad, 316);
     // grid: 10 x 10, row by row, centred
     var colours = [];
     m.counts.forEach(function (c) { for (var i = 0; i < c[0]; i++) colours.push(c[1]); });

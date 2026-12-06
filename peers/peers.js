@@ -260,7 +260,8 @@
     var actions = el('div', 'wp-actions');
     var done = el('p', 'wp-done');
     done.setAttribute('aria-live', 'polite');
-    actions.appendChild(button('이미지로 저장', 'wp-btn-accent', function () { save(m, done); }));
+    var shot = el('div', 'wp-shot');
+    actions.appendChild(button('이미지로 저장', 'wp-btn-accent', function () { save(m, done, shot); }));
     actions.appendChild(button('링크 복사', 'wp-btn-line', function () { copy(done); }));
 
     var more = el('div', 'wp-more');
@@ -281,7 +282,7 @@
     src.appendChild(document.createTextNode('숫자는 ' + SOURCE + '(2025년 11월 1일 기준)에서 가져왔습니다. 미혼은 한 번도 결혼하지 않은 사람이고, 결혼할 생각은 19세 이상 미혼에게 계획이나 의향이 있는지 물은 값입니다. 100명으로 옮기며 반올림했습니다. '));
     src.appendChild(d);
 
-    show([card, actions, done, more, sub, again, src]);
+    show([card, actions, done, shot, more, sub, again, src]);
     if (form) { form.hidden = false; sub.appendChild(form); }
   }
 
@@ -295,8 +296,9 @@
   }
 
   // The result card as a 1080 x 1350 PNG, drawn on a canvas (no library). Shared through the share sheet where the
-  // browser can share files, otherwise downloaded.
-  function save(m, done) {
+  // browser can share files, otherwise downloaded. The image is also shown under the buttons, because in-app
+  // browsers (KakaoTalk, Instagram) often block both; there a long press on the image saves it.
+  function save(m, done, shot) {
     track('peers_share', { method: 'image' });
     var W = 1080, H = 1350, pad = 84;
     var cv = document.createElement('canvas');
@@ -345,6 +347,11 @@
 
     cv.toBlob(function (blob) {
       if (!blob) { done.textContent = '이미지를 만들지 못했습니다.'; return; }
+      var url = URL.createObjectURL(blob);
+      var img = el('img');
+      img.src = url; img.alt = '또래 100명 결과 카드';
+      shot.innerHTML = ''; shot.appendChild(img);
+      done.textContent = '저장되지 않으면 아래 이미지를 길게 눌러 저장하세요.';
       var file = null;
       try { file = new File([blob], 'wednesdata-peers.png', { type: 'image/png' }); } catch (e) {}
       if (file && navigator.canShare && navigator.canShare({ files: [file] })) {
@@ -352,11 +359,8 @@
         return;
       }
       var a = document.createElement('a');
-      a.href = URL.createObjectURL(blob);
-      a.download = 'wednesdata-peers.png';
+      a.href = url; a.download = 'wednesdata-peers.png';
       document.body.appendChild(a); a.click(); a.remove();
-      setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
-      done.textContent = '이미지를 저장했습니다.';
     }, 'image/png');
   }
   function rounded(x, l, t, w, h, r) {

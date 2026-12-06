@@ -85,6 +85,8 @@
 #wednesdata-peers .wp-card-source { margin-top: 10px; font-size: 12px; color: #8c8c8c; }
 #wednesdata-peers .wp-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 #wednesdata-peers .wp-done { min-height: 1.4em; font-size: 14px; color: #a8a8a8; text-align: center; margin-top: 8px; overflow-wrap: anywhere; }
+#wednesdata-peers .wp-shot:empty { display: none; }
+#wednesdata-peers .wp-shot img { display: block; width: 100%; height: auto; border: 1px solid #3a3a3a; border-radius: 8px; }
 
 /* After the card */
 #wednesdata-peers .wp-more, #wednesdata-peers .wp-signup { margin-top: 36px; padding-top: 28px; border-top: 1px solid #3a3a3a; }

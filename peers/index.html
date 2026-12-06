@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>또래 100명 미리보기 | 웬즈데이터</title>
+<link rel="stylesheet" href="https://spoqa.github.io/spoqa-han-sans/css/SpoqaHanSansNeo.css">
+<link rel="stylesheet" href="peers.css">
+<style>body { margin: 0; background: #1b1b1b; font-family: "Spoqa Han Sans Neo", sans-serif; }</style>
+</head>
+<body>
+<!-- 미리보기 전용 페이지. 실제 공개는 Ghost 페이지의 HTML 카드가 맡는다(README.md 참고).
+     Ghost 밖에서는 구독 폼이 작동하지 않는다. -->
+<div id="wednesdata-peers" data-lang="ko">
+<form class="wd-form" data-members-form>
+<div class="wd-form-row">
+<input class="wd-input" type="email" name="email" placeholder="이메일 주소" aria-label="이메일 주소" autocomplete="email" required data-members-email>
+<button class="wd-btn" type="submit"><span class="wd-btn-idle">무료로 구독하기</span><span class="wd-btn-busy">보내는 중…</span></button>
+</div>
+<p class="wd-form-note">언제든 해지할 수 있습니다</p>
+<p class="wd-form-success">메일함을 확인해 주세요. 가입을 마치는 링크를 보냈습니다.</p>
+<p class="wd-form-error" data-members-error></p>
+</form>
+</div>
+<script src="peers.js" defer></script>
+</body>
+</html>

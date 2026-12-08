@@ -9,8 +9,9 @@ claude.ai 'Wednesdata' 프로젝트에서 Claude가 작업할 때 읽는 규칙 
 | [derivatives.md](derivatives.md) | 노트, 링크드인, 인스타그램 이미지 게시물, 커뮤니티 공유, 데이터 카탈로그(리드 차트 데이터셋 엑셀) |
 | [motion.md](motion.md) | 인스타그램 릴스(움직이는 차트·흐르는 차트) |
 | [drive.md](drive.md) | Drive에 파일을 두거나 옮길 때, 발행 뒤 정리(폴더 번호·log 시트) |
+| [weekly.md](weekly.md) | 2027-01-06부터 내는 주간 포맷(흥미로운 데이터 이야기)과 2026년 12월 미리 보기 호를 기획·작성하거나 Ghost에 넣을 때 |
 | [scan.md](scan.md) | 소재 스캔과 공모·지원 기회. 목요일 예약 작업의 지시문에도 같은 규칙이 있어 함께 고칩니다 |
-| [examples/](examples/) | 표준 구조의 완성 예시(11/4호)와 링크드인 게시물 예시(10/14호) |
+| [examples/](examples/) | 표준 구조의 완성 예시(11/4호), 링크드인 게시물 예시(10/14호), 주간 포맷 예시(2026 W50)와 그 차트 코드 |
 | [checker/](checker/) | 하우스 스타일 체커(wednesdata-house-style) v12 원본. 설치된 스킬을 갱신할 때 이 SKILL.md를 씁니다 |
 | [CHANGELOG.md](CHANGELOG.md) | 규칙이 왜 생겼는지. 새 변경은 맨 위에 한 항목 |
 

@@ -2,7 +2,7 @@
    The Ghost "Home" page holds one HTML card: <div id="wednesdata-home"> with the subscribe form inside it, and this
    script. Portal binds that form when the page loads, so the form has to be in the page from the start.
    This script loads home.html from the folder it was itself loaded from, moves the form into the hero, then fills
-   the latest issue and the list under it from /featured/rss/ (Featured posts whose primary tag is 뉴스레터, as set
+   the latest issue's fact card and the list under it from /featured/rss/ (Featured posts whose primary tag is 뉴스레터, as set
    in routes.yaml). Only issues on work and pay are shown: everything sent from CAREER_FROM on, and the earlier
    issues named in CAREER_PAST. If home.html cannot be loaded, a short fallback with the form and two links is
    shown instead; if the feed cannot be read, the issues written in home.html stay. */
@@ -71,25 +71,35 @@
     var title = childText(item, 'title');
     if (!link || !title) return null;
     var cut = title.lastIndexOf(': ');
-    var media = item.getElementsByTagNameNS('http://search.yahoo.com/mrss/', 'content')[0];
     var date = new Date(childText(item, 'pubDate'));
     return {
       href: link,
       title: cut > 0 ? title.slice(0, cut) : title,
       data: cut > 0 ? title.slice(cut + 2) : '',
-      image: media ? media.getAttribute('url') || '' : '',
+      fact: fact(childText(item, 'description')),
       date: isNaN(date.getTime()) ? null : date
     };
   }
 
+  // The excerpt (RSS description) is written as "the number. what it counts.", so a short first sentence is shown
+  // large and the rest under it. Older issues without such an excerpt (too long, or a bullet list) show none.
+  function fact(text) {
+    text = (text || '').replace(/\s+/g, ' ').trim();
+    if (!text || text.length > 110 || text.charAt(0) === '*') return null;
+    var m = text.match(/^(.{2,18}?)\.\s+(.+)$/);
+    return m ? { num: m[1], text: m[2], whole: text } : { num: '', text: text, whole: text };
+  }
+
   function fillLatest(box, it) {
     if (!box) return;
-    var links = box.querySelectorAll('a');
-    for (var i = 0; i < links.length; i++) links[i].href = it.href;
-    var frame = box.querySelector('.wd-latest-img');
-    if (frame) { frame.innerHTML = ''; frame.appendChild(picture(it, 960, 'eager')); }
-    setText(box.querySelector('.wd-latest-title'), it.title);
-    setText(box.querySelector('.wd-latest-data'), it.data);
+    box.href = it.href;
+    var num = box.querySelector('.wd-fact-num');
+    var hasNum = !!(it.fact && it.fact.num);
+    setText(num, hasNum ? it.fact.num : it.title);
+    if (num) num.className = 'wd-fact-num' + (hasNum ? '' : ' wd-fact-plain');
+    setText(box.querySelector('.wd-fact-text'), it.fact ? it.fact.text : '');
+    setText(box.querySelector('.wd-fact-title'), hasNum ? it.title : '');
+    setText(box.querySelector('.wd-fact-data'), it.data);
     var pen = box.querySelector('.wd-pen');
     var day = it.date && kst(it.date);
     if (pen && day) {
@@ -98,7 +108,7 @@
       d.className = 'wd-pen-date';
       d.textContent = day.month + '월 ' + day.day + '일';
       pen.appendChild(d);
-      pen.appendChild(document.createTextNode(' ' + day.weekday + '에 보낸 차트'));
+      pen.appendChild(document.createTextNode(' ' + day.weekday + '에 보낸 메일'));
     }
   }
 
@@ -117,31 +127,13 @@
     var day = it.date && kst(it.date);
     var now = kst(new Date());
     a.appendChild(span('wd-row-date', day ? (now && day.year !== now.year ? day.year + '년 ' : '') + day.month + '월 ' + day.day + '일' : ''));
-    a.appendChild(span('wd-row-title', it.title));
+    var main = span('wd-row-main', '');
+    main.appendChild(span('wd-row-title', it.title));
+    if (it.fact) main.appendChild(span('wd-row-fact', it.fact.whole));
+    a.appendChild(main);
     a.appendChild(span('wd-row-data', it.data));
     li.appendChild(a);
     return li;
-  }
-
-  // The feature image at the width it is shown, from Ghost's resized copies; the original if that copy fails
-  function picture(it, width, loading) {
-    if (!it.image) return span('wd-noimg', it.data || it.title);
-    var img = document.createElement('img');
-    img.width = width;
-    img.height = Math.round(width * 4 / 3);
-    img.alt = '';
-    img.loading = loading;
-    img.onerror = function () { img.onerror = null; if (img.src !== it.image) img.src = it.image; };
-    img.src = sized(it.image, width);
-    return img;
-  }
-
-  function sized(url, width) {
-    if (/\/content\/images\/(?!size\/)/.test(url) && !/\.svg(\?|$)/i.test(url)) {
-      return url.replace('/content/images/', '/content/images/size/w' + width + '/format/webp/');
-    }
-    if (/^https:\/\/images\.unsplash\.com\//.test(url)) return url.replace(/([?&])w=\d+/, '$1w=' + width);
-    return url;
   }
 
   // Year, month, day and weekday of a date in Korean time (posts go out at 06:00 KST, 21:00 UTC the day before)

@@ -1,78 +1,61 @@
 <!-- Wednesdata home (www.wednesdata.com). home.js loads this file into #wednesdata-home on the Ghost "Home" page.
      The subscribe form is not here: it lives in the Ghost HTML card so that Portal binds it on page load,
-     and home.js moves it into [data-signup]. The latest issue and the list under it are filled from
+     and home.js moves it into [data-signup]. The latest issue's fact card and the list under it are filled from
      /featured/rss/, limited to issues on work and pay (see CAREER_FROM and CAREER_PAST in home.js);
      the issues written below stay when the feed cannot be read, so keep them roughly current. -->
 <section class="wd-hero">
   <div class="wd-in wd-hero-in">
     <div class="wd-hero-text">
       <p class="wd-eyebrow">통계로 읽는 커리어 트렌드</p>
-      <h1>남들은 어떻게 일하고,<br> 얼마나 받을까요</h1>
-      <p class="wd-lead">채용 공고와 고용 통계에서 일하는 사람에게 닿는 숫자 하나를 골라, 매주 수요일 아침 6시에 차트 한 장과 2분 글로 보냅니다.</p>
+      <h1>일자리의 변화를<br> 통계로 전합니다</h1>
+      <p class="wd-lead">신입 채용은 정말 줄었는지, AI는 어떤 일을 바꾸고 있는지, 월급은 물가만큼 오르는지. 짐작과 소문 대신 채용 공고와 고용 통계로 확인한 현상 하나를 매주 수요일 아침 6시에 메일로 보냅니다.</p>
       <div class="wd-signup" data-signup></div>
     </div>
-    <figure class="wd-latest" data-latest>
-      <a class="wd-latest-img" href="/eaps-2025-resting-youth/" tabindex="-1" aria-hidden="true">
-        <img src="https://storage.ghost.io/c/61/eb/61eb60a5-a554-4470-9fcb-6ca5efc4576b/content/images/size/w960/format/webp/2026/12/eaps_2025_resting_youth_lead_chart_v2.png" width="1080" height="1440" alt="">
-      </a>
-      <figcaption>
-        <p class="wd-pen"><span class="wd-pen-date">12월 9일</span> 수요일에 보낸 차트</p>
-        <a class="wd-latest-title" href="/eaps-2025-resting-youth/">'쉬었음' 청년은 눈이 높아서 쉴까</a>
-        <p class="wd-latest-meta"><span class="wd-latest-data">고용이슈 2026 가을호</span><a class="wd-latest-read" href="/eaps-2025-resting-youth/">읽기 →</a></p>
-      </figcaption>
-    </figure>
+    <a class="wd-fact" data-latest href="/eaps-2025-resting-youth/">
+      <p class="wd-pen"><span class="wd-pen-date">12월 9일</span> 수요일에 보낸 메일</p>
+      <p class="wd-fact-num">열 곳 중 일곱 곳</p>
+      <p class="wd-fact-text">쉬는 청년이 떠나온 일터 가운데 직원이 서른 명이 안 되는 곳의 비율입니다.</p>
+      <p class="wd-fact-foot"><span class="wd-fact-title">'쉬었음' 청년은 눈이 높아서 쉴까</span><span class="wd-fact-data">고용이슈 2026 가을호</span><span class="wd-fact-read">읽기 →</span></p>
+    </a>
   </div>
 </section>
 
 <section class="wd-sec">
   <div class="wd-in">
     <div class="wd-head">
-      <h2>지금까지 물어본 것들</h2>
+      <h2>통계로 확인한 것들</h2>
       <a class="wd-more" href="/newsletter/">뉴스레터 전체 보기 →</a>
     </div>
     <ol class="wd-list" data-issues>
-      <li><a class="wd-row" href="/input-output-tables-2024/"><span class="wd-row-date">10월 21일</span><span class="wd-row-title">반도체 10억 원어치가 팔려도 일자리 세 개도 못 만든다</span><span class="wd-row-data">2024년 산업연관표</span></a></li>
-      <li><a class="wd-row" href="/education-at-a-glance-2026/"><span class="wd-row-date">10월 14일</span><span class="wd-row-title">가방끈은 가장 긴데, 배움은 왜 가장 짧을까</span><span class="wd-row-data">OECD 교육지표 2026</span></a></li>
-      <li><a class="wd-row" href="/establishment-labor-survey-2026-08/"><span class="wd-row-date">10월 7일</span><span class="wd-row-title">직장인 10명 중 8명은 올해 월급이 깎였다</span><span class="wd-row-data">2026년 8월 사업체노동력조사</span></a></li>
-      <li><a class="wd-row" href="/ai-regional-labor-market-2026/"><span class="wd-row-date">9월 30일</span><span class="wd-row-title">경력 같은 신입을 찾습니다</span><span class="wd-row-data">AI와 지역 노동시장</span></a></li>
+      <li><a class="wd-row" href="/input-output-tables-2024/"><span class="wd-row-date">10월 21일</span><span class="wd-row-main"><span class="wd-row-title">반도체 10억 원어치가 팔려도 일자리 세 개도 못 만든다</span><span class="wd-row-fact">2.9명. 수출의 4분의 1 가까이를 버는 반도체·전자가 10억 원어치마다 부르는 일자리로, 음식점·숙박의 5분의 1 수준입니다.</span></span><span class="wd-row-data">2024년 산업연관표</span></a></li>
+      <li><a class="wd-row" href="/education-at-a-glance-2026/"><span class="wd-row-date">10월 14일</span><span class="wd-row-main"><span class="wd-row-title">가방끈은 가장 긴데, 배움은 왜 가장 짧을까</span><span class="wd-row-fact">지난 한 해 강의나 연수를 받은 한국 직장인은 열 명 중 두 명도 안 됩니다. 청년 열에 일곱이 대학을 나온 나라인데도 말입니다.</span></span><span class="wd-row-data">OECD 교육지표 2026</span></a></li>
+      <li><a class="wd-row" href="/establishment-labor-survey-2026-08/"><span class="wd-row-date">10월 7일</span><span class="wd-row-main"><span class="wd-row-title">직장인 10명 중 8명은 올해 월급이 깎였다</span></span><span class="wd-row-data">2026년 8월 사업체노동력조사</span></a></li>
+      <li><a class="wd-row" href="/ai-regional-labor-market-2026/"><span class="wd-row-date">9월 30일</span><span class="wd-row-main"><span class="wd-row-title">경력 같은 신입을 찾습니다</span></span><span class="wd-row-data">AI와 지역 노동시장</span></a></li>
     </ol>
   </div>
 </section>
 
 <section class="wd-sec wd-gray">
-  <div class="wd-in wd-mail-in">
-    <div class="wd-letter" aria-hidden="true">
-      <p class="wd-letter-from">수요일 오전 6:00 · 웬즈데이터</p>
-      <div class="wd-letter-chart"><i></i><i></i><i></i><i></i><i></i></div>
-      <p class="wd-letter-tag">차트 한 장</p>
-      <div class="wd-letter-lines"><i></i><i></i><i></i><i></i></div>
-      <p class="wd-letter-tag">짧은 글 네댓 문단</p>
-      <div class="wd-letter-lines wd-letter-kr"><i></i><i></i></div>
-      <p class="wd-letter-tag">한국은</p>
-      <div class="wd-letter-lines wd-letter-src"><i></i><i></i></div>
-      <p class="wd-letter-tag">숫자의 출처</p>
-    </div>
-    <div class="wd-mail-text">
-      <h2>수요일 아침, 2분이면 읽는 메일 한 통</h2>
-      <ol class="wd-points">
-        <li>
-          <h3>결론은 차트 한 장이 말합니다</h3>
-          <p>글은 그림이 말하지 못한 '왜'만 씁니다. 숫자는 월급, 연차, 공고 수처럼 일하는 사람이 쓰는 단위로 셉니다.</p>
-        </li>
-        <li>
-          <h3>해외 트렌드는 한국 숫자로 닫습니다</h3>
-          <p>해외 채용 공고와 임금 데이터에서 한 장면을 고르고, 글 끝 '한국은'에서 같은 숫자를 한국 통계로 확인합니다.</p>
-        </li>
-        <li>
-          <h3>한 달에 한 번은 국내 고용 통계를 읽습니다</h3>
-          <p>고용노동부와 국가데이터처의 발표에서 헤드라인 뒤쪽 표를 봅니다. 누가, 어느 업종에서 늘고 줄었는지가 거기 있습니다.</p>
-        </li>
-        <li>
-          <h3>출처는 링크로, 숫자는 엑셀로 남깁니다</h3>
-          <p>글 끝에서 원문으로 바로 건너갈 수 있고, 차트에 쓴 숫자는 한 파일로 내려받을 수 있습니다. <a class="wd-more" href="/data/">데이터 보기 →</a></p>
-        </li>
-      </ol>
-    </div>
+  <div class="wd-in">
+    <h2>수요일 아침 6시, 이런 메일이 갑니다</h2>
+    <ol class="wd-points">
+      <li>
+        <h3>짐작 대신 통계로 확인합니다</h3>
+        <p>'요즘 신입은 안 뽑는다', 'AI가 일자리를 줄인다' 같은 말이 정말 그런지, 채용 공고와 고용 통계에서 확인되는 만큼만 전합니다. 통계가 답하지 않는 것은 모른다고 씁니다.</p>
+      </li>
+      <li>
+        <h3>해외의 변화를 한국 숫자와 나란히 놓습니다</h3>
+        <p>해외 채용 공고와 임금 데이터에서 눈에 띄는 변화를 고르고, 글 끝 '한국은'에서 같은 현상을 한국 통계로 확인합니다.</p>
+      </li>
+      <li>
+        <h3>한 달에 한 번은 국내 고용 통계를 읽습니다</h3>
+        <p>고용노동부와 국가데이터처의 발표에서 헤드라인 뒤쪽 표를 봅니다. 누가, 어느 업종에서 늘고 줄었는지가 거기 있습니다.</p>
+      </li>
+      <li>
+        <h3>2분이면 읽고, 출처는 끝까지 남깁니다</h3>
+        <p>글은 짧게 쓰고, 끝에서 원문으로 바로 건너갈 수 있게 링크를 답니다. 글에 쓴 숫자는 한 파일로 내려받을 수 있습니다. <a class="wd-more" href="/data/">데이터 보기 →</a></p>
+      </li>
+    </ol>
   </div>
 </section>
 

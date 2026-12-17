@@ -108,6 +108,7 @@
 #wednesdata-home .wd-tiles { margin-top: 32px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 #wednesdata-home .wd-tile { display: flex; flex-direction: column; min-width: 0; padding: 28px 28px 24px; border: 1px solid #e0e0e0; border-radius: 10px; transition: border-color 0.15s; }
 #wednesdata-home .wd-tile:hover { border-color: #1b1b1b; }
+#wednesdata-home .wd-tiles:has(> .wd-tile:only-child) { grid-template-columns: minmax(0, 1fr); max-width: 560px; }
 #wednesdata-home .wd-tile h3 { font-size: 21px; line-height: 1.4; font-weight: 700; }
 #wednesdata-home .wd-tile p { margin-top: 10px; font-size: 15px; line-height: 1.75; color: #4a4a4a; }
 #wednesdata-home .wd-tile .wd-more { margin-top: auto; padding-top: 20px; }

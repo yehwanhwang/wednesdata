@@ -2,19 +2,25 @@
    The Ghost "Home" page holds one HTML card: <div id="wednesdata-home"> with the subscribe form inside it, and this
    script. Portal binds that form when the page loads, so the form has to be in the page from the start.
    This script loads home.html from the folder it was itself loaded from, moves the form into the hero, then fills
-   the latest issue and the four before it from /featured/rss/ (Featured posts whose primary tag is 뉴스레터, as set
-   in routes.yaml). If home.html cannot be loaded, a short fallback with the form and two links is shown instead;
-   if the feed cannot be read, the issues written in home.html stay. */
+   the latest issue and the list under it from /featured/rss/ (Featured posts whose primary tag is 뉴스레터, as set
+   in routes.yaml). Only issues on work and pay are shown: everything sent from CAREER_FROM on, and the earlier
+   issues named in CAREER_PAST. If home.html cannot be loaded, a short fallback with the form and two links is
+   shown instead; if the feed cannot be read, the issues written in home.html stay. */
 (function () {
   var root = document.getElementById('wednesdata-home');
   if (!root) return;
+
+  // The newsletter narrowed to work and pay with the 2026-12-23 issue (sent 06:00 KST, 21:00 UTC the day before)
+  var CAREER_FROM = Date.UTC(2026, 11, 22, 0, 0);
+  var CAREER_PAST = ['eaps-2025-resting-youth', 'input-output-tables-2024', 'education-at-a-glance-2026',
+    'establishment-labor-survey-2026-08', 'ai-regional-labor-market-2026'];
 
   var me = document.currentScript;
   var base = me && me.src ? me.src.replace(/[^\/]*$/, '') : 'https://yehwanhwang.github.io/wednesdata/home/';
   var form = root.querySelector('form[data-members-form]');
   var fallback =
     '<section class="wd-hero"><div class="wd-in">' +
-    '<p class="wd-eyebrow">매주 수요일 아침 6시, 메일 한 통</p>' +
+    '<p class="wd-eyebrow">통계로 읽는 커리어 트렌드</p>' +
     '<div class="wd-signup" data-signup></div>' +
     '<p class="wd-fallback"><a href="/blog/">전체 글 보기</a> · <a href="/contact-us/">협업 문의</a></p>' +
     '</div></section>';
@@ -44,12 +50,19 @@
       .then(function (r) { return r.ok ? r.text() : Promise.reject(r.status); })
       .then(function (text) {
         var xml = new DOMParser().parseFromString(text, 'text/xml');
-        var items = Array.prototype.slice.call(xml.getElementsByTagName('item'), 0, 5).map(read).filter(Boolean);
+        var items = Array.prototype.slice.call(xml.getElementsByTagName('item')).map(read).filter(onCareer);
         if (!items.length) return;
         fillLatest(root.querySelector('[data-latest]'), items[0]);
         if (items.length > 1) fillList(root.querySelector('[data-issues]'), items.slice(1));
       })
       .catch(function () {});
+  }
+
+  function onCareer(it) {
+    if (!it) return false;
+    if (it.date && it.date.getTime() >= CAREER_FROM) return true;
+    var slug = it.href.replace(/[?#].*$/, '').replace(/\/$/, '').split('/').pop();
+    return CAREER_PAST.indexOf(slug) !== -1;
   }
 
   // One RSS item: titles are "문장형 제목: 공식 데이터명", so the part after the last ": " becomes the data name
@@ -91,22 +104,23 @@
 
   function fillList(box, items) {
     if (!box) return;
-    var cards = items.slice(0, 4).map(card);
+    var rows = items.slice(0, 5).map(row);
     box.innerHTML = '';
-    cards.forEach(function (c) { box.appendChild(c); });
+    rows.forEach(function (r) { box.appendChild(r); });
   }
 
-  function card(it) {
+  function row(it) {
+    var li = document.createElement('li');
     var a = document.createElement('a');
-    a.className = 'wd-issue';
+    a.className = 'wd-row';
     a.href = it.href;
-    a.appendChild(picture(it, 600, 'lazy'));
     var day = it.date && kst(it.date);
     var now = kst(new Date());
-    if (day) a.appendChild(span('wd-issue-date', (now && day.year !== now.year ? day.year + '년 ' : '') + day.month + '월 ' + day.day + '일'));
-    a.appendChild(span('wd-issue-title', it.title));
-    if (it.data) a.appendChild(span('wd-issue-data', it.data));
-    return a;
+    a.appendChild(span('wd-row-date', day ? (now && day.year !== now.year ? day.year + '년 ' : '') + day.month + '월 ' + day.day + '일' : ''));
+    a.appendChild(span('wd-row-title', it.title));
+    a.appendChild(span('wd-row-data', it.data));
+    li.appendChild(a);
+    return li;
   }
 
   // The feature image at the width it is shown, from Ghost's resized copies; the original if that copy fails

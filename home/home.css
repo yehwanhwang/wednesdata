@@ -1,4 +1,4 @@
-/* Wednesdata home, about and ad enquiry pages (www.wednesdata.com).
+/* Wednesdata home (www.wednesdata.com), and the shared look of the about and ad enquiry pages.
    Loaded only by the HTML cards of the Ghost pages home, about and contact-us, so the page-level rules below touch
    those pages alone.
    Everything inside the page is scoped to #wednesdata-home: the id outranks the Source theme's .gh-content rules
@@ -126,50 +126,56 @@
 #wednesdata-home .wd-label { font-size: var(--wd-small); font-weight: 700; line-height: 1.5; color: #737373; }
 #wednesdata-home .wd-collab-lead { margin-top: 8px; max-width: 32em; font-size: var(--wd-title); line-height: 1.55; font-weight: 700; }
 
-/* About and ad enquiry pages (about.html, contact.html): the same parts as the home page, plus these.
-   Hero with one column and no example card */
-#wednesdata-home .wd-hero-page .wd-in { max-width: 1120px; }
-#wednesdata-home .wd-hero-page h1 { max-width: 16em; }
-#wednesdata-home .wd-hero-cta { margin-top: 36px; text-decoration: none; }
-#wednesdata-home .wd-sec-lead { margin-top: 16px; max-width: 40em; font-size: var(--wd-title); line-height: 1.75; color: #4a4a4a; }
+/* Inner pages (/about/, /contact-us/). Their markup is in each Ghost page's own HTML card (copies in cards/), inside
+   <div id="wednesdata-home" class="wd-page" data-ready>; home.js is not used there. They share this file's five sizes,
+   colours and parts, but open with a low title band instead of the hero and stay on white, since they are read, not sold */
+#wednesdata-home .wd-pagehead { padding: 48px 0 56px; background: #1b1b1b; color: #ffffff; }
+#wednesdata-home .wd-pagehead h1 { font-size: var(--wd-display); line-height: 1.22; font-weight: 700; letter-spacing: -0.025em; color: #ffffff; }
+#wednesdata-home .wd-pagehead p { margin-top: 12px; max-width: 36em; font-size: var(--wd-title); line-height: 1.6; color: #cfcfcf; }
+#wednesdata-home.wd-page .wd-sec { padding: 72px 0 0; }
+#wednesdata-home.wd-page .wd-sec:last-child { padding-bottom: 96px; }
+#wednesdata-home.wd-page .wd-collab { margin-top: 80px; border-top: 1px solid #e0e0e0; }
+#wednesdata-home .wd-text { max-width: 36em; font-size: var(--wd-title); line-height: 1.75; }
+#wednesdata-home h2 + .wd-text { margin-top: 16px; }
+#wednesdata-home .wd-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 440px); column-gap: 72px; align-items: start; }
 
-/* How it is written: three rules, a number-free list with a black top rule like the picks */
+/* Gray box: the subscribe form on the about page, the person who writes it, the enquiry form */
+#wednesdata-home .wd-box { padding: 28px; border-radius: 14px; background: #f4f4f4; }
+#wednesdata-home .wd-box-title { font-size: var(--wd-title); line-height: 1.45; font-weight: 700; }
+#wednesdata-home .wd-box-title a:hover { text-decoration: underline; }
+#wednesdata-home .wd-box-note { margin-top: 4px; font-size: var(--wd-body); line-height: 1.7; color: #4a4a4a; }
+#wednesdata-home .wd-box .wd-form, #wednesdata-home .wd-box .wd-cform { margin-top: 20px; }
+#wednesdata-home .wd-box .wd-input, #wednesdata-home .wd-box .wd-textarea { border: 1px solid #d0d0d0; }
+#wednesdata-home .wd-box .wd-form-note { color: #737373; }
+#wednesdata-home .wd-box .wd-form-success { border-color: #e0b400; background: rgba(255, 204, 0, 0.18); color: #1b1b1b; }
+#wednesdata-home .wd-box .wd-form-error { color: #c62828; }
+#wednesdata-home .wd-person { display: flex; gap: 20px; align-items: flex-start; }
+#wednesdata-home .wd-person-photo { flex: none; width: 72px; height: 72px; margin: 0; border-radius: 50%; object-fit: cover; }
+#wednesdata-home .wd-person-bio { margin-top: 6px; font-size: var(--wd-body); line-height: 1.7; color: #4a4a4a; }
+
+/* How it is written: three rules under a black line, like the picks on the home page */
 #wednesdata-home .wd-rules { margin-top: 28px; border-top: 2px solid #1b1b1b; }
-#wednesdata-home .wd-rules li { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr); column-gap: 40px; padding: 22px 4px; border-bottom: 1px solid #d6d6d6; }
+#wednesdata-home .wd-rules li { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr); column-gap: 40px; padding: 22px 4px; border-bottom: 1px solid #e0e0e0; }
 #wednesdata-home .wd-rules h3 { font-size: var(--wd-title); line-height: 1.45; font-weight: 700; }
 #wednesdata-home .wd-rules p { font-size: var(--wd-body); line-height: 1.7; color: #4a4a4a; }
 
-/* Why Wednesday beside the person who writes it */
-#wednesdata-home .wd-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 440px); column-gap: 72px; align-items: start; }
-#wednesdata-home .wd-person { display: flex; gap: 20px; align-items: flex-start; padding: 28px; border-radius: 14px; background: #f4f4f4; }
-#wednesdata-home .wd-person-photo { flex: none; width: 72px; height: 72px; margin: 0; border-radius: 50%; object-fit: cover; }
-#wednesdata-home .wd-person-name { margin-top: 2px; font-size: var(--wd-title); line-height: 1.45; font-weight: 700; }
-#wednesdata-home .wd-person-name a:hover { text-decoration: underline; }
-#wednesdata-home .wd-person-bio { margin-top: 6px; font-size: var(--wd-body); line-height: 1.7; color: #4a4a4a; }
-#wednesdata-home .wd-collab-line { border-top: 1px solid #e0e0e0; }
-
-/* What can be introduced: two cards */
-#wednesdata-home .wd-cards { margin-top: 36px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
-#wednesdata-home .wd-cards li { padding: 28px; border: 1px solid #e0e0e0; border-top: 3px solid #ffcc00; border-radius: 4px 4px 14px 14px; }
-#wednesdata-home .wd-cards h3 { font-size: var(--wd-title); line-height: 1.45; font-weight: 700; }
-#wednesdata-home .wd-cards p { margin-top: 6px; font-size: var(--wd-body); line-height: 1.7; color: #4a4a4a; }
-
-/* How an ad issue is made: four numbered steps in a row */
-#wednesdata-home .wd-steps { margin-top: 36px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; counter-reset: none; }
-#wednesdata-home .wd-steps li { display: flex; flex-direction: column; gap: 14px; }
-#wednesdata-home .wd-step-no { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; background: #ffcc00; color: #1b1b1b; font-size: var(--wd-body); font-weight: 700; line-height: 1; }
-#wednesdata-home .wd-steps p { font-size: var(--wd-body); line-height: 1.7; color: #1b1b1b; }
-
-/* Enquiry form (its markup is in the Ghost card; home.js moves it into [data-form]) */
-#wednesdata-home .wd-ask-form { max-width: 720px; margin-top: 32px; }
-#wednesdata-home .wd-field { display: block; margin-bottom: 24px; }
-#wednesdata-home .wd-field-label { display: block; margin-bottom: 8px; font-size: var(--wd-small); line-height: 1.5; font-weight: 700; color: #1b1b1b; }
+/* Ad enquiry: what it is on the left, the form on the right, so the form is on the first screen */
+#wednesdata-home .wd-ask { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 480px); column-gap: 72px; align-items: start; }
+#wednesdata-home .wd-ask-info h2 { margin-top: 56px; }
+#wednesdata-home ul.wd-list { margin: 20px 0 0; padding: 0; list-style: none; border-top: 2px solid #1b1b1b; }
+#wednesdata-home .wd-list li { margin: 0; padding: 16px 4px; border-bottom: 1px solid #e0e0e0; font-size: var(--wd-title); line-height: 1.45; font-weight: 500; }
+#wednesdata-home .wd-steps { margin-top: 24px; display: grid; row-gap: 16px; }
+#wednesdata-home .wd-steps li { display: flex; align-items: flex-start; gap: 16px; }
+#wednesdata-home .wd-step-no { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 50%; background: #ffcc00; color: #1b1b1b; font-size: var(--wd-small); font-weight: 700; line-height: 1; }
+#wednesdata-home .wd-steps p { padding-top: 2px; font-size: var(--wd-body); line-height: 1.7; }
+#wednesdata-home .wd-field { display: block; margin-bottom: 20px; }
+#wednesdata-home .wd-field-label { display: block; margin-bottom: 8px; font-size: var(--wd-small); line-height: 1.5; font-weight: 700; }
 #wednesdata-home .wd-field-note { display: block; margin: -4px 0 8px; font-size: var(--wd-small); line-height: 1.5; color: #737373; }
-#wednesdata-home .wd-input-line { width: 100%; border: 1px solid #d0d0d0; }
-#wednesdata-home .wd-textarea { display: block; width: 100%; min-height: 180px; margin: 0; padding: 14px 18px; border: 1px solid #d0d0d0; border-radius: 8px; background: #ffffff; color: #1b1b1b; font: inherit; font-size: var(--wd-body); line-height: 1.7; resize: vertical; }
+#wednesdata-home .wd-field .wd-input { display: block; width: 100%; }
+#wednesdata-home .wd-textarea { display: block; width: 100%; min-height: 160px; margin: 0; padding: 14px 18px; border-radius: 8px; background: #ffffff; color: #1b1b1b; font: inherit; font-size: var(--wd-body); line-height: 1.7; resize: vertical; }
 #wednesdata-home .wd-textarea::placeholder { color: #8c8c8c; }
-#wednesdata-home .wd-input-line:focus, #wednesdata-home .wd-textarea:focus { outline: 3px solid rgba(255, 204, 0, 0.7); outline-offset: 2px; border-color: #1b1b1b; }
-#wednesdata-home .wd-cform .wd-btn { margin-top: 8px; }
+#wednesdata-home .wd-textarea:focus { outline: 3px solid rgba(255, 204, 0, 0.7); outline-offset: 2px; }
+#wednesdata-home .wd-cform .wd-btn { width: 100%; margin-top: 4px; }
 
 /* Small laptops: a narrower card and gap, so the first line of the h1 fits beside it at the display size */
 @media (max-width: 1239px) {
@@ -182,9 +188,8 @@
   #wednesdata-home .wd-hero-in { grid-template-columns: minmax(0, 1fr); row-gap: 48px; }
   #wednesdata-home .wd-fact { max-width: 520px; }
   #wednesdata-home .wd-points { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  #wednesdata-home .wd-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  #wednesdata-home .wd-split { grid-template-columns: minmax(0, 1fr); row-gap: 40px; }
-  #wednesdata-home .wd-person { max-width: 520px; }
+  #wednesdata-home .wd-split, #wednesdata-home .wd-ask { grid-template-columns: minmax(0, 1fr); row-gap: 40px; }
+  #wednesdata-home .wd-split .wd-box { max-width: 520px; }
 }
 
 /* Phones: the same 767px breakpoint the Source theme uses for its navigation */
@@ -209,17 +214,16 @@
   #wednesdata-home .wd-points { margin-top: 24px; grid-template-columns: minmax(0, 1fr); gap: 20px; }
   #wednesdata-home .wd-points li { padding-top: 0; padding-left: 16px; border-top: 0; border-left: 3px solid #ffcc00; }
   #wednesdata-home .wd-collab { padding: 56px 0; }
-  #wednesdata-home .wd-hero-cta { width: 100%; margin-top: 28px; }
-  #wednesdata-home .wd-sec-lead { margin-top: 12px; }
+  #wednesdata-home .wd-pagehead { padding: 28px 0 36px; }
+  #wednesdata-home .wd-pagehead p { margin-top: 8px; }
+  #wednesdata-home.wd-page .wd-sec { padding: 48px 0 0; }
+  #wednesdata-home.wd-page .wd-sec:last-child { padding-bottom: 64px; }
+  #wednesdata-home.wd-page .wd-collab { margin-top: 56px; }
+  #wednesdata-home .wd-split, #wednesdata-home .wd-ask { row-gap: 32px; }
+  #wednesdata-home .wd-split .wd-box { max-width: none; }
+  #wednesdata-home .wd-box { padding: 24px 20px; }
+  #wednesdata-home .wd-person { flex-direction: column; gap: 14px; }
+  #wednesdata-home .wd-rules { margin-top: 20px; }
   #wednesdata-home .wd-rules li { grid-template-columns: minmax(0, 1fr); row-gap: 6px; padding: 18px 2px; }
-  #wednesdata-home .wd-cards { margin-top: 24px; grid-template-columns: minmax(0, 1fr); gap: 16px; }
-  #wednesdata-home .wd-cards li { padding: 22px 20px; }
-  #wednesdata-home .wd-steps { margin-top: 24px; grid-template-columns: minmax(0, 1fr); gap: 20px; }
-  #wednesdata-home .wd-steps li { flex-direction: row; align-items: flex-start; gap: 16px; }
-  #wednesdata-home .wd-step-no { flex: none; }
-  #wednesdata-home .wd-steps p { padding-top: 6px; }
-  #wednesdata-home .wd-person { flex-direction: column; padding: 24px 20px; gap: 14px; }
-  #wednesdata-home .wd-person-photo { width: 56px; height: 56px; }
-  #wednesdata-home .wd-ask-form { margin-top: 24px; }
-  #wednesdata-home .wd-cform .wd-btn { width: 100%; }
+  #wednesdata-home .wd-ask-info h2 { margin-top: 40px; }
 }

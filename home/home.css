@@ -219,7 +219,7 @@
   #wednesdata-home .wd-steps li { flex-direction: row; align-items: flex-start; gap: 16px; }
   #wednesdata-home .wd-step-no { flex: none; }
   #wednesdata-home .wd-steps p { padding-top: 6px; }
-  #wednesdata-home .wd-person { padding: 22px 20px; gap: 16px; }
+  #wednesdata-home .wd-person { flex-direction: column; padding: 24px 20px; gap: 14px; }
   #wednesdata-home .wd-person-photo { width: 56px; height: 56px; }
   #wednesdata-home .wd-ask-form { margin-top: 24px; }
   #wednesdata-home .wd-cform .wd-btn { width: 100%; }

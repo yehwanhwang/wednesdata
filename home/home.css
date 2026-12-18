@@ -93,13 +93,19 @@
 #wednesdata-home .wd-fact-note { margin-top: 16px; font-size: var(--wd-small); line-height: 1.5; color: #8c8c8c; }
 
 /* Issues on work and pay, one line each (filled from /featured/rss/ by home.js) */
-#wednesdata-home .wd-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 8px 24px; }
+/* In the page the link comes after the list (where a phone shows it); on wide screens it sits beside the heading */
+#wednesdata-home .wd-picks-in { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; column-gap: 24px; }
+#wednesdata-home .wd-picks-in h2 { grid-column: 1; grid-row: 1; }
+#wednesdata-home .wd-picks-in .wd-more { grid-column: 2; grid-row: 1; }
+#wednesdata-home .wd-picks-in .wd-picks { grid-column: 1 / -1; grid-row: 2; }
 
-/* Five picks for first-time readers: the title as the newsletter writes it, and the data under it */
+/* Picks for first-time readers: the title as the newsletter writes it, in grey with one phrase in bold black
+   so that a list of long titles has one place per line for the eye to land, and the data under it */
 #wednesdata-home .wd-picks { margin-top: 28px; border-top: 2px solid #1b1b1b; }
 #wednesdata-home .wd-pick { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; column-gap: 40px; padding: 22px 4px; border-bottom: 1px solid #e0e0e0; }
 #wednesdata-home .wd-pick-main { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
-#wednesdata-home .wd-pick-title { font-size: var(--wd-title); line-height: 1.45; font-weight: 700; }
+#wednesdata-home .wd-pick-title { font-size: var(--wd-title); line-height: 1.45; font-weight: 400; color: #5c5c5c; text-wrap: pretty; }
+#wednesdata-home .wd-pick-title b { font-weight: 700; color: #1b1b1b; white-space: nowrap; }
 #wednesdata-home .wd-pick-data { font-size: var(--wd-small); line-height: 1.5; color: #737373; }
 #wednesdata-home .wd-pick-go { font-size: var(--wd-title); font-weight: 700; color: #b0b0b0; transition: transform 0.15s, color 0.15s; }
 #wednesdata-home .wd-pick:hover .wd-pick-title { text-decoration: underline; }
@@ -146,6 +152,8 @@
   #wednesdata-home .wd-hero-in { row-gap: 40px; }
   #wednesdata-home .wd-fact { max-width: none; padding: 28px 24px 24px; }
   #wednesdata-home .wd-fact-cols { column-gap: 24px; }
+  #wednesdata-home .wd-picks-in { grid-template-columns: minmax(0, 1fr); }
+  #wednesdata-home .wd-picks-in .wd-more { grid-column: 1; grid-row: 3; justify-self: start; margin-top: 20px; }
   #wednesdata-home .wd-picks { margin-top: 20px; }
   #wednesdata-home .wd-pick { column-gap: 16px; padding: 18px 2px; }
   #wednesdata-home .wd-points { margin-top: 24px; grid-template-columns: minmax(0, 1fr); gap: 20px; }

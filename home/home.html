@@ -1,8 +1,8 @@
 <!-- Wednesdata home (www.wednesdata.com). home.js loads this file into #wednesdata-home on the Ghost "Home" page.
      The subscribe form is not here: it lives in the Ghost HTML card so that Portal binds it on page load,
      and home.js moves it into [data-signup]. Nothing here is filled from the feed: the example card (text and two inline SVG grids of 100 squares;
-     the first grid defines #wd-row, the second reuses it) and the five picks for first-time readers are fixed.
-     When a pick's title or excerpt changes in Ghost, change it here too. -->
+     the first grid defines #wd-row, the second reuses it) and the picks for first-time readers are fixed.
+     When a pick's title changes in Ghost, change it here too; <b> marks the one phrase of the title to catch the eye. -->
 <section class="wd-hero">
   <div class="wd-in wd-hero-in">
     <div class="wd-hero-text">
@@ -33,18 +33,16 @@
 </section>
 
 <section class="wd-sec">
-  <div class="wd-in">
-    <div class="wd-head">
-      <h2>처음이라면 이 다섯 편부터</h2>
-      <a class="wd-more" href="/newsletter/">뉴스레터 전체 보기 →</a>
-    </div>
+  <div class="wd-in wd-picks-in">
+    <h2>처음이라면 이 글부터</h2>
     <ol class="wd-picks">
-      <li><a class="wd-pick" href="/ai-regional-labor-market-2026/"><span class="wd-pick-main"><span class="wd-pick-title">AI 영향이 큰 일자리, 늘어난 몫의 80.8%가 수도권인데 20대 자리는 줄었다</span><span class="wd-pick-data">한국은행 AI와 지역 노동시장</span></span><span class="wd-pick-go" aria-hidden="true">→</span></a></li>
-      <li><a class="wd-pick" href="/youth-employment-illusion/"><span class="wd-pick-main"><span class="wd-pick-title">청년 취업자 45개월 연속 감소, 고용률 44.2%는 2010년대 중후반보다 높다</span><span class="wd-pick-data">2026년 7월 고용동향</span></span><span class="wd-pick-go" aria-hidden="true">→</span></a></li>
-      <li><a class="wd-pick" href="/eaps-2025-resting-youth/"><span class="wd-pick-main"><span class="wd-pick-title">'쉬었음' 청년이 다니던 일터 10곳 중 7곳은 직원 30명 미만</span><span class="wd-pick-data">고용이슈 2026 가을호</span></span><span class="wd-pick-go" aria-hidden="true">→</span></a></li>
-      <li><a class="wd-pick" href="/establishment-labor-survey-2026-08/"><span class="wd-pick-main"><span class="wd-pick-title">직장인 10명 중 8명이 다니는 회사, 월급이 물가를 못 따라갔다</span><span class="wd-pick-data">2026년 8월 사업체노동력조사</span></span><span class="wd-pick-go" aria-hidden="true">→</span></a></li>
-      <li><a class="wd-pick" href="/ai-productivity-disconnect/"><span class="wd-pick-main"><span class="wd-pick-title">AI로 일주일에 1.5시간 아끼는데 생산성은 3년째 제자리</span><span class="wd-pick-data">한국은행 'AI 도입은 생산성을 높이는가?'</span></span><span class="wd-pick-go" aria-hidden="true">→</span></a></li>
+      <li><a class="wd-pick" href="/ai-regional-labor-market-2026/"><span class="wd-pick-main"><span class="wd-pick-title">AI 영향이 큰 일자리, 늘어난 몫의 <b>80.8%가 수도권</b>인데 20대 자리는 줄었다</span><span class="wd-pick-data">한국은행 AI와 지역 노동시장</span></span><span class="wd-pick-go" aria-hidden="true">→</span></a></li>
+      <li><a class="wd-pick" href="/youth-employment-illusion/"><span class="wd-pick-main"><span class="wd-pick-title">청년 취업자 45개월 연속 감소, <b>고용률 44.2%</b>는 2010년대 중후반보다 높다</span><span class="wd-pick-data">2026년 7월 고용동향</span></span><span class="wd-pick-go" aria-hidden="true">→</span></a></li>
+      <li><a class="wd-pick" href="/eaps-2025-resting-youth/"><span class="wd-pick-main"><span class="wd-pick-title">'쉬었음' 청년이 다니던 일터 <b>10곳 중 7곳</b>은 직원 30명 미만</span><span class="wd-pick-data">고용이슈 2026 가을호</span></span><span class="wd-pick-go" aria-hidden="true">→</span></a></li>
+      <li><a class="wd-pick" href="/establishment-labor-survey-2026-08/"><span class="wd-pick-main"><span class="wd-pick-title"><b>직장인 10명 중 8명</b>이 다니는 회사, 월급이 물가를 못 따라갔다</span><span class="wd-pick-data">2026년 8월 사업체노동력조사</span></span><span class="wd-pick-go" aria-hidden="true">→</span></a></li>
+      <li><a class="wd-pick" href="/ai-productivity-disconnect/"><span class="wd-pick-main"><span class="wd-pick-title">AI로 <b>일주일에 1.5시간</b> 아끼는데 생산성은 3년째 제자리</span><span class="wd-pick-data">한국은행 'AI 도입은 생산성을 높이는가?'</span></span><span class="wd-pick-go" aria-hidden="true">→</span></a></li>
     </ol>
+    <a class="wd-more" href="/newsletter/">뉴스레터 전체 보기 →</a>
   </div>
 </section>
 

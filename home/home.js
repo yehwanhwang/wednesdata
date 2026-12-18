@@ -2,7 +2,7 @@
    The Ghost "Home" page holds one HTML card: <div id="wednesdata-home"> with the subscribe form inside it, and this
    script. Portal binds that form when the page loads, so the form has to be in the page from the start.
    This script loads home.html from the folder it was itself loaded from, moves the form into the hero, then fills
-   the latest issue's fact card (with its picture from hero/, if there is one) and the list under it from /featured/rss/ (Featured posts whose primary tag is 뉴스레터, as set
+   the hero card (the issue named in CARD_ISSUE with its picture, or else the latest issue) and the list under it from /featured/rss/ (Featured posts whose primary tag is 뉴스레터, as set
    in routes.yaml). Only issues on work and pay are shown: everything sent from CAREER_FROM on, and the earlier
    issues named in CAREER_PAST. If home.html cannot be loaded, a short fallback with the form and two links is
    shown instead; if the feed cannot be read, the issues written in home.html stay. */
@@ -14,6 +14,10 @@
   var CAREER_FROM = Date.UTC(2026, 11, 22, 0, 0);
   var CAREER_PAST = ['eaps-2025-resting-youth', 'input-output-tables-2024', 'education-at-a-glance-2026',
     'establishment-labor-survey-2026-08', 'ai-regional-labor-market-2026'];
+
+  // The issue that stays on the hero card, by the day it was sent (Korean time). Its picture is hero/<that day>.png.
+  // To put another issue there, add its picture to hero/ and change this date.
+  var CARD_ISSUE = '2026-12-23';
 
   var me = document.currentScript;
   var base = me && me.src ? me.src.replace(/[^\/]*$/, '') : 'https://yehwanhwang.github.io/wednesdata/home/';
@@ -52,8 +56,13 @@
         var xml = new DOMParser().parseFromString(text, 'text/xml');
         var items = Array.prototype.slice.call(xml.getElementsByTagName('item')).map(read).filter(onCareer);
         if (!items.length) return;
-        fillLatest(root.querySelector('[data-latest]'), items[0]);
-        if (items.length > 1) fillList(root.querySelector('[data-issues]'), items.slice(1));
+        // The card shows the issue named in CARD_ISSUE with its picture; newer issues then head the list.
+        // Before that issue is out (or once it has left the feed) the card shows the latest issue without a picture.
+        var card = items.filter(function (it) { return dayKey(it.date) === CARD_ISSUE; })[0];
+        var shown = card || items[0];
+        var rest = items.filter(function (it) { return it !== shown; });
+        fillLatest(root.querySelector('[data-latest]'), shown, !!card);
+        if (rest.length) fillList(root.querySelector('[data-issues]'), rest);
       })
       .catch(function () {});
   }
@@ -90,7 +99,7 @@
     return m ? { num: m[1], text: m[2], whole: text } : { num: '', text: text, whole: text };
   }
 
-  function fillLatest(box, it) {
+  function fillLatest(box, it, withPicture) {
     if (!box) return;
     box.href = it.href;
     var num = box.querySelector('.wd-fact-num');
@@ -102,7 +111,7 @@
     setText(box.querySelector('.wd-fact-data'), it.data);
     var pen = box.querySelector('.wd-pen');
     var day = it.date && kst(it.date);
-    if (day && day.year) picture(box, day, it);
+    if (withPicture) picture(box, it);
     if (pen && day) {
       pen.innerHTML = '';
       var d = document.createElement('span');
@@ -113,9 +122,9 @@
     }
   }
 
-  // An issue can have a picture for this card: home/hero/YYYY-MM-DD.png, named by the day it was sent (Korean time).
-  // When that file exists it takes the place of the large number and its sentence; when it does not, they stay.
-  function picture(box, day, it) {
+  // The picture of the issue on the card takes the place of the large number and its sentence.
+  // If the file cannot be loaded, they stay.
+  function picture(box, it) {
     var img = new Image();
     img.className = 'wd-fact-img';
     img.alt = it.fact ? it.fact.whole : it.title;
@@ -126,11 +135,13 @@
       setText(box.querySelector('.wd-fact-title'), it.title);
       box.className += ' wd-fact-pic';
     };
-    img.src = base + 'hero/' + day.year + '-' + two(day.month) + '-' + two(day.day) + '.png';
+    img.src = base + 'hero/' + CARD_ISSUE + '.png';
   }
 
-  function two(n) {
-    return ('0' + n).slice(-2);
+  // "2026-12-23" for a date, in Korean time
+  function dayKey(date) {
+    var day = date && kst(date);
+    return day && day.year ? day.year + '-' + ('0' + day.month).slice(-2) + '-' + ('0' + day.day).slice(-2) : '';
   }
 
   function fillList(box, items) {

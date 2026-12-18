@@ -3,9 +3,9 @@
    Everything inside the page is scoped to #wednesdata-home: the id outranks the Source theme's .gh-content rules
    and the site's code injection, which forces Spoqa Han Sans Neo with !important on element selectors. */
 
-/* Nanum Pen Script for the handwritten line on the latest issue's card. text= limits the download to the glyphs
-   that line can use (digits, 요일, 에 보낸 메일); add a character here before writing it into .wd-pen. */
-@import url('https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&display=swap&text=%200123456789%EA%B8%88%EB%82%B8%EB%A9%94%EB%AA%A9%EB%B3%B4%EC%88%98%EC%97%90%EC%9A%94%EC%9B%94%EC%9D%BC%EC%B0%A8%ED%86%A0%ED%8A%B8%ED%99%94');
+/* Nanum Pen Script for the handwritten line on the hero card. text= limits the download to the glyphs of that
+   line (예를 들면, 이런 숫자를 보냅니다); add a character here before writing it into .wd-pen. */
+@import url('https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&display=swap&text=%20%2C%EB%83%85%EB%8B%88%EB%8B%A4%EB%93%A4%EB%9F%B0%EB%A5%BC%EB%A9%B4%EB%B3%B4%EC%88%AB%EC%98%88%EC%9D%B4%EC%9E%90');
 
 /* Ghost page frame (Source theme): no title block, the card spans the whole width,
    no line under the menu and no gap above the footer, so the header and the hero read as one dark block */
@@ -71,25 +71,12 @@
 #wednesdata-home .wd-form.error .wd-form-error { display: block; }
 #wednesdata-home .wd-form-error:empty::before { content: "메일을 보내지 못했습니다. 주소를 확인하고 다시 시도해 주세요."; }
 
-/* Latest issue as a fact card: the excerpt's leading number, the rest of the excerpt, then the title
-   (filled from /featured/rss/ by home.js) */
-#wednesdata-home .wd-fact { display: flex; flex-direction: column; padding: 36px 36px 32px; border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 14px; background: #262626; box-shadow: 0 24px 56px rgba(0, 0, 0, 0.35); transition: border-color 0.15s; }
-#wednesdata-home .wd-fact:hover { border-color: rgba(255, 204, 0, 0.6); }
+/* Example card beside the form: a handwritten line and one picture from hero/ */
+#wednesdata-home .wd-fact { display: flex; flex-direction: column; padding: 36px 36px 32px; border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 14px; background: #262626; box-shadow: 0 24px 56px rgba(0, 0, 0, 0.35); }
 #wednesdata-home .wd-pen, #wednesdata-home .wd-pen * { font-family: "Nanum Pen Script", "Spoqa Han Sans Neo", sans-serif !important; font-weight: 400; }
 #wednesdata-home .wd-pen { font-size: 28px; line-height: 1.2; color: #ffffff; }
 #wednesdata-home .wd-pen-date { color: #ffcc00; }
-#wednesdata-home .wd-fact-num { margin-top: 28px; font-size: 50px; line-height: 1.2; font-weight: 700; letter-spacing: -0.02em; color: #ffcc00; text-wrap: balance; }
-#wednesdata-home .wd-fact-num.wd-fact-plain { font-size: 32px; line-height: 1.35; color: #ffffff; }
-#wednesdata-home .wd-fact-text { margin-top: 14px; font-size: 19px; line-height: 1.65; color: #ffffff; }
-#wednesdata-home .wd-fact-text:empty { display: none; }
 #wednesdata-home .wd-fact-img { display: block; width: 100%; height: auto; margin-top: 24px; }
-#wednesdata-home .wd-fact-pic .wd-fact-num, #wednesdata-home .wd-fact-pic .wd-fact-text { display: none; }
-#wednesdata-home .wd-fact-foot { margin-top: 32px; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, 0.14); display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; font-size: 14px; line-height: 1.6; }
-#wednesdata-home .wd-fact-title { flex: 1 1 100%; font-size: 16px; font-weight: 700; color: #ffffff; }
-#wednesdata-home .wd-fact-title:empty { display: none; }
-#wednesdata-home .wd-fact-data { color: #a8a8a8; }
-#wednesdata-home .wd-fact-read { margin-left: auto; font-weight: 700; color: #ffffff; }
-#wednesdata-home .wd-fact:hover .wd-fact-read { text-decoration: underline; }
 
 /* Issues on work and pay, one line each (filled from /featured/rss/ by home.js) */
 #wednesdata-home .wd-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 8px 24px; }
@@ -137,10 +124,6 @@
   #wednesdata-home .wd-hero-in { row-gap: 40px; }
   #wednesdata-home .wd-fact { max-width: none; padding: 28px 24px 24px; }
   #wednesdata-home .wd-pen { font-size: 26px; }
-  #wednesdata-home .wd-fact-num { margin-top: 20px; font-size: 38px; }
-  #wednesdata-home .wd-fact-num.wd-fact-plain { font-size: 26px; }
-  #wednesdata-home .wd-fact-text { font-size: 17px; }
-  #wednesdata-home .wd-fact-foot { margin-top: 24px; padding-top: 16px; }
   #wednesdata-home .wd-list { margin-top: 20px; }
   #wednesdata-home .wd-row { grid-template-columns: minmax(0, 1fr); row-gap: 2px; padding: 18px 2px; }
   #wednesdata-home .wd-row-date { font-size: 13px; }

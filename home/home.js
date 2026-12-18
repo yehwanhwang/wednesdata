@@ -109,7 +109,20 @@
     a.appendChild(span('wd-row-date', day ? (now && day.year !== now.year ? day.year + '년 ' : '') + day.month + '월 ' + day.day + '일' : ''));
     var main = span('wd-row-main', '');
     main.appendChild(span('wd-row-title', it.title));
-    if (it.fact) main.appendChild(span('wd-row-fact', it.fact.whole));
+    if (it.fact) {
+      var f = span('wd-row-fact', '');
+      // An excerpt written as "the number. what it counts." shows the number in bold
+      var m = it.fact.whole.match(/^(.{2,18}?\.)\s+(.+)$/);
+      if (m) {
+        var b = document.createElement('b');
+        b.textContent = m[1];
+        f.appendChild(b);
+        f.appendChild(document.createTextNode(' ' + m[2]));
+      } else {
+        f.textContent = it.fact.whole;
+      }
+      main.appendChild(f);
+    }
     a.appendChild(main);
     a.appendChild(span('wd-row-data', it.data));
     li.appendChild(a);

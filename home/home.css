@@ -86,6 +86,7 @@
 #wednesdata-home .wd-row-main { display: flex; flex-direction: column; min-width: 0; }
 #wednesdata-home .wd-row-title { font-size: 20px; line-height: 1.45; font-weight: 700; }
 #wednesdata-home .wd-row-fact { margin-top: 4px; max-width: 40em; font-size: 15px; line-height: 1.65; color: #4a4a4a; }
+#wednesdata-home .wd-row-fact b { font-weight: 700; color: #1b1b1b; }
 #wednesdata-home .wd-row:hover .wd-row-title { text-decoration: underline; }
 #wednesdata-home .wd-row-data { font-size: 14px; line-height: 1.5; color: #737373; text-align: right; }
 

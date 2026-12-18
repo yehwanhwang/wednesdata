@@ -1,9 +1,8 @@
 <!-- Wednesdata home (www.wednesdata.com). home.js loads this file into #wednesdata-home on the Ghost "Home" page.
      The subscribe form is not here: it lives in the Ghost HTML card so that Portal binds it on page load,
-     and home.js moves it into [data-signup]. The card beside it is one example with its picture from hero/
-     (home.js turns data-src into an address in this folder); it is not tied to an issue. The list under the hero is
-     filled from /featured/rss/, limited to issues on work and pay (see CAREER_FROM and CAREER_PAST in home.js);
-     the issues written below stay when the feed cannot be read, so keep them roughly current. -->
+     and home.js moves it into [data-signup]. Nothing here is filled from the feed: the example card (picture in hero/,
+     home.js turns data-src into an address in this folder) and the five picks for first-time readers are fixed.
+     When a pick's title or excerpt changes in Ghost, change it here too. -->
 <section class="wd-hero">
   <div class="wd-in wd-hero-in">
     <div class="wd-hero-text">
@@ -14,7 +13,7 @@
     </div>
     <div class="wd-fact">
       <p class="wd-pen"><span class="wd-pen-date">예를 들면,</span> 이런 숫자를 보냅니다</p>
-      <img class="wd-fact-img" data-src="hero/entry-level-dev-postings.png" width="1152" height="1149" alt="미국 개발자 채용 공고 100개 중 신입 자리는 4.5개입니다. 공고 100개를 칸 100개로 그리면 미국 전체 공고는 46칸이, 개발자 공고는 네 칸 반이 신입 자리입니다. 자료: 인디드 하이어링 랩.">
+      <img class="wd-fact-img" data-src="hero/entry-level-dev-postings.png" width="1152" height="1149" alt="미국 개발자 채용 공고 가운데 신입 자리는 4.5%입니다. 공고를 칸 100개로 나누면 미국 전체 공고는 46칸이, 개발자 공고는 네 칸 반이 신입 자리입니다. 자료: 인디드 하이어링 랩.">
     </div>
   </div>
 </section>
@@ -22,15 +21,15 @@
 <section class="wd-sec">
   <div class="wd-in">
     <div class="wd-head">
-      <h2>지금까지 보낸 메일</h2>
+      <h2>처음이라면 이 다섯 편부터</h2>
       <a class="wd-more" href="/newsletter/">뉴스레터 전체 보기 →</a>
     </div>
-    <ol class="wd-list" data-issues>
-      <li><a class="wd-row" href="/eaps-2025-resting-youth/"><span class="wd-row-date">12월 9일</span><span class="wd-row-main"><span class="wd-row-title">'쉬었음' 청년은 눈이 높아서 쉴까</span><span class="wd-row-fact"><b>열 곳 중 일곱 곳.</b> 쉬는 청년이 떠나온 일터 가운데 직원이 서른 명이 안 되는 곳의 비율입니다.</span></span><span class="wd-row-data">고용이슈 2026 가을호</span></a></li>
-      <li><a class="wd-row" href="/input-output-tables-2024/"><span class="wd-row-date">10월 21일</span><span class="wd-row-main"><span class="wd-row-title">반도체 10억 원어치가 팔려도 일자리 세 개도 못 만든다</span><span class="wd-row-fact"><b>2.9명.</b> 수출의 4분의 1 가까이를 버는 반도체·전자가 10억 원어치마다 부르는 일자리로, 음식점·숙박의 5분의 1 수준입니다.</span></span><span class="wd-row-data">2024년 산업연관표</span></a></li>
-      <li><a class="wd-row" href="/education-at-a-glance-2026/"><span class="wd-row-date">10월 14일</span><span class="wd-row-main"><span class="wd-row-title">가방끈은 가장 긴데, 배움은 왜 가장 짧을까</span><span class="wd-row-fact">지난 한 해 강의나 연수를 받은 한국 직장인은 열 명 중 두 명도 안 됩니다. 청년 열에 일곱이 대학을 나온 나라인데도 말입니다.</span></span><span class="wd-row-data">OECD 교육지표 2026</span></a></li>
-      <li><a class="wd-row" href="/establishment-labor-survey-2026-08/"><span class="wd-row-date">10월 7일</span><span class="wd-row-main"><span class="wd-row-title">직장인 10명 중 8명은 올해 월급이 깎였다</span></span><span class="wd-row-data">2026년 8월 사업체노동력조사</span></a></li>
-      <li><a class="wd-row" href="/ai-regional-labor-market-2026/"><span class="wd-row-date">9월 30일</span><span class="wd-row-main"><span class="wd-row-title">경력 같은 신입을 찾습니다</span></span><span class="wd-row-data">AI와 지역 노동시장</span></a></li>
+    <ol class="wd-picks">
+      <li><a class="wd-pick" href="/ai-regional-labor-market-2026/"><span class="wd-pick-num"><b>80.8%</b><span>AI와 맞닿은 일자리가 늘어난 몫 중 수도권의 비율</span></span><span class="wd-pick-main"><span class="wd-pick-title">AI와 맞닿은 일자리는 늘었는데, 20대 자리는 왜 줄었을까</span><span class="wd-pick-data">한국은행 AI와 지역 노동시장</span></span><span class="wd-pick-go" aria-hidden="true">→</span></a></li>
+      <li><a class="wd-pick" href="/youth-employment-illusion/"><span class="wd-pick-num"><b>44.2%</b><span>2026년 7월 청년 고용률, 2010년대보다 높다</span></span><span class="wd-pick-main"><span class="wd-pick-title">청년 취업자 45개월 연속 감소, 정말 고용 절벽일까</span><span class="wd-pick-data">2026년 7월 고용동향</span></span><span class="wd-pick-go" aria-hidden="true">→</span></a></li>
+      <li><a class="wd-pick" href="/eaps-2025-resting-youth/"><span class="wd-pick-num"><b>10곳 중 7곳</b><span>쉬는 청년이 다니던 일터 중 직원 서른 명 미만</span></span><span class="wd-pick-main"><span class="wd-pick-title">'쉬었음' 청년은 눈이 높아서 쉴까</span><span class="wd-pick-data">고용이슈 2026 가을호</span></span><span class="wd-pick-go" aria-hidden="true">→</span></a></li>
+      <li><a class="wd-pick" href="/establishment-labor-survey-2026-08/"><span class="wd-pick-num"><b>2만 원</b><span>월급이 3% 오른 직장인에게 실제로 남는 인상분</span></span><span class="wd-pick-main"><span class="wd-pick-title">직장인 10명 중 8명, 올해 월급이 물가를 못 따라갔다</span><span class="wd-pick-data">2026년 8월 사업체노동력조사</span></span><span class="wd-pick-go" aria-hidden="true">→</span></a></li>
+      <li><a class="wd-pick" href="/ai-productivity-disconnect/"><span class="wd-pick-num"><b>1.5시간</b><span>AI를 쓰는 직장인이 일주일에 아끼는 시간</span></span><span class="wd-pick-main"><span class="wd-pick-title">AI로 아낀 1.5시간은 왜 퇴근으로 돌아오지 않을까</span><span class="wd-pick-data">한국은행 AI 생산성 분석</span></span><span class="wd-pick-go" aria-hidden="true">→</span></a></li>
     </ol>
   </div>
 </section>
@@ -39,22 +38,10 @@
   <div class="wd-in">
     <h2>수요일 아침, 이런 메일이 갑니다</h2>
     <ol class="wd-points">
-      <li>
-        <h3>떠도는 말을 숫자로 확인합니다</h3>
-        <p>'요즘 신입은 안 뽑는다', 'AI가 일자리를 줄인다' 같은 말이 정말 그런지, 채용 공고와 고용 통계에서 확인되는 만큼만 씁니다. 숫자가 답하지 않는 것은 모른다고 씁니다.</p>
-      </li>
-      <li>
-        <h3>해외의 변화를 한국 숫자와 나란히 놓습니다</h3>
-        <p>해외 채용 공고와 고용 통계에서 눈에 띄는 변화를 고르고, 글 끝 '한국의 숫자'에서 한국은 어떤지 봅니다. 한 달에 한 번은 국내 고용 통계에서 헤드라인에 가려진 숫자를 읽습니다.</p>
-      </li>
-      <li>
-        <h3>새로 뜨는 직업과 일하는 방식도 다룹니다</h3>
-        <p>새로 뽑기 시작한 직업이 어떤 일을 하는지, 얼마나 뽑고 무엇을 준비하면 되는지를 채용 공고와 연봉 자료로 씁니다. 이직과 연봉, 근로시간처럼 일하는 방식의 변화도 같은 방법으로 봅니다.</p>
-      </li>
-      <li>
-        <h3>2분이면 읽고, 출처는 끝까지 남깁니다</h3>
-        <p>글은 짧게 쓰고, 끝의 '숫자의 출처'에 원문으로 바로 건너갈 수 있는 링크를 답니다. 어느 기관의 어느 표에서 온 숫자인지 늘 밝힙니다.</p>
-      </li>
+      <li><h3>떠도는 말을 숫자로</h3><p>'요즘 신입은 안 뽑는다'가 정말인지 채용 공고와 고용 통계로 봅니다.</p></li>
+      <li><h3>해외의 변화와 한국의 숫자</h3><p>해외 편은 늘 '한국의 숫자'로 닫고, 한 달에 한 번은 국내 고용 통계를 읽습니다.</p></li>
+      <li><h3>새로 뜨는 직업과 일하는 방식</h3><p>어떤 일을 하고, 얼마나 뽑고, 무엇을 준비하면 되는지 봅니다.</p></li>
+      <li><h3>2분이면 읽고, 출처는 끝까지</h3><p>끝의 '숫자의 출처'에 원문 링크와 표를 밝힙니다.</p></li>
     </ol>
   </div>
 </section>

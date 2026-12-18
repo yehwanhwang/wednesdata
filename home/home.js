@@ -1,19 +1,12 @@
 /* Wednesdata home (www.wednesdata.com).
    The Ghost "Home" page holds one HTML card: <div id="wednesdata-home"> with the subscribe form inside it, and this
    script. Portal binds that form when the page loads, so the form has to be in the page from the start.
-   This script loads home.html from the folder it was itself loaded from, moves the form into the hero, then fills
-   the list under the hero from /featured/rss/ (Featured posts whose primary tag is 뉴스레터, as set
-   in routes.yaml). Only issues on work and pay are shown: everything sent from CAREER_FROM on, and the earlier
-   issues named in CAREER_PAST. If home.html cannot be loaded, a short fallback with the form and two links is
-   shown instead; if the feed cannot be read, the issues written in home.html stay. */
+   This script loads home.html from the folder it was itself loaded from, moves the form into the hero and points the
+   pictures in home.html at this folder. Everything else in home.html is fixed text; nothing is read from the feed.
+   If home.html cannot be loaded, a short fallback with the form and two links is shown instead. */
 (function () {
   var root = document.getElementById('wednesdata-home');
   if (!root) return;
-
-  // The newsletter narrowed to work and pay with the 2026-12-23 issue (sent 06:00 KST, 21:00 UTC the day before)
-  var CAREER_FROM = Date.UTC(2026, 11, 22, 0, 0);
-  var CAREER_PAST = ['eaps-2025-resting-youth', 'input-output-tables-2024', 'education-at-a-glance-2026',
-    'establishment-labor-survey-2026-08', 'ai-regional-labor-market-2026'];
 
   var me = document.currentScript;
   var base = me && me.src ? me.src.replace(/[^\/]*$/, '') : 'https://yehwanhwang.github.io/wednesdata/home/';
@@ -29,7 +22,7 @@
 
   fetch(base + 'home.html', { cache: 'no-cache' })
     .then(function (r) { return r.ok ? r.text() : Promise.reject(r.status); })
-    .then(function (html) { show(html); fillIssues(); })
+    .then(function (html) { show(html); })
     .catch(function () { show(fallback); });
 
   function show(html) {
@@ -46,109 +39,5 @@
       var target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
       if (target) target.scrollIntoView();
     }
-  }
-
-  function fillIssues() {
-    if (!window.DOMParser) return;
-    fetch('/featured/rss/')
-      .then(function (r) { return r.ok ? r.text() : Promise.reject(r.status); })
-      .then(function (text) {
-        var xml = new DOMParser().parseFromString(text, 'text/xml');
-        var items = Array.prototype.slice.call(xml.getElementsByTagName('item')).map(read).filter(onCareer);
-        if (!items.length) return;
-        fillList(root.querySelector('[data-issues]'), items);
-      })
-      .catch(function () {});
-  }
-
-  function onCareer(it) {
-    if (!it) return false;
-    if (it.date && it.date.getTime() >= CAREER_FROM) return true;
-    var slug = it.href.replace(/[?#].*$/, '').replace(/\/$/, '').split('/').pop();
-    return CAREER_PAST.indexOf(slug) !== -1;
-  }
-
-  // One RSS item: titles are "문장형 제목: 공식 데이터명", so the part after the last ": " becomes the data name
-  function read(item) {
-    var link = childText(item, 'link');
-    var title = childText(item, 'title');
-    if (!link || !title) return null;
-    var cut = title.lastIndexOf(': ');
-    var date = new Date(childText(item, 'pubDate'));
-    return {
-      href: link,
-      title: cut > 0 ? title.slice(0, cut) : title,
-      data: cut > 0 ? title.slice(cut + 2) : '',
-      fact: fact(childText(item, 'description')),
-      date: isNaN(date.getTime()) ? null : date
-    };
-  }
-
-  // The excerpt (RSS description) is shown under the title when it is short. Older issues whose excerpt is long
-  // or a bullet list show none.
-  function fact(text) {
-    text = (text || '').replace(/\s+/g, ' ').trim();
-    if (!text || text.length > 110 || text.charAt(0) === '*') return null;
-    return { whole: text };
-  }
-
-  function fillList(box, items) {
-    if (!box) return;
-    var rows = items.slice(0, 5).map(row);
-    box.innerHTML = '';
-    rows.forEach(function (r) { box.appendChild(r); });
-  }
-
-  function row(it) {
-    var li = document.createElement('li');
-    var a = document.createElement('a');
-    a.className = 'wd-row';
-    a.href = it.href;
-    var day = it.date && kst(it.date);
-    var now = kst(new Date());
-    a.appendChild(span('wd-row-date', day ? (now && day.year !== now.year ? day.year + '년 ' : '') + day.month + '월 ' + day.day + '일' : ''));
-    var main = span('wd-row-main', '');
-    main.appendChild(span('wd-row-title', it.title));
-    if (it.fact) {
-      var f = span('wd-row-fact', '');
-      // An excerpt written as "the number. what it counts." shows the number in bold
-      var m = it.fact.whole.match(/^(.{2,18}?\.)\s+(.+)$/);
-      if (m) {
-        var b = document.createElement('b');
-        b.textContent = m[1];
-        f.appendChild(b);
-        f.appendChild(document.createTextNode(' ' + m[2]));
-      } else {
-        f.textContent = it.fact.whole;
-      }
-      main.appendChild(f);
-    }
-    a.appendChild(main);
-    a.appendChild(span('wd-row-data', it.data));
-    li.appendChild(a);
-    return li;
-  }
-
-  // Year, month, day and weekday of a date in Korean time (posts go out at 06:00 KST, 21:00 UTC the day before)
-  function kst(date) {
-    var out = {};
-    try {
-      new Intl.DateTimeFormat('ko-KR', { timeZone: 'Asia/Seoul', year: 'numeric', month: 'numeric', day: 'numeric', weekday: 'long' })
-        .formatToParts(date)
-        .forEach(function (p) { out[p.type] = p.value; });
-    } catch (e) { return null; }
-    return out.month && out.day ? out : null;
-  }
-
-  function childText(item, tag) {
-    var el = item.getElementsByTagName(tag)[0];
-    return el ? el.textContent.trim() : '';
-  }
-
-  function span(cls, text) {
-    var s = document.createElement('span');
-    s.className = cls;
-    s.textContent = text;
-    return s;
   }
 })();

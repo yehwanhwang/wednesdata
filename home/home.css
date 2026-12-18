@@ -80,21 +80,25 @@
 
 /* Issues on work and pay, one line each (filled from /featured/rss/ by home.js) */
 #wednesdata-home .wd-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 8px 24px; }
-#wednesdata-home .wd-list { margin-top: 28px; border-top: 2px solid #1b1b1b; }
-#wednesdata-home .wd-row { display: grid; grid-template-columns: 96px minmax(0, 1fr) auto; align-items: baseline; column-gap: 24px; padding: 22px 4px; border-bottom: 1px solid #e0e0e0; }
-#wednesdata-home .wd-row-date { font-size: 14px; line-height: 1.5; color: #737373; }
-#wednesdata-home .wd-row-main { display: flex; flex-direction: column; min-width: 0; }
-#wednesdata-home .wd-row-title { font-size: 20px; line-height: 1.45; font-weight: 700; }
-#wednesdata-home .wd-row-fact { margin-top: 4px; max-width: 40em; font-size: 15px; line-height: 1.65; color: #4a4a4a; }
-#wednesdata-home .wd-row-fact b { font-weight: 700; color: #1b1b1b; }
-#wednesdata-home .wd-row:hover .wd-row-title { text-decoration: underline; }
-#wednesdata-home .wd-row-data { font-size: 14px; line-height: 1.5; color: #737373; text-align: right; }
 
-/* What the newsletter sends: four points, two by two */
-#wednesdata-home .wd-points { margin-top: 40px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 64px; }
-#wednesdata-home .wd-points li { padding-left: 20px; border-left: 3px solid #ffcc00; }
-#wednesdata-home .wd-points h3 { font-size: 20px; line-height: 1.45; font-weight: 700; }
-#wednesdata-home .wd-points p { margin-top: 6px; font-size: 16px; line-height: 1.75; color: #4a4a4a; }
+/* Five picks for first-time readers: the number and what it counts, then the title and the data */
+#wednesdata-home .wd-picks { margin-top: 28px; border-top: 2px solid #1b1b1b; }
+#wednesdata-home .wd-pick { display: grid; grid-template-columns: 300px minmax(0, 1fr) auto; align-items: center; column-gap: 40px; padding: 24px 4px; border-bottom: 1px solid #e0e0e0; }
+#wednesdata-home .wd-pick-num { display: flex; flex-direction: column; gap: 4px; }
+#wednesdata-home .wd-pick-num b { align-self: flex-start; font-size: 34px; line-height: 1.15; font-weight: 700; letter-spacing: -0.02em; background: linear-gradient(transparent 62%, #ffcc00 62%, #ffcc00 92%, transparent 92%); }
+#wednesdata-home .wd-pick-num span { font-size: 14px; line-height: 1.5; color: #737373; }
+#wednesdata-home .wd-pick-main { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+#wednesdata-home .wd-pick-title { font-size: 20px; line-height: 1.45; font-weight: 700; text-wrap: balance; }
+#wednesdata-home .wd-pick-data { font-size: 14px; line-height: 1.5; color: #737373; }
+#wednesdata-home .wd-pick-go { font-size: 20px; font-weight: 700; color: #b0b0b0; transition: transform 0.15s, color 0.15s; }
+#wednesdata-home .wd-pick:hover .wd-pick-title { text-decoration: underline; }
+#wednesdata-home .wd-pick:hover .wd-pick-go { color: #1b1b1b; transform: translateX(4px); }
+
+/* What the newsletter sends: four short points in a row */
+#wednesdata-home .wd-points { margin-top: 36px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; }
+#wednesdata-home .wd-points li { padding-top: 16px; border-top: 3px solid #ffcc00; }
+#wednesdata-home .wd-points h3 { font-size: 18px; line-height: 1.45; font-weight: 700; }
+#wednesdata-home .wd-points p { margin-top: 6px; font-size: 15px; line-height: 1.7; color: #4a4a4a; }
 
 /* Collaboration band, right above the theme's dark footer */
 #wednesdata-home .wd-collab { padding: 64px 0; background: #ffffff; }
@@ -107,6 +111,8 @@
 @media (max-width: 959px) {
   #wednesdata-home .wd-hero-in { grid-template-columns: minmax(0, 1fr); row-gap: 48px; }
   #wednesdata-home .wd-fact { max-width: 520px; }
+  #wednesdata-home .wd-points { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #wednesdata-home .wd-pick { grid-template-columns: 220px minmax(0, 1fr) auto; column-gap: 28px; }
 }
 
 /* Phones: the same 767px breakpoint the Source theme uses for its navigation */
@@ -125,15 +131,16 @@
   #wednesdata-home .wd-hero-in { row-gap: 40px; }
   #wednesdata-home .wd-fact { max-width: none; padding: 28px 24px 24px; }
   #wednesdata-home .wd-pen { font-size: 26px; }
-  #wednesdata-home .wd-list { margin-top: 20px; }
-  #wednesdata-home .wd-row { grid-template-columns: minmax(0, 1fr); row-gap: 2px; padding: 18px 2px; }
-  #wednesdata-home .wd-row-date { font-size: 13px; }
-  #wednesdata-home .wd-row-title { font-size: 17px; }
-  #wednesdata-home .wd-row-fact { font-size: 14px; }
-  #wednesdata-home .wd-row-data { margin-top: 4px; font-size: 13px; text-align: left; }
-  #wednesdata-home .wd-points { margin-top: 28px; grid-template-columns: minmax(0, 1fr); gap: 24px; }
-  #wednesdata-home .wd-points li { padding-left: 16px; }
-  #wednesdata-home .wd-points h3 { font-size: 18px; }
+  #wednesdata-home .wd-picks { margin-top: 20px; }
+  #wednesdata-home .wd-pick { grid-template-columns: minmax(0, 1fr) auto; row-gap: 10px; column-gap: 16px; padding: 20px 2px; }
+  #wednesdata-home .wd-pick-num { grid-column: 1 / -1; }
+  #wednesdata-home .wd-pick-num b { font-size: 28px; }
+  #wednesdata-home .wd-pick-num span { font-size: 13px; }
+  #wednesdata-home .wd-pick-title { font-size: 17px; }
+  #wednesdata-home .wd-pick-data { font-size: 13px; }
+  #wednesdata-home .wd-points { margin-top: 24px; grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  #wednesdata-home .wd-points li { padding-top: 12px; }
+  #wednesdata-home .wd-points h3 { font-size: 17px; }
   #wednesdata-home .wd-points p { font-size: 15px; }
   #wednesdata-home .wd-collab { padding: 56px 0; }
   #wednesdata-home .wd-collab-lead { font-size: 19px; }

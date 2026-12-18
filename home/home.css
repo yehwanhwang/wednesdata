@@ -132,7 +132,7 @@
   #wednesdata-home .wd-pick-title { font-size: 17px; }
   #wednesdata-home .wd-pick-data { font-size: 13px; }
   #wednesdata-home .wd-points { margin-top: 24px; grid-template-columns: minmax(0, 1fr); gap: 20px; }
-  #wednesdata-home .wd-points li { padding-top: 12px; }
+  #wednesdata-home .wd-points li { padding-top: 0; padding-left: 16px; border-top: 0; border-left: 3px solid #ffcc00; }
   #wednesdata-home .wd-points h3 { font-size: 17px; }
   #wednesdata-home .wd-points p { font-size: 15px; }
   #wednesdata-home .wd-collab { padding: 56px 0; }

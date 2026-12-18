@@ -1,12 +1,14 @@
-# 웬즈데이터 홈
+# 웬즈데이터 홈·서비스 소개·광고 문의
 
-www.wednesdata.com 첫 화면입니다. 내용은 Ghost가 아니라 여기에 두어, Ghost 페이지를 고치지 않고 커밋 하나로 바꿀 수 있습니다.
+www.wednesdata.com 첫 화면과 서비스 소개(/about/), 광고 문의(/contact-us/) 페이지입니다. 내용은 Ghost가 아니라 여기에 두어, Ghost 페이지를 고치지 않고 커밋 하나로 바꿀 수 있습니다.
 
 | 파일 | 내용 |
 |---|---|
 | `home.html` | 홈 본문(히어로와 예시 카드, 처음이라면 이 글부터, 메일 소개, 광고). 모두 고정 문구입니다 |
 | `home.css` | 스타일. 모두 `#wednesdata-home` 아래로 한정하고, Ghost 페이지 틀(제목 숨김, 전체 폭, 메뉴 아래 선)만 따로 덮어씁니다 |
-| `home.js` | `home.html`을 불러와 넣고, 구독 폼을 히어로로 옮기고, 그림 주소를 이 폴더로 맞춥니다. 피드는 읽지 않습니다 |
+| `about.html` | 서비스 소개 본문(히어로와 구독 폼, 무엇을 다루나요, 어떻게 쓰나요, 왜 수요일인가요와 만드는 사람, 광고 띠) |
+| `contact.html` | 광고 문의 본문(히어로, 소개할 수 있는 데이터, 광고 글을 만드는 네 단계, 문의 폼 자리) |
+| `home.js` | Ghost 카드의 `data-page`(home·about·contact, 없으면 home)에 맞는 파일을 불러와 넣고, 구독 폼은 `[data-signup]`, 그 밖의 폼(광고 문의 폼)은 `[data-form]` 자리로 옮기고, 그림 주소를 이 폴더로 맞춥니다. 피드는 읽지 않습니다 |
 
 | `hero/` | 예전 히어로 카드 그림. 지금 카드는 `home.html` 안의 글자와 SVG로 그리므로 쓰지 않습니다 |
 
@@ -26,6 +28,10 @@ www.wednesdata.com 첫 화면입니다. 내용은 Ghost가 아니라 여기에 �
 | `--wd-title` | 20px | 18px | 한 줄 소개, 히어로 설명, 글 제목, 칸 제목, 광고 문구, 카드의 숫자 |
 | `--wd-body` | 16px | 16px | 본문, 버튼, 입력 칸 |
 | `--wd-small` | 14px | 14px | 자료 이름, 안내 문구, 라벨 |
+
+## 서비스 소개·광고 문의 페이지
+
+slug가 `about`, `contact-us`인 Ghost 페이지에 홈과 같은 HTML 카드 하나만 둡니다(대표 이미지 없음, 제목은 `home.css`가 숨깁니다). 다른 점은 `data-page`와 카드 안의 폼뿐입니다. 서비스 소개 카드에는 홈과 같은 구독 폼을, 광고 문의 카드에는 Formspree 문의 폼(`class="wd-cform"`, 칸은 `wd-field`·`wd-input wd-input-line`·`wd-textarea`)을 넣습니다. 문의 폼 문구는 Ghost에서 고칩니다. 두 카드는 `home.css?v=2`, `home.js?v=2`처럼 주소 끝에 버전을 붙여, GitHub Pages가 옛 `home.js`를 캐시해 두었을 때도 새 파일을 받게 합니다.
 
 ## Ghost에서 쓰는 방법
 

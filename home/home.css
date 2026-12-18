@@ -161,8 +161,7 @@
 #wednesdata-home .wd-steps p { font-size: var(--wd-body); line-height: 1.7; color: #1b1b1b; }
 
 /* Enquiry form (its markup is in the Ghost card; home.js moves it into [data-form]) */
-#wednesdata-home .wd-ask { max-width: 720px; }
-#wednesdata-home .wd-ask-form { margin-top: 32px; }
+#wednesdata-home .wd-ask-form { max-width: 720px; margin-top: 32px; }
 #wednesdata-home .wd-field { display: block; margin-bottom: 24px; }
 #wednesdata-home .wd-field-label { display: block; margin-bottom: 8px; font-size: var(--wd-small); line-height: 1.5; font-weight: 700; color: #1b1b1b; }
 #wednesdata-home .wd-field-note { display: block; margin: -4px 0 8px; font-size: var(--wd-small); line-height: 1.5; color: #737373; }

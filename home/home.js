@@ -15,7 +15,7 @@
     '<section class="wd-hero"><div class="wd-in">' +
     '<p class="wd-eyebrow">통계로 읽는 커리어 트렌드</p>' +
     '<div class="wd-signup" data-signup></div>' +
-    '<p class="wd-fallback"><a href="/blog/">전체 글 보기</a> · <a href="/contact-us/">협업 문의</a></p>' +
+    '<p class="wd-fallback"><a href="/blog/">전체 글 보기</a> · <a href="/contact-us/">광고 문의</a></p>' +
     '</div></section>';
 
   if (!window.fetch) { show(fallback); return; }

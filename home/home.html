@@ -1,109 +1,56 @@
 <!-- Wednesdata home (www.wednesdata.com). home.js loads this file into #wednesdata-home on the Ghost "Home" page.
      The subscribe form is not here: it lives in the Ghost HTML card so that Portal binds it on page load,
-     and home.js moves it into [data-signup]. The latest issue and the four issues before it are filled from
-     /featured/rss/; the issues written below stay when the feed cannot be read, so keep them roughly current. -->
+     and home.js moves it into [data-signup]. Nothing here is filled from the feed: the example card (picture in hero/,
+     home.js turns data-src into an address in this folder) and the five picks for first-time readers are fixed.
+     When a pick's title or excerpt changes in Ghost, change it here too. -->
 <section class="wd-hero">
   <div class="wd-in wd-hero-in">
     <div class="wd-hero-text">
-      <p class="wd-eyebrow">2025년 6월부터 매주 수요일 아침 6시, 메일 한 통</p>
-      <h1>뉴스는 너무 빠르고,<br> 보고서는 너무 두껍습니다</h1>
-      <p class="wd-lead">그 사이에서 매주, 국가데이터처·한국은행·OECD의 발표 가운데 하나를 골라 차트 한 장과 3분 글로 풀어 보냅니다. 월급과 집, 하루의 시간처럼 당신의 자리에 닿는 데서 시작합니다.</p>
+      <p class="wd-eyebrow">통계로 읽는 커리어 트렌드</p>
+      <h1>짐작 대신 숫자로 보는<br> 일자리의 변화</h1>
+      <p class="wd-lead">신입 채용은 정말 줄었는지, AI는 어떤 일을 바꾸고 있는지, 새로 뜨는 직업은 무엇인지. 채용 공고와 고용 통계에서 찾은 변화 하나를 매주 수요일 아침에 메일로 보냅니다.</p>
       <div class="wd-signup" data-signup></div>
     </div>
-    <figure class="wd-latest" data-latest>
-      <a class="wd-latest-img" href="/income-mobility-statistics-2024/" tabindex="-1" aria-hidden="true">
-        <img src="https://storage.ghost.io/c/61/eb/61eb60a5-a554-4470-9fcb-6ca5efc4576b/content/images/size/w960/format/webp/2026/11/lead_income_mobility_2017_2024.png" width="1080" height="1440" alt="">
-      </a>
-      <figcaption>
-        <p class="wd-pen"><span class="wd-pen-date">11월 4일</span> 수요일에 보낸 차트</p>
-        <a class="wd-latest-title" href="/income-mobility-statistics-2024/">부자는 망해도 3년은 갈까</a>
-        <p class="wd-latest-meta"><span class="wd-latest-data">2024년 소득이동통계</span><a class="wd-latest-read" href="/income-mobility-statistics-2024/">읽기 →</a></p>
-      </figcaption>
-    </figure>
+    <div class="wd-fact">
+      <p class="wd-pen"><span class="wd-pen-date">예를 들면,</span> 이런 숫자를 보냅니다</p>
+      <img class="wd-fact-img" data-src="hero/entry-level-dev-postings.png" width="1152" height="1149" alt="미국 개발자 채용 공고 가운데 신입 자리는 4.5%입니다. 공고를 칸 100개로 나누면 미국 전체 공고는 46칸이, 개발자 공고는 네 칸 반이 신입 자리입니다. 자료: 인디드 하이어링 랩.">
+    </div>
   </div>
 </section>
 
 <section class="wd-sec">
   <div class="wd-in">
     <div class="wd-head">
-      <h2>최근 발행</h2>
+      <h2>처음이라면 이 다섯 편부터</h2>
       <a class="wd-more" href="/newsletter/">뉴스레터 전체 보기 →</a>
     </div>
-    <div class="wd-issues" data-issues>
-      <a class="wd-issue" href="/time-use-survey-2024-parenthood/">
-        <img src="https://storage.ghost.io/c/61/eb/61eb60a5-a554-4470-9fcb-6ca5efc4576b/content/images/size/w600/format/webp/2026/10/time_use_parenthood_lead_chart_v14.png" width="600" height="800" alt="" loading="lazy">
-        <span class="wd-issue-date">10월 28일</span>
-        <span class="wd-issue-title">아이가 오면 아빠는 게임을, 엄마는 유튜브를 끈다</span>
-        <span class="wd-issue-data">2024년 생활시간조사</span>
-      </a>
-      <a class="wd-issue" href="/input-output-tables-2024/">
-        <img src="https://storage.ghost.io/c/61/eb/61eb60a5-a554-4470-9fcb-6ca5efc4576b/content/images/size/w600/format/webp/2026/10/Cover-3.png" width="600" height="800" alt="" loading="lazy">
-        <span class="wd-issue-date">10월 21일</span>
-        <span class="wd-issue-title">반도체 10억 원어치가 팔려도 일자리 세 개도 못 만든다</span>
-        <span class="wd-issue-data">2024년 산업연관표</span>
-      </a>
-      <a class="wd-issue" href="/education-at-a-glance-2026/">
-        <img src="https://storage.ghost.io/c/61/eb/61eb60a5-a554-4470-9fcb-6ca5efc4576b/content/images/size/w600/format/webp/2026/10/Cover-2.png" width="600" height="800" alt="" loading="lazy">
-        <span class="wd-issue-date">10월 14일</span>
-        <span class="wd-issue-title">가방끈은 가장 긴데, 배움은 왜 가장 짧을까</span>
-        <span class="wd-issue-data">OECD 교육지표 2026</span>
-      </a>
-      <a class="wd-issue" href="/establishment-labor-survey-2026-08/">
-        <img src="https://storage.ghost.io/c/61/eb/61eb60a5-a554-4470-9fcb-6ca5efc4576b/content/images/size/w600/format/webp/2026/10/wage-2026-07_lead.png" width="600" height="800" alt="" loading="lazy">
-        <span class="wd-issue-date">10월 7일</span>
-        <span class="wd-issue-title">직장인 10명 중 8명은 올해 월급이 깎였다</span>
-        <span class="wd-issue-data">2026년 8월 사업체노동력조사</span>
-      </a>
-    </div>
-  </div>
-</section>
-
-<section class="wd-sec">
-  <div class="wd-in">
-    <h2>글은 이렇게 씁니다</h2>
-    <ol class="wd-format">
-      <li>
-        <span class="wd-num">01</span>
-        <h3>차트가 먼저 말합니다</h3>
-        <p>결론은 그림 한 장이 말하고, 글은 그림이 말하지 못한 '왜'만 3분 길이로 씁니다. 숫자는 월급·시간·횟수처럼 당신의 단위로 바꿔 셉니다.</p>
-      </li>
-      <li>
-        <span class="wd-num">02</span>
-        <h3>출처는 쪽수까지 적습니다</h3>
-        <p>국가데이터처·한국은행·OECD 같은 기관의 공식 발표만 다루고, 어느 표의 몇 쪽에서 가져왔는지 글 끝에 남깁니다. 원문으로 바로 건너갈 수 있습니다.</p>
-      </li>
+    <ol class="wd-picks">
+      <li><a class="wd-pick" href="/ai-regional-labor-market-2026/"><span class="wd-pick-main"><span class="wd-pick-title">AI 영향이 큰 일자리, 늘어난 몫의 80.8%가 수도권인데 20대 자리는 줄었다</span><span class="wd-pick-data">한국은행 AI와 지역 노동시장</span></span><span class="wd-pick-go" aria-hidden="true">→</span></a></li>
+      <li><a class="wd-pick" href="/youth-employment-illusion/"><span class="wd-pick-main"><span class="wd-pick-title">청년 취업자 45개월 연속 감소, 고용률 44.2%는 2010년대 중후반보다 높다</span><span class="wd-pick-data">2026년 7월 고용동향</span></span><span class="wd-pick-go" aria-hidden="true">→</span></a></li>
+      <li><a class="wd-pick" href="/eaps-2025-resting-youth/"><span class="wd-pick-main"><span class="wd-pick-title">'쉬었음' 청년이 다니던 일터 10곳 중 7곳은 직원 30명 미만</span><span class="wd-pick-data">고용이슈 2026 가을호</span></span><span class="wd-pick-go" aria-hidden="true">→</span></a></li>
+      <li><a class="wd-pick" href="/establishment-labor-survey-2026-08/"><span class="wd-pick-main"><span class="wd-pick-title">직장인 10명 중 8명, 올해 월급이 물가를 못 따라갔다</span><span class="wd-pick-data">2026년 8월 사업체노동력조사</span></span><span class="wd-pick-go" aria-hidden="true">→</span></a></li>
+      <li><a class="wd-pick" href="/ai-productivity-disconnect/"><span class="wd-pick-main"><span class="wd-pick-title">AI로 일주일에 1.5시간 아끼는데 생산성은 3년째 제자리</span><span class="wd-pick-data">한국은행 'AI 도입은 생산성을 높이는가?'</span></span><span class="wd-pick-go" aria-hidden="true">→</span></a></li>
     </ol>
   </div>
 </section>
 
 <section class="wd-sec wd-gray">
   <div class="wd-in">
-    <h2>뉴스레터 밖에도</h2>
-    <div class="wd-tiles">
-      <a class="wd-tile" href="/note/">
-        <h3>노트</h3>
-        <p>뉴스레터에서 덜어낸 지표의 정의와 현상을 1~2분에 읽히게 정리합니다. 검색해서 오신 분이 찾는 답을 첫 문단에 씁니다.</p>
-        <span class="wd-more">노트 보기 →</span>
-      </a>
-      <a class="wd-tile" href="/data/">
-        <h3>데이터</h3>
-        <p>리드 차트에 쓴 숫자를 엑셀 한 파일로 공개합니다. 변수 설명과 출처, 이용 조건까지 한 파일 안에 있습니다.</p>
-        <span class="wd-more">데이터 보기 →</span>
-      </a>
-      <a class="wd-tile" href="/curation/">
-        <h3>큐레이션</h3>
-        <p>팩트 체크, 마음을 움직이는 숫자처럼 주제로 묶은 뉴스레터를 한곳에서 읽을 수 있습니다.</p>
-        <span class="wd-more">큐레이션 보기 →</span>
-      </a>
-    </div>
+    <h2>수요일 아침, 이런 메일이 갑니다</h2>
+    <ol class="wd-points">
+      <li><h3>떠도는 말을 숫자로</h3><p>'요즘 신입은 안 뽑는다'가 정말인지 채용 공고와 고용 통계로 봅니다.</p></li>
+      <li><h3>해외의 변화와 한국의 숫자</h3><p>해외 편은 늘 '한국의 숫자'로 닫고, 한 달에 한 번은 국내 고용 통계를 읽습니다.</p></li>
+      <li><h3>새로 뜨는 직업과 일하는 방식</h3><p>어떤 일을 하고, 얼마나 뽑고, 무엇을 준비하면 되는지 봅니다.</p></li>
+      <li><h3>2분이면 읽고, 출처는 끝까지</h3><p>끝의 '숫자의 출처'에 원문 링크와 표를 밝힙니다.</p></li>
+    </ol>
   </div>
 </section>
 
-<section class="wd-collab wd-collab-white">
+<section class="wd-collab">
   <div class="wd-in wd-collab-in">
     <div class="wd-collab-text">
       <p class="wd-label">협업</p>
-      <p class="wd-collab-lead">기관과 기업이 발표한 데이터가 보도자료 한 장에 머물러 있다면, 독자의 자리에 닿는 이야기로 함께 풀어 봅니다.</p>
+      <p class="wd-collab-lead">채용과 고용 데이터를 가진 기관과 기업이라면, 그 숫자를 일하는 사람이 읽는 이야기로 함께 풀어 봅니다.</p>
     </div>
     <a class="wd-btn wd-btn-dark" href="/contact-us/">협업 문의</a>
   </div>

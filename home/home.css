@@ -3,9 +3,9 @@
    Everything inside the page is scoped to #wednesdata-home: the id outranks the Source theme's .gh-content rules
    and the site's code injection, which forces Spoqa Han Sans Neo with !important on element selectors. */
 
-/* Nanum Pen Script for the handwritten line under the latest chart. text= limits the download to the glyphs
-   that line can use (digits, 요일, 에 보낸 차트); add a character here before writing it into .wd-pen. */
-@import url('https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&display=swap&text=%200123456789%EA%B8%88%EB%82%B8%EB%AA%A9%EB%B3%B4%EC%88%98%EC%97%90%EC%9A%94%EC%9B%94%EC%9D%BC%EC%B0%A8%ED%86%A0%ED%8A%B8%ED%99%94');
+/* Nanum Pen Script for the handwritten line on the hero card. text= limits the download to the glyphs of that
+   line (예를 들면, 이런 숫자를 보냅니다); add a character here before writing it into .wd-pen. */
+@import url('https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&display=swap&text=%20%2C%EB%83%85%EB%8B%88%EB%8B%A4%EB%93%A4%EB%9F%B0%EB%A5%BC%EB%A9%B4%EB%B3%B4%EC%88%AB%EC%98%88%EC%9D%B4%EC%9E%90');
 
 /* Ghost page frame (Source theme): no title block, the card spans the whole width,
    no line under the menu and no gap above the footer, so the header and the hero read as one dark block */
@@ -29,20 +29,19 @@
 #wednesdata-home ol { list-style: none; }
 #wednesdata-home a { color: inherit; text-decoration: none; box-shadow: none; }
 #wednesdata-home a:focus-visible { outline: 2px solid #ffcc00; outline-offset: 3px; }
-#wednesdata-home img { display: block; width: 100%; height: auto; margin: 0; }
 
 #wednesdata-home .wd-in { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
 #wednesdata-home .wd-sec { padding: 96px 0; }
 #wednesdata-home .wd-gray { background: #f4f4f4; }
-#wednesdata-home h2 { font-size: 30px; line-height: 1.3; font-weight: 700; letter-spacing: -0.01em; }
+#wednesdata-home h2 { font-size: 30px; line-height: 1.3; font-weight: 700; letter-spacing: -0.01em; text-wrap: balance; }
 #wednesdata-home .wd-more { font-size: 15px; font-weight: 700; white-space: nowrap; }
 #wednesdata-home .wd-more:hover { text-decoration: underline; }
 
 /* Hero: starts in the navigation bar's #1b1b1b and darkens only slightly toward the bottom */
-#wednesdata-home .wd-hero { background: linear-gradient(180deg, #1b1b1b 0%, #1b1b1b 45%, #242424 100%); color: #ffffff; padding: 64px 0 80px; }
-#wednesdata-home .wd-hero-in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 400px); column-gap: 72px; align-items: center; }
-#wednesdata-home .wd-eyebrow { font-size: 15px; font-weight: 500; line-height: 1.5; color: #a8a8a8; }
-#wednesdata-home .wd-hero h1 { margin-top: 16px; font-size: 54px; line-height: 1.2; font-weight: 700; letter-spacing: -0.025em; color: #ffffff; }
+#wednesdata-home .wd-hero { background: #1b1b1b; color: #ffffff; padding: 72px 0 88px; }
+#wednesdata-home .wd-hero-in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 440px); column-gap: 72px; align-items: center; }
+#wednesdata-home .wd-eyebrow { font-size: 16px; font-weight: 700; line-height: 1.5; color: #ffcc00; }
+#wednesdata-home .wd-hero h1 { margin-top: 16px; font-size: 54px; line-height: 1.22; font-weight: 700; letter-spacing: -0.025em; color: #ffffff; }
 #wednesdata-home .wd-lead { margin-top: 24px; max-width: 34em; font-size: 18px; line-height: 1.75; color: #cfcfcf; }
 #wednesdata-home .wd-signup { margin-top: 36px; max-width: 520px; }
 #wednesdata-home .wd-fallback { margin-top: 28px; font-size: 15px; color: #cfcfcf; }
@@ -72,60 +71,44 @@
 #wednesdata-home .wd-form.error .wd-form-error { display: block; }
 #wednesdata-home .wd-form-error:empty::before { content: "메일을 보내지 못했습니다. 주소를 확인하고 다시 시도해 주세요."; }
 
-/* Latest issue (filled from /featured/rss/ by home.js) */
-#wednesdata-home .wd-latest-img { display: block; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 6px; background: #1b1b1b; box-shadow: 0 24px 56px rgba(0, 0, 0, 0.45); }
-#wednesdata-home .wd-latest-img img, #wednesdata-home .wd-issue img { aspect-ratio: 3 / 4; object-fit: cover; }
-#wednesdata-home .wd-latest figcaption { margin-top: 18px; padding: 0; display: flex; flex-direction: column; font-size: 16px; text-align: left; }
+/* Example card beside the form: a handwritten line and one picture from hero/ */
+#wednesdata-home .wd-fact { display: flex; flex-direction: column; padding: 36px 36px 32px; border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 14px; background: #262626; box-shadow: 0 24px 56px rgba(0, 0, 0, 0.35); }
 #wednesdata-home .wd-pen, #wednesdata-home .wd-pen * { font-family: "Nanum Pen Script", "Spoqa Han Sans Neo", sans-serif !important; font-weight: 400; }
 #wednesdata-home .wd-pen { font-size: 28px; line-height: 1.2; color: #ffffff; }
 #wednesdata-home .wd-pen-date { color: #ffcc00; }
-#wednesdata-home .wd-latest-title { margin-top: 8px; font-size: 18px; line-height: 1.5; font-weight: 700; color: #ffffff; }
-#wednesdata-home .wd-latest-title:hover { text-decoration: underline; }
-#wednesdata-home .wd-latest-meta { margin-top: 2px; display: flex; flex-wrap: wrap; gap: 0 12px; font-size: 14px; line-height: 1.5; }
-#wednesdata-home .wd-latest-data { color: #a8a8a8; }
-#wednesdata-home .wd-latest-read { font-weight: 700; color: #ffffff; }
-#wednesdata-home .wd-latest-read:hover { text-decoration: underline; }
-/* An issue without a feature image gets a dark card with its data name instead of a chart */
-#wednesdata-home .wd-noimg { aspect-ratio: 3 / 4; display: flex; align-items: center; justify-content: center; padding: 24px; border-radius: 6px; background: #1b1b1b; color: #ffffff; font-size: 18px; font-weight: 700; line-height: 1.5; text-align: center; }
+#wednesdata-home .wd-fact-img { display: block; width: 100%; height: auto; margin-top: 24px; }
 
-/* How each issue is made */
-#wednesdata-home .wd-format { margin-top: 40px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px 64px; }
-#wednesdata-home .wd-num { display: inline-block; padding-bottom: 4px; border-bottom: 3px solid #ffcc00; font-size: 14px; font-weight: 700; line-height: 1.4; }
-#wednesdata-home .wd-format h3 { margin-top: 16px; font-size: 21px; line-height: 1.4; font-weight: 700; }
-#wednesdata-home .wd-format p { margin-top: 8px; font-size: 16px; line-height: 1.75; color: #4a4a4a; }
-
-/* The four issues before the latest (filled from /featured/rss/ by home.js) */
+/* Issues on work and pay, one line each (filled from /featured/rss/ by home.js) */
 #wednesdata-home .wd-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 8px 24px; }
-#wednesdata-home .wd-issues { margin-top: 32px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px 24px; }
-#wednesdata-home .wd-issue { display: flex; flex-direction: column; min-width: 0; }
-#wednesdata-home .wd-issue img { border-radius: 6px; background: #1b1b1b; }
-#wednesdata-home .wd-issue-date { margin-top: 14px; font-size: 13px; line-height: 1.5; color: #737373; }
-#wednesdata-home .wd-issue-title { margin-top: 4px; font-size: 16px; line-height: 1.5; font-weight: 700; }
-#wednesdata-home .wd-issue:hover .wd-issue-title { text-decoration: underline; }
-#wednesdata-home .wd-issue-data { margin-top: 4px; font-size: 13px; line-height: 1.5; color: #737373; }
 
-/* Notes, data, curation */
-#wednesdata-home .wd-tiles { margin-top: 32px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
-#wednesdata-home .wd-tile { display: flex; flex-direction: column; min-width: 0; padding: 28px 28px 24px; border: 1px solid #e0e0e0; border-radius: 10px; transition: border-color 0.15s; }
-#wednesdata-home .wd-tile:hover { border-color: #1b1b1b; }
-#wednesdata-home .wd-tile h3 { font-size: 21px; line-height: 1.4; font-weight: 700; }
-#wednesdata-home .wd-tile p { margin-top: 10px; font-size: 15px; line-height: 1.75; color: #4a4a4a; }
-#wednesdata-home .wd-tile .wd-more { margin-top: auto; padding-top: 20px; }
+/* Five picks for first-time readers: the title as the newsletter writes it, and the data under it */
+#wednesdata-home .wd-picks { margin-top: 28px; border-top: 2px solid #1b1b1b; }
+#wednesdata-home .wd-pick { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; column-gap: 40px; padding: 22px 4px; border-bottom: 1px solid #e0e0e0; }
+#wednesdata-home .wd-pick-main { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+#wednesdata-home .wd-pick-title { font-size: 21px; line-height: 1.45; font-weight: 700; }
+#wednesdata-home .wd-pick-data { font-size: 14px; line-height: 1.5; color: #737373; }
+#wednesdata-home .wd-pick-go { font-size: 20px; font-weight: 700; color: #b0b0b0; transition: transform 0.15s, color 0.15s; }
+#wednesdata-home .wd-pick:hover .wd-pick-title { text-decoration: underline; }
+#wednesdata-home .wd-pick:hover .wd-pick-go { color: #1b1b1b; transform: translateX(4px); }
+
+/* What the newsletter sends: four short points in a row */
+#wednesdata-home .wd-points { margin-top: 36px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; }
+#wednesdata-home .wd-points li { padding-top: 16px; border-top: 3px solid #ffcc00; }
+#wednesdata-home .wd-points h3 { font-size: 18px; line-height: 1.45; font-weight: 700; }
+#wednesdata-home .wd-points p { margin-top: 6px; font-size: 15px; line-height: 1.7; color: #4a4a4a; }
 
 /* Collaboration band, right above the theme's dark footer */
-#wednesdata-home .wd-collab { padding: 64px 0; background: #f4f4f4; }
-#wednesdata-home .wd-collab-white { background: #ffffff; border-top: 1px solid #e6e6e6; }
+#wednesdata-home .wd-collab { padding: 64px 0; background: #ffffff; }
 #wednesdata-home .wd-collab-in { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px 48px; }
 #wednesdata-home .wd-collab-text { flex: 1 1 520px; min-width: 0; }
 #wednesdata-home .wd-label { font-size: 13px; font-weight: 700; line-height: 1.5; color: #737373; }
 #wednesdata-home .wd-collab-lead { margin-top: 8px; max-width: 30em; font-size: 22px; line-height: 1.55; font-weight: 700; }
 
-/* Narrow screens: one column hero, two issues per row, stacked tiles */
+/* Narrow screens: one column hero */
 @media (max-width: 959px) {
   #wednesdata-home .wd-hero-in { grid-template-columns: minmax(0, 1fr); row-gap: 48px; }
-  #wednesdata-home .wd-latest { max-width: 420px; }
-  #wednesdata-home .wd-issues { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  #wednesdata-home .wd-tiles { grid-template-columns: minmax(0, 1fr); }
+  #wednesdata-home .wd-fact { max-width: 520px; }
+  #wednesdata-home .wd-points { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 /* Phones: the same 767px breakpoint the Source theme uses for its navigation */
@@ -137,28 +120,21 @@
   #wednesdata-home .wd-hero { padding: 40px 0 56px; }
   #wednesdata-home .wd-eyebrow { font-size: 14px; }
   #wednesdata-home .wd-hero h1 { margin-top: 12px; font-size: 34px; line-height: 1.28; }
-  #wednesdata-home .wd-lead { margin-top: 20px; font-size: 16px; }
-  #wednesdata-home .wd-signup { margin-top: 28px; }
+  #wednesdata-home .wd-lead { margin-top: 16px; font-size: 16px; }
+  #wednesdata-home .wd-signup { margin-top: 24px; }
   #wednesdata-home .wd-form-row { flex-direction: column; }
   #wednesdata-home .wd-btn { width: 100%; }
-  /* The chart goes between the title and the lead, narrower, so it is the first thing after the headline */
-  #wednesdata-home .wd-hero-text { display: contents; }
-  #wednesdata-home .wd-eyebrow { order: 1; }
-  #wednesdata-home .wd-hero h1 { order: 2; margin-top: 0; }
-  #wednesdata-home .wd-latest { order: 3; max-width: 320px; margin: 0 auto; width: 100%; }
-  #wednesdata-home .wd-lead { order: 4; margin-top: 0; }
-  #wednesdata-home .wd-signup { order: 5; margin-top: 0; }
-  #wednesdata-home .wd-fallback { order: 6; margin-top: 0; }
-  #wednesdata-home .wd-hero-in { row-gap: 24px; }
+  #wednesdata-home .wd-hero-in { row-gap: 40px; }
+  #wednesdata-home .wd-fact { max-width: none; padding: 28px 24px 24px; }
   #wednesdata-home .wd-pen { font-size: 26px; }
-  #wednesdata-home .wd-format { margin-top: 32px; grid-template-columns: minmax(0, 1fr); gap: 36px; }
-  #wednesdata-home .wd-format h3 { font-size: 19px; }
-  #wednesdata-home .wd-format p { font-size: 15px; }
-  #wednesdata-home .wd-issues { margin-top: 24px; gap: 28px 16px; }
-  #wednesdata-home .wd-issue-title { font-size: 15px; }
-  #wednesdata-home .wd-tiles { margin-top: 24px; gap: 16px; }
-  #wednesdata-home .wd-tile { padding: 24px 22px 20px; }
-  #wednesdata-home .wd-tile h3 { font-size: 19px; }
+  #wednesdata-home .wd-picks { margin-top: 20px; }
+  #wednesdata-home .wd-pick { column-gap: 16px; padding: 18px 2px; }
+  #wednesdata-home .wd-pick-title { font-size: 17px; }
+  #wednesdata-home .wd-pick-data { font-size: 13px; }
+  #wednesdata-home .wd-points { margin-top: 24px; grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  #wednesdata-home .wd-points li { padding-top: 0; padding-left: 16px; border-top: 0; border-left: 3px solid #ffcc00; }
+  #wednesdata-home .wd-points h3 { font-size: 17px; }
+  #wednesdata-home .wd-points p { font-size: 15px; }
   #wednesdata-home .wd-collab { padding: 56px 0; }
   #wednesdata-home .wd-collab-lead { font-size: 19px; }
 }

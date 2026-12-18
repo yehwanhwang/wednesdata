@@ -2,7 +2,7 @@
    The Ghost "Home" page holds one HTML card: <div id="wednesdata-home"> with the subscribe form inside it, and this
    script. Portal binds that form when the page loads, so the form has to be in the page from the start.
    This script loads home.html from the folder it was itself loaded from, moves the form into the hero, then fills
-   the latest issue's fact card and the list under it from /featured/rss/ (Featured posts whose primary tag is 뉴스레터, as set
+   the latest issue's fact card (with its picture from hero/, if there is one) and the list under it from /featured/rss/ (Featured posts whose primary tag is 뉴스레터, as set
    in routes.yaml). Only issues on work and pay are shown: everything sent from CAREER_FROM on, and the earlier
    issues named in CAREER_PAST. If home.html cannot be loaded, a short fallback with the form and two links is
    shown instead; if the feed cannot be read, the issues written in home.html stay. */
@@ -102,6 +102,7 @@
     setText(box.querySelector('.wd-fact-data'), it.data);
     var pen = box.querySelector('.wd-pen');
     var day = it.date && kst(it.date);
+    if (day && day.year) picture(box, day, it);
     if (pen && day) {
       pen.innerHTML = '';
       var d = document.createElement('span');
@@ -110,6 +111,26 @@
       pen.appendChild(d);
       pen.appendChild(document.createTextNode(' ' + day.weekday + '에 보낸 메일'));
     }
+  }
+
+  // An issue can have a picture for this card: home/hero/YYYY-MM-DD.png, named by the day it was sent (Korean time).
+  // When that file exists it takes the place of the large number and its sentence; when it does not, they stay.
+  function picture(box, day, it) {
+    var img = new Image();
+    img.className = 'wd-fact-img';
+    img.alt = it.fact ? it.fact.whole : it.title;
+    img.onload = function () {
+      var num = box.querySelector('.wd-fact-num');
+      if (!num || !num.parentNode) return;
+      num.parentNode.insertBefore(img, num);
+      setText(box.querySelector('.wd-fact-title'), it.title);
+      box.className += ' wd-fact-pic';
+    };
+    img.src = base + 'hero/' + day.year + '-' + two(day.month) + '-' + two(day.day) + '.png';
+  }
+
+  function two(n) {
+    return ('0' + n).slice(-2);
   }
 
   function fillList(box, items) {

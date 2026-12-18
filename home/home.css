@@ -82,6 +82,8 @@
 #wednesdata-home .wd-fact-num.wd-fact-plain { font-size: 32px; line-height: 1.35; color: #ffffff; }
 #wednesdata-home .wd-fact-text { margin-top: 14px; font-size: 19px; line-height: 1.65; color: #ffffff; }
 #wednesdata-home .wd-fact-text:empty { display: none; }
+#wednesdata-home .wd-fact-img { display: block; width: 100%; height: auto; margin-top: 24px; }
+#wednesdata-home .wd-fact-pic .wd-fact-num, #wednesdata-home .wd-fact-pic .wd-fact-text { display: none; }
 #wednesdata-home .wd-fact-foot { margin-top: 32px; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, 0.14); display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; font-size: 14px; line-height: 1.6; }
 #wednesdata-home .wd-fact-title { flex: 1 1 100%; font-size: 16px; font-weight: 700; color: #ffffff; }
 #wednesdata-home .wd-fact-title:empty { display: none; }

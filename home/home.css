@@ -121,7 +121,7 @@
 #wednesdata-home .wd-points p { margin-top: 6px; font-size: var(--wd-body); line-height: 1.7; color: #4a4a4a; }
 
 /* Collaboration band, right above the theme's dark footer */
-#wednesdata-home .wd-collab { padding: 64px 0; background: #ffffff; }
+#wednesdata-home .wd-collab { padding: 64px 0; background: #f4f4f4; }
 #wednesdata-home .wd-collab-in { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px 48px; }
 #wednesdata-home .wd-collab-text { flex: 1 1 520px; min-width: 0; }
 #wednesdata-home .wd-label { font-size: var(--wd-small); font-weight: 700; line-height: 1.5; color: #737373; }

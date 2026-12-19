@@ -112,24 +112,33 @@ def feature():
 
 
 # ---------- white body charts (720 wide) ----------
-def body_bottom():
+def body_rank(rows, hero, vmax):
+    """Compact list: name | bar | value on one row (720 canvas, 3x)."""
     W = 720
-    rows = sorted(D, key=lambda r: r["raw"])[:15]
-    vmax = 30
+    namew = 372
+    vw = 112
+    bl = W - namew - vw
     y = 8
     out = [f'<text x="0" y="{y+27}" font-size="27" fill="#7A7A7A" font-family="Spoqa">2027년 대비 2032년 인원 증감률 전망</text>']
-    y += 76
+    y += 66
     for r in rows:
-        h = r["en"] == "Web developers"
-        out.append(f'<text x="0" y="{y+31}" font-size="31" fill="#1B1B1B" font-family="Spoqa">{r["ko"]}</text>')
-        out.append(f'<text x="{W}" y="{y+33}" font-size="38" font-weight="700" fill="#1B1B1B" text-anchor="end" font-family="Spoqa">{pct(r["net"])}</text>')
-        by = y + 48
-        L = abs(r["raw"]) / vmax * W
-        out.append(f'<rect x="0" y="{by}" width="{W}" height="16" rx="3" fill="#EFEFEF"/>')
-        out.append(f'<rect x="0" y="{by}" width="{L:.1f}" height="16" rx="3" fill="{"#FFCC00" if h else "#ABABAB"}"/>')
-        y += 96
+        h = r["en"] == hero
+        out.append(f'<text x="0" y="{y+30}" font-size="29" fill="#1B1B1B" font-family="Spoqa">{r["ko"]}</text>')
+        L = abs(r["raw"]) / vmax * bl
+        out.append(f'<rect x="{namew}" y="{y+8}" width="{bl}" height="22" rx="3" fill="#EFEFEF"/>')
+        out.append(f'<rect x="{namew}" y="{y+8}" width="{L:.1f}" height="22" rx="3" fill="{"#FFCC00" if h else "#ABABAB"}"/>')
+        out.append(f'<text x="{W}" y="{y+32}" font-size="34" font-weight="700" fill="#1B1B1B" text-anchor="end" font-family="Spoqa">{pct(r["net"])}</text>')
+        y += 54
     svg = f'<svg width="{W}" height="{y}">' + "".join(out) + "</svg>"
     return page(W, y, svg, bg="#FFFFFF")
+
+
+def body_top15():
+    return body_rank(sorted(D, key=lambda r: -r["raw"])[:15], "Nurses", 44.1)
+
+
+def body_bottom():
+    return body_rank(sorted(D, key=lambda r: r["raw"])[:15], "Web developers", 30)
 
 
 DEV = ["Full stack engineers", "Data engineers", "Blockchain developers", "Devops engineer",
@@ -173,7 +182,7 @@ if __name__ == "__main__":
     jobs = {
         "c1_cover": cover(), "c2_top15": s_top15(), "c3_bottom15": s_bot15(), "c4_devs": devs(), "c5_cta": s_cta(),
         "fi_feature": feature(),
-        "b1_top15": body_top(), "b2_bottom15": body_bottom(), "b3_devs": body_devs(),
+        "b1_top15": body_top15(), "b2_bottom15": body_bottom(), "b3_devs": body_devs(),
     }
     for k, v in jobs.items():
         open(os.path.join(OUT, k + ".html"), "w").write(v)

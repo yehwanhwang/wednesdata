@@ -1,0 +1,181 @@
+<style>
+.wdmap.wdmap{max-width:520px;margin-left:auto;margin-right:auto;word-break:keep-all;color:#15171a;font-size:16px;line-height:1.65;letter-spacing:0;--bg:#fff;--ink:#15171a;--mute:#6b6f76;--line:#e3e3e3;--soft:#f4f4f4;--bar:#b9b9b9;--yel:#FFCC00}
+.wdmap.wdmap *{box-sizing:border-box;min-width:0}
+.wdmap.wdmap ul,.wdmap.wdmap ol{margin:0;padding:0;list-style:none}
+.wdmap.wdmap li{margin:0;padding:0}
+.wdmap.wdmap button{letter-spacing:0;line-height:1.4;margin:0}
+.wdmap.wdmap a{color:inherit}
+.wdmap.wdmap h2{font-size:19px;line-height:1.35;margin:34px 0 10px}
+.wdmap.wdmap p{margin:0 0 14px}
+.wdmap.wdmap .src{background:var(--soft);border-left:4px solid var(--yel);border-radius:4px;padding:12px 14px;font-size:14.5px;line-height:1.6;margin:0 0 22px}
+.wdmap.wdmap .src b{font-weight:700}
+.wdmap.wdmap label.q{display:block;font-weight:700;font-size:17px;margin:0 0 8px}
+.wdmap.wdmap input[type=search]{width:100%;font:inherit;font-size:17px;padding:12px 14px;border:2px solid var(--ink);border-radius:10px;background:var(--bg);color:var(--ink)}
+.wdmap.wdmap input[type=search]:focus{outline:3px solid var(--yel);outline-offset:1px}
+.wdmap.wdmap .sug{list-style:none;margin:6px 0 0;padding:0;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.wdmap.wdmap .sug:empty{display:none}
+.wdmap.wdmap .sug li button{display:flex;justify-content:space-between;gap:10px;width:100%;text-align:left;font:inherit;padding:11px 14px;background:none;border:0;border-bottom:1px solid var(--line);color:var(--ink);cursor:pointer}
+.wdmap.wdmap .sug li:last-child button{border-bottom:0}
+.wdmap.wdmap .sug li button:hover{background:var(--soft)}
+.wdmap.wdmap .sug .v{font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
+.wdmap.wdmap .none{font-size:14px;color:var(--mute);margin:8px 2px 0}
+.wdmap.wdmap .chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.wdmap.wdmap .chips button{font:inherit;font-size:14px;padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.wdmap.wdmap .chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.wdmap.wdmap #wdm-result{margin-top:24px}
+.wdmap.wdmap canvas{width:100%;height:auto;display:block;border-radius:6px}
+.wdmap.wdmap .act{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin:12px 0 6px}
+.wdmap.wdmap .act button{font:inherit;font-size:15px;font-weight:700;padding:12px 6px;border-radius:10px;border:1px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer}
+.wdmap.wdmap .act button.pri{background:var(--yel);border-color:var(--yel);color:#111}
+.wdmap.wdmap .msg{font-size:13px;color:var(--mute);min-height:20px;margin:0}
+.wdmap.wdmap .read{font-size:15.5px}
+.wdmap.wdmap .tabs{display:flex;gap:8px;margin:0 0 10px}
+.wdmap.wdmap .tabs button{font:inherit;font-size:14px;padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.wdmap.wdmap .tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.wdmap.wdmap .list{list-style:none;margin:0;padding:0}
+.wdmap.wdmap .list li button{display:grid;grid-template-columns:26px 1fr 84px 46px;gap:8px;align-items:center;width:100%;font:inherit;font-size:14.5px;line-height:1.35;text-align:left;padding:8px 0;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink);cursor:pointer}
+.wdmap.wdmap .list .n{color:var(--mute);font-size:12.5px;font-variant-numeric:tabular-nums}
+.wdmap.wdmap .list .b{position:relative;height:14px}
+.wdmap.wdmap .list .b i{position:absolute;top:0;bottom:0;background:var(--bar)}
+.wdmap.wdmap .list .b::after{content:"";position:absolute;left:40.5%;top:-3px;bottom:-3px;border-left:1px solid var(--mute)}
+.wdmap.wdmap .list .v{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.wdmap.wdmap .list li.on button{font-weight:700}
+.wdmap.wdmap .list li.on .b i{background:var(--yel)}
+.wdmap.wdmap .more{width:100%;font:inherit;font-size:15px;padding:12px;margin-top:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.wdmap.wdmap .note{font-size:13.5px;color:var(--mute);line-height:1.6}
+.wdmap.wdmap .note li{margin-bottom:5px}
+.wdmap.wdmap .note ul{padding-left:18px;margin:0}
+.wdmap.wdmap .note ul{padding-left:18px;list-style:disc}
+.wdmap.wdmap .note li{list-style:disc}
+.wdmap.wdmap .sub{background:var(--soft);border-radius:10px;padding:18px 16px;margin-top:34px;text-align:center}
+.wdmap.wdmap .sub p{font-size:15.5px;margin:0 0 12px}
+.wdmap.wdmap .sub a{display:inline-block;background:#15171a;color:#fff;font-weight:700;font-size:15px;padding:11px 22px;border-radius:999px;text-decoration:none}
+.wdmap.wdmap .stackline{margin-top:26px}
+.wdmap.wdmap .stackline a{color:var(--ink);font-weight:700;text-underline-offset:3px}
+</style>
+<div class="wdmap">
+<div class="src"><b>이 숫자의 출처</b><br>세계경제포럼(WEF)이 2026년 12월 3일에 낸 「미래 일자리 보고서 2027」입니다. 55개 경제권의 대기업 고용주 1,500여 곳에 158개 직업의 인원이 2032년까지 몇 % 늘고 줄지 물었습니다. 실제로 센 통계가 아니라 고용주의 전망이고, 한국만의 숫자가 아니라 세계 전체의 숫자입니다.</div>
+
+<label class="q" for="wdm-q">어떤 일을 하고 계신가요?</label>
+<input id="wdm-q" type="search" placeholder="직업 이름 (예: 회계사, 간호사, 개발자)" autocomplete="off">
+<ul class="sug" id="wdm-sug"></ul>
+<p class="none" id="wdm-none" hidden>이 보고서가 다룬 158개 직업에는 없는 이름입니다. 비슷한 말로 다시 찾아보세요.</p>
+<div class="chips" id="wdm-chips"></div>
+
+<div id="wdm-result">
+<canvas id="wdm-card" width="1080" height="1350" role="img" aria-label=""></canvas>
+<div class="act"><button class="pri" id="wdm-save">이미지 저장</button><button id="wdm-share">공유하기</button><button id="wdm-copy">링크 복사</button></div>
+<p class="msg" id="wdm-msg" aria-live="polite"></p>
+<p class="read" id="wdm-read"></p>
+</div>
+
+<h2>158개 직업 전체</h2>
+<div class="tabs"><button id="wdm-tDown" aria-pressed="true">빨리 줄어드는 순</button><button id="wdm-tUp" aria-pressed="false">빨리 늘어나는 순</button></div>
+<ol class="list" id="wdm-list"></ol>
+<button class="more" id="wdm-more">158개 모두 보기</button>
+
+<h2>숫자를 읽을 때</h2>
+<div class="note"><ul>
+<li>증감률은 고용주들이 답한 '새로 생길 자리'에서 '사라질 자리'를 뺀 값을 지금 인원으로 나눈 것입니다.</li>
+<li>보고서는 직업별 값을 그림으로만 실었습니다(Figure 2.2, 24쪽). 여기 숫자는 그 그림의 표식 위치를 읽어 반올림한 값이라 1%p 안팎 다를 수 있습니다.</li>
+<li>직원 500명 이상 기업만 답한 조사입니다. 직업 이름은 웬즈데이터가 옮겼고, 원어는 보고서 표기를 따릅니다.</li>
+<li>출처: World Economic Forum, The Future of Jobs Report 2027 (2026년 12월 3일)</li>
+</ul></div>
+
+<p class="note stackline">직업 지도는 직업별 숫자가 담긴 자료가 발표될 때마다 한 편씩 더합니다. <a href="/career-map/">지금까지 쌓인 직업 지도 보기</a></p>
+<div class="sub"><p>웬즈데이터는 매주 수요일 아침, 커리어 트렌드를 숫자로 읽어 드립니다.</p><a href="#/portal/signup/free">무료로 구독하기</a></div>
+</div>
+
+<script>
+(function(){
+
+const D=__DATA__;
+const N=D.length, MAXV=44, MINV=-30;
+const norm=s=>s.toLowerCase().replace(/[\s·\-\/(),.]/g,'');
+D.forEach((d,i)=>{d.i=i;d.key=[d.ko,d.en,...d.alias].map(norm);});
+const sgn=v=>(v>0?'+':v<0?'-':'')+Math.abs(v)+'%';
+const $=id=>document.getElementById('wdm-'+id);
+const pageUrl=()=>location.origin+location.pathname+(cur?'#job-'+(cur.i+1):'');
+let cur=null, tab='down', all=false, fontOK=false;
+const FF=()=> (fontOK?'"SpoqaCard",':'')+'"Spoqa Han Sans Neo","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif';
+function rankText(d){
+  if(d.net>0) return [N+'개 직업 중', d.rank+'번째로 빨리 늘어남'];
+  if(d.net<0) return [N+'개 직업 중', (N-d.rank+1)+'번째로 빨리 줄어듦'];
+  return [N+'개 직업 중', '늘지도 줄지도 않는 쪽'];
+}
+function drawCard(d){
+  const c=$('card'),x=c.getContext('2d'),W=1080,H=1350,P=72;
+  const BG='#1B1B1B',INK='#fff',LAB='#A8A8A8',YEL='#FFCC00',GR='#636363';
+  x.fillStyle=BG;x.fillRect(0,0,W,H);
+  const T=(s,px,py,sz,w,fill,al)=>{x.font=w+' '+sz+'px '+FF();x.fillStyle=fill;x.textAlign=al||'left';x.textBaseline='top';x.fillText(s,px,py);};
+  T('2027→2032년 직업별 인원 전망',P,P,36,400,LAB);
+  T('세계 대기업 고용주 1,500여 곳이 내다본 값',P,P+50,36,400,LAB);
+  // 직업 이름: 폭에 맞춰 줄이거나 두 줄로
+  let sz=84,lines=[d.ko];x.font='700 '+sz+'px '+FF();
+  if(x.measureText(d.ko).width>W-2*P){
+    const parts=d.ko.split('·');
+    if(parts.length>1){let best=null;for(let k=1;k<parts.length;k++){const a=parts.slice(0,k).join('·')+'·',b=parts.slice(k).join('·');const m=Math.max(x.measureText(a).width,x.measureText(b).width);if(!best||m<best.m)best={m,a,b};}lines=[best.a,best.b];}
+    else{const sp=d.ko.split(' ');const h=Math.ceil(sp.length/2);lines=[sp.slice(0,h).join(' '),sp.slice(h).join(' ')].filter(Boolean);}
+    let m=Math.max(...lines.map(l=>x.measureText(l).width));while(m>W-2*P&&sz>48){sz-=4;x.font='700 '+sz+'px '+FF();m=Math.max(...lines.map(l=>x.measureText(l).width));}
+  }
+  let y=210;lines.forEach(l=>{T(l,P,y,sz,700,INK);y+=sz*1.22;});
+  y+=18;
+  const col=d.net===0?INK:YEL;
+  T(sgn(d.net),P-6,y,200,700,col);
+  const rt=rankText(d);y+=226;T(rt[0],P,y,42,400,LAB);x.font='400 42px '+FF();T(rt[1],P+x.measureText(rt[0]+' ').width,y,42,700,INK);
+  y+=92;
+  T('새로 생길 자리',P,y,34,400,LAB);T('+'+d.cre+'%',P+232,y-3,38,700,INK);
+  T('사라질 자리',P+420,y,34,400,LAB);T('-'+d.dis+'%',P+420+188,y-3,38,700,INK);
+  // 158개 직업을 늘어나는 순서로 세운 막대
+  const cx0=P,cx1=W-P,top=y+104,bot=H-160,zero=top+(bot-top)*MAXV/(MAXV-MINV),sc=(bot-top)/(MAXV-MINV),bwid=(cx1-cx0)/N;
+  D.forEach((o,k)=>{const h=o.raw*sc;x.fillStyle=o.i===d.i?YEL:GR;const bx=cx0+k*bwid;
+    if(o.i===d.i){x.fillRect(bx-3,Math.min(zero,zero-h),bwid+5,Math.max(Math.abs(h),3));}
+    else x.fillRect(bx,Math.min(zero,zero-h),Math.max(bwid-1.6,1),Math.abs(h));});
+  x.fillStyle='#8C8C8C';x.fillRect(cx0,zero-1,cx1-cx0,2);
+  // 내 직업 표시 삼각형
+  const mx=cx0+(d.rank-1)*bwid+bwid/2,my=d.net>=0?zero-d.raw*sc-16:zero-d.raw*sc+16;
+  x.fillStyle=YEL;x.beginPath();if(d.net>=0){x.moveTo(mx-13,my-20);x.lineTo(mx+13,my-20);x.lineTo(mx,my);}else{x.moveTo(mx-13,my+20);x.lineTo(mx+13,my+20);x.lineTo(mx,my);}x.fill();
+  if(d.rank>12) T('← 빨리 늘어나는 직업',cx0+150,top-4,30,400,LAB);
+  if(d.rank<N-28) T('빨리 줄어드는 직업 →',cx1-175,bot-32,30,400,LAB,'right');
+  T('출처: 세계경제포럼(WEF) 미래 일자리 보고서 2027',P,H-98,27,400,'#8C8C8C');
+  T('wednesdata.com',W-P,H-104,34,700,INK,'right');
+  c.setAttribute('aria-label',d.ko+' '+sgn(d.net)+', '+rt.join(' ')+'. 새로 생길 자리 +'+d.cre+'%, 사라질 자리 -'+d.dis+'%');
+}
+function readText(d){
+  const head=d.net>0?`고용주들은 ${d.ko}의 자리가 2032년까지 지금보다 ${d.net}% 늘 거라고 내다봤습니다.`:d.net<0?`고용주들은 ${d.ko}의 자리가 2032년까지 지금보다 ${-d.net}% 줄 거라고 내다봤습니다.`:`고용주들은 ${d.ko}의 자리가 2032년까지 거의 그대로일 거라고 내다봤습니다.`;
+  return head+` 지금 ${d.ko} 100명이 있다면 ${d.cre}명분의 자리가 새로 생기고 ${d.dis}명분의 자리가 사라진다는 뜻입니다.`;
+}
+function select(i,scroll){cur=D[i];drawCard(cur);$('read').textContent=readText(cur);$('sug').innerHTML='';$('none').hidden=true;$('msg').textContent='';
+  document.querySelectorAll('#wdm-chips button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==i));renderList();
+  try{history.replaceState(null,'','#job-'+(i+1));}catch(e){}
+  if(scroll)$('result').scrollIntoView({behavior:'smooth',block:'start'});}
+function search(){const v=norm($('q').value);const ul=$('sug');ul.innerHTML='';if(!v){$('none').hidden=true;return;}
+  const hit=D.filter(d=>d.key.some(k=>k.includes(v))).slice(0,8);$('none').hidden=hit.length>0;
+  hit.forEach(d=>{const li=document.createElement('li'),b=document.createElement('button');b.innerHTML='<span></span><span class="v"></span>';b.children[0].textContent=d.ko;b.children[1].textContent=sgn(d.net);b.onclick=()=>{$('q').value=d.ko;select(d.i,true);};li.append(b);ul.append(li);});}
+function renderList(){const ol=$('list');ol.innerHTML='';let arr=tab==='down'?[...D].reverse():[...D];if(!all)arr=arr.slice(0,15);
+  arr.forEach((d,k)=>{const li=document.createElement('li');if(cur&&cur.i===d.i)li.className='on';const b=document.createElement('button');
+    const w=Math.abs(d.raw)/74*100,l=d.raw>=0?40.5:40.5-w;
+    b.innerHTML='<span class="n"></span><span class="k"></span><span class="b"><i style="left:'+l+'%;width:'+w+'%"></i></span><span class="v"></span>';
+    b.children[0].textContent=k+1;b.children[1].textContent=d.ko;b.children[3].textContent=sgn(d.net);b.onclick=()=>select(d.i,true);li.append(b);ol.append(li);});
+  $('more').textContent=all?'15개만 보기':N+'개 모두 보기';}
+['웹 개발자','회계사·감사인','간호사','마케팅 전문가','그래픽 디자이너','인사(HR) 담당자','소프트웨어·앱 개발자'].forEach(n=>{const d=D.find(o=>o.ko===n);const b=document.createElement('button');b.textContent=n;b.dataset.i=d.i;b.setAttribute('aria-pressed','false');b.onclick=()=>select(d.i,false);$('chips').append(b);});
+$('q').addEventListener('input',search);
+$('tDown').onclick=()=>{tab='down';$('tDown').setAttribute('aria-pressed','true');$('tUp').setAttribute('aria-pressed','false');renderList();};
+$('tUp').onclick=()=>{tab='up';$('tUp').setAttribute('aria-pressed','true');$('tDown').setAttribute('aria-pressed','false');renderList();};
+$('more').onclick=()=>{all=!all;renderList();};
+const blob=()=>new Promise(r=>$('card').toBlob(r,'image/png'));
+$('save').onclick=async()=>{const a=document.createElement('a');a.href=URL.createObjectURL(await blob());a.download='wednesdata-wef-'+(cur.i+1)+'.png';document.body.appendChild(a);a.click();a.remove();$('msg').textContent='이미지를 저장했습니다. 저장되지 않으면 카드를 길게 눌러 저장해 주세요.';};
+$('share').onclick=async()=>{const text=`${cur.ko} ${sgn(cur.net)}: 2032년까지 내 직업은 늘까, 줄까`;try{const f=new File([await blob()],'wednesdata-wef.png',{type:'image/png'});
+  if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],text,url:pageUrl()});}
+  else if(navigator.share){await navigator.share({text,url:pageUrl()});}
+  else{$('msg').textContent='이 브라우저는 공유하기를 지원하지 않습니다. 이미지를 저장해 올려 주세요.';}}catch(e){}};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(pageUrl());$('msg').textContent='링크를 복사했습니다.';}catch(e){$('msg').textContent='복사하지 못했습니다. 주소창의 주소를 복사해 주세요.';}};
+const fromHash=()=>{const m=/^#job-(\d+)$/.exec(location.hash);const p=m?+m[1]:0;return p>=1&&p<=N?p-1:-1;};
+select(fromHash()>=0?fromHash():D.findIndex(o=>o.ko==='웹 개발자'),false);
+addEventListener('hashchange',()=>{const i=fromHash();if(i>=0&&(!cur||cur.i!==i))select(i,false);});
+(async()=>{try{const base='https://cdn.jsdelivr.net/gh/spoqa/spoqa-han-sans@latest/Subset/SpoqaHanSansNeo/SpoqaHanSansNeo-';
+  for(const [w,f] of [['400','Regular'],['700','Bold']]){const ff=new FontFace('SpoqaCard',`url(${base}${f}.woff2)`,{weight:w});await ff.load();document.fonts.add(ff);}
+  fontOK=true;drawCard(cur);}catch(e){}})();
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{if(cur)drawCard(cur);});
+})();
+</script>

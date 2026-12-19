@@ -1,0 +1,1718 @@
+[
+{
+"en": "Security management specialists",
+"ko": "보안 관리 전문가",
+"alias": [
+"정보보안"
+],
+"net": 44,
+"cre": 44,
+"dis": 0,
+"raw": 44.1,
+"rank": 1
+},
+{
+"en": "Process automation specialists",
+"ko": "공정 자동화 전문가",
+"alias": [],
+"net": 43,
+"cre": 43,
+"dis": 0,
+"raw": 43.2,
+"rank": 2
+},
+{
+"en": "AI and machine learning specialists",
+"ko": "AI·머신러닝 전문가",
+"alias": [
+"인공지능",
+"ML",
+"AI 엔지니어"
+],
+"net": 38,
+"cre": 38,
+"dis": 0,
+"raw": 37.9,
+"rank": 3
+},
+{
+"en": "Internet of things specialists",
+"ko": "사물인터넷(IoT) 전문가",
+"alias": [],
+"net": 35,
+"cre": 38,
+"dis": 2,
+"raw": 35.4,
+"rank": 4
+},
+{
+"en": "Data warehousing specialists",
+"ko": "데이터 웨어하우스 전문가",
+"alias": [
+"DW"
+],
+"net": 35,
+"cre": 39,
+"dis": 4,
+"raw": 35.2,
+"rank": 5
+},
+{
+"en": "Information security analysts",
+"ko": "정보보안 분석가",
+"alias": [
+"보안"
+],
+"net": 34,
+"cre": 35,
+"dis": 1,
+"raw": 33.6,
+"rank": 6
+},
+{
+"en": "Mathematicians, actuaries and statisticians",
+"ko": "수학자·보험계리사·통계학자",
+"alias": [
+"계리사"
+],
+"net": 33,
+"cre": 42,
+"dis": 9,
+"raw": 33.3,
+"rank": 7
+},
+{
+"en": "Nurses",
+"ko": "간호사",
+"alias": [],
+"net": 33,
+"cre": 34,
+"dis": 1,
+"raw": 32.8,
+"rank": 8
+},
+{
+"en": "Full stack engineers",
+"ko": "풀스택 엔지니어",
+"alias": [
+"풀스택 개발자"
+],
+"net": 32,
+"cre": 34,
+"dis": 1,
+"raw": 32.2,
+"rank": 9
+},
+{
+"en": "Big data specialists",
+"ko": "빅데이터 전문가",
+"alias": [],
+"net": 31,
+"cre": 32,
+"dis": 1,
+"raw": 31.1,
+"rank": 10
+},
+{
+"en": "Broadcasting technicians",
+"ko": "방송 기술자",
+"alias": [],
+"net": 29,
+"cre": 36,
+"dis": 7,
+"raw": 28.7,
+"rank": 11
+},
+{
+"en": "Autonomous and electric vehicle specialists",
+"ko": "자율주행·전기차 전문가",
+"alias": [],
+"net": 28,
+"cre": 29,
+"dis": 1,
+"raw": 27.8,
+"rank": 12
+},
+{
+"en": "Solar energy installation and system engineers",
+"ko": "태양광 설치·시스템 엔지니어",
+"alias": [],
+"net": 26,
+"cre": 29,
+"dis": 3,
+"raw": 25.7,
+"rank": 13
+},
+{
+"en": "Data analysts and scientists",
+"ko": "데이터 분석가·데이터 과학자",
+"alias": [
+"데이터 사이언티스트",
+"애널리스트"
+],
+"net": 25,
+"cre": 28,
+"dis": 3,
+"raw": 25.1,
+"rank": 14
+},
+{
+"en": "Environmental engineers",
+"ko": "환경 엔지니어",
+"alias": [],
+"net": 25,
+"cre": 26,
+"dis": 1,
+"raw": 24.9,
+"rank": 15
+},
+{
+"en": "Digital transformation specialists",
+"ko": "디지털 전환 전문가",
+"alias": [
+"DX"
+],
+"net": 25,
+"cre": 25,
+"dis": 1,
+"raw": 24.8,
+"rank": 16
+},
+{
+"en": "Robotics engineers",
+"ko": "로봇 엔지니어",
+"alias": [],
+"net": 25,
+"cre": 25,
+"dis": 0,
+"raw": 24.5,
+"rank": 17
+},
+{
+"en": "Renewable energy engineers",
+"ko": "재생에너지 엔지니어",
+"alias": [],
+"net": 24,
+"cre": 26,
+"dis": 1,
+"raw": 24.3,
+"rank": 18
+},
+{
+"en": "Fintech engineers",
+"ko": "핀테크 엔지니어",
+"alias": [],
+"net": 24,
+"cre": 26,
+"dis": 3,
+"raw": 23.7,
+"rank": 19
+},
+{
+"en": "Data engineers",
+"ko": "데이터 엔지니어",
+"alias": [],
+"net": 23,
+"cre": 26,
+"dis": 3,
+"raw": 23.3,
+"rank": 20
+},
+{
+"en": "Sustainability specialists",
+"ko": "지속가능성 전문가",
+"alias": [
+"ESG"
+],
+"net": 22,
+"cre": 24,
+"dis": 2,
+"raw": 22.4,
+"rank": 21
+},
+{
+"en": "Special education teachers",
+"ko": "특수교육 교사",
+"alias": [],
+"net": 22,
+"cre": 26,
+"dis": 4,
+"raw": 22.4,
+"rank": 22
+},
+{
+"en": "Energy engineers",
+"ko": "에너지 엔지니어",
+"alias": [],
+"net": 22,
+"cre": 22,
+"dis": 0,
+"raw": 22.3,
+"rank": 23
+},
+{
+"en": "Blockchain developers",
+"ko": "블록체인 개발자",
+"alias": [],
+"net": 21,
+"cre": 24,
+"dis": 3,
+"raw": 20.8,
+"rank": 24
+},
+{
+"en": "Social work and counselling professionals",
+"ko": "사회복지사·상담 전문가",
+"alias": [],
+"net": 20,
+"cre": 22,
+"dis": 1,
+"raw": 20.4,
+"rank": 25
+},
+{
+"en": "Entertainers and performers, sports and related workers",
+"ko": "연예·공연·스포츠 종사자",
+"alias": [
+"배우",
+"가수",
+"운동선수"
+],
+"net": 20,
+"cre": 25,
+"dis": 6,
+"raw": 19.7,
+"rank": 26
+},
+{
+"en": "Power production plant operators",
+"ko": "발전소 운전원",
+"alias": [],
+"net": 19,
+"cre": 23,
+"dis": 4,
+"raw": 18.9,
+"rank": 27
+},
+{
+"en": "Renewable energy technicians",
+"ko": "재생에너지 기술자",
+"alias": [],
+"net": 19,
+"cre": 21,
+"dis": 2,
+"raw": 18.7,
+"rank": 28
+},
+{
+"en": "Business intelligence analysts",
+"ko": "비즈니스 인텔리전스(BI) 분석가",
+"alias": [],
+"net": 19,
+"cre": 22,
+"dis": 3,
+"raw": 18.7,
+"rank": 29
+},
+{
+"en": "Database and network professionals",
+"ko": "데이터베이스·네트워크 전문가",
+"alias": [
+"DB"
+],
+"net": 19,
+"cre": 22,
+"dis": 3,
+"raw": 18.7,
+"rank": 30
+},
+{
+"en": "Public relations professionals",
+"ko": "홍보(PR) 전문가",
+"alias": [],
+"net": 19,
+"cre": 27,
+"dis": 8,
+"raw": 18.7,
+"rank": 31
+},
+{
+"en": "Devops engineer",
+"ko": "데브옵스 엔지니어",
+"alias": [
+"DevOps"
+],
+"net": 18,
+"cre": 22,
+"dis": 3,
+"raw": 18.5,
+"rank": 32
+},
+{
+"en": "Media and communication workers",
+"ko": "미디어·커뮤니케이션 종사자",
+"alias": [],
+"net": 18,
+"cre": 26,
+"dis": 7,
+"raw": 18.5,
+"rank": 33
+},
+{
+"en": "Industrial engineers",
+"ko": "산업공학 엔지니어",
+"alias": [],
+"net": 18,
+"cre": 18,
+"dis": 0,
+"raw": 18.5,
+"rank": 34
+},
+{
+"en": "Civil engineers",
+"ko": "토목 엔지니어",
+"alias": [],
+"net": 18,
+"cre": 21,
+"dis": 3,
+"raw": 18.2,
+"rank": 35
+},
+{
+"en": "System engineers",
+"ko": "시스템 엔지니어",
+"alias": [],
+"net": 18,
+"cre": 19,
+"dis": 1,
+"raw": 18.2,
+"rank": 36
+},
+{
+"en": "Digital marketing and strategy specialists",
+"ko": "디지털 마케팅·전략 전문가",
+"alias": [
+"마케터",
+"퍼포먼스 마케팅"
+],
+"net": 18,
+"cre": 20,
+"dis": 3,
+"raw": 17.6,
+"rank": 37
+},
+{
+"en": "Health technologists and technicians",
+"ko": "보건의료 기술직",
+"alias": [
+"임상병리사",
+"방사선사"
+],
+"net": 17,
+"cre": 20,
+"dis": 3,
+"raw": 17.4,
+"rank": 38
+},
+{
+"en": "Chefs and cooks",
+"ko": "요리사·조리사",
+"alias": [
+"셰프"
+],
+"net": 17,
+"cre": 21,
+"dis": 4,
+"raw": 17.4,
+"rank": 39
+},
+{
+"en": "Risk management specialists",
+"ko": "리스크 관리 전문가",
+"alias": [],
+"net": 17,
+"cre": 18,
+"dis": 1,
+"raw": 17.2,
+"rank": 40
+},
+{
+"en": "Personal care workers",
+"ko": "돌봄 종사자",
+"alias": [
+"요양보호사",
+"간병인"
+],
+"net": 17,
+"cre": 21,
+"dis": 4,
+"raw": 16.8,
+"rank": 41
+},
+{
+"en": "Pharmacists",
+"ko": "약사",
+"alias": [],
+"net": 16,
+"cre": 26,
+"dis": 10,
+"raw": 16.1,
+"rank": 42
+},
+{
+"en": "Electrical engineers",
+"ko": "전기 엔지니어",
+"alias": [],
+"net": 16,
+"cre": 18,
+"dis": 3,
+"raw": 15.5,
+"rank": 43
+},
+{
+"en": "Construction laborers",
+"ko": "건설 단순노무자",
+"alias": [],
+"net": 15,
+"cre": 23,
+"dis": 8,
+"raw": 14.9,
+"rank": 44
+},
+{
+"en": "Investment fund managers",
+"ko": "투자 펀드 매니저",
+"alias": [],
+"net": 15,
+"cre": 17,
+"dis": 2,
+"raw": 14.6,
+"rank": 45
+},
+{
+"en": "Sales, account, and relationship managers",
+"ko": "영업·고객 관리 매니저",
+"alias": [
+"세일즈",
+"어카운트 매니저"
+],
+"net": 14,
+"cre": 17,
+"dis": 3,
+"raw": 14.4,
+"rank": 46
+},
+{
+"en": "Life scientists",
+"ko": "생명과학자",
+"alias": [
+"바이오 연구원"
+],
+"net": 14,
+"cre": 15,
+"dis": 1,
+"raw": 14.2,
+"rank": 47
+},
+{
+"en": "Construction trades workers",
+"ko": "건설 기능공",
+"alias": [],
+"net": 14,
+"cre": 19,
+"dis": 5,
+"raw": 14.0,
+"rank": 48
+},
+{
+"en": "Organisational development specialists",
+"ko": "조직개발 전문가",
+"alias": [],
+"net": 14,
+"cre": 17,
+"dis": 4,
+"raw": 13.8,
+"rank": 49
+},
+{
+"en": "Project managers",
+"ko": "프로젝트 매니저",
+"alias": [
+"PM"
+],
+"net": 14,
+"cre": 17,
+"dis": 3,
+"raw": 13.8,
+"rank": 50
+},
+{
+"en": "Supply chain and logistics specialists",
+"ko": "공급망·물류 전문가",
+"alias": [
+"SCM"
+],
+"net": 14,
+"cre": 18,
+"dis": 4,
+"raw": 13.8,
+"rank": 51
+},
+{
+"en": "Architects and surveyors",
+"ko": "건축가·측량사",
+"alias": [],
+"net": 14,
+"cre": 17,
+"dis": 3,
+"raw": 13.8,
+"rank": 52
+},
+{
+"en": "Strategic advisors",
+"ko": "전략 자문가",
+"alias": [],
+"net": 14,
+"cre": 19,
+"dis": 5,
+"raw": 13.6,
+"rank": 53
+},
+{
+"en": "Paramedical and emergency medical technicians",
+"ko": "응급구조사",
+"alias": [],
+"net": 13,
+"cre": 19,
+"dis": 6,
+"raw": 13.0,
+"rank": 54
+},
+{
+"en": "Hotel and restaurant managers",
+"ko": "호텔·레스토랑 관리자",
+"alias": [],
+"net": 13,
+"cre": 19,
+"dis": 6,
+"raw": 13.0,
+"rank": 55
+},
+{
+"en": "Chemical engineers",
+"ko": "화학 엔지니어",
+"alias": [],
+"net": 13,
+"cre": 19,
+"dis": 6,
+"raw": 13.0,
+"rank": 56
+},
+{
+"en": "Generalist medical practitioners",
+"ko": "일반의",
+"alias": [
+"의사"
+],
+"net": 13,
+"cre": 15,
+"dis": 3,
+"raw": 12.7,
+"rank": 57
+},
+{
+"en": "Specialist medical practitioners",
+"ko": "전문의",
+"alias": [
+"의사"
+],
+"net": 12,
+"cre": 15,
+"dis": 3,
+"raw": 12.3,
+"rank": 58
+},
+{
+"en": "Chemical processing plant operators",
+"ko": "화학 공정 설비 운전원",
+"alias": [],
+"net": 12,
+"cre": 15,
+"dis": 3,
+"raw": 12.1,
+"rank": 59
+},
+{
+"en": "Food scientists and technologists",
+"ko": "식품 과학자·기술자",
+"alias": [],
+"net": 12,
+"cre": 16,
+"dis": 4,
+"raw": 11.8,
+"rank": 60
+},
+{
+"en": "University and higher education teachers",
+"ko": "대학 교수·강사",
+"alias": [],
+"net": 12,
+"cre": 15,
+"dis": 4,
+"raw": 11.5,
+"rank": 61
+},
+{
+"en": "Arbitrators, mediators, and conciliators",
+"ko": "중재인·조정인",
+"alias": [],
+"net": 11,
+"cre": 15,
+"dis": 3,
+"raw": 11.4,
+"rank": 62
+},
+{
+"en": "Medical and health services manager",
+"ko": "의료·보건 서비스 관리자",
+"alias": [],
+"net": 11,
+"cre": 14,
+"dis": 3,
+"raw": 11.3,
+"rank": 63
+},
+{
+"en": "Biochemical and biomedical engineers",
+"ko": "생화학·의공학 엔지니어",
+"alias": [],
+"net": 11,
+"cre": 18,
+"dis": 6,
+"raw": 11.1,
+"rank": 64
+},
+{
+"en": "Sales representatives, wholesale and manufacturing",
+"ko": "도매·제조 영업 담당자",
+"alias": [
+"영업사원"
+],
+"net": 11,
+"cre": 15,
+"dis": 4,
+"raw": 11.0,
+"rank": 65
+},
+{
+"en": "Heavy truck and bus drivers",
+"ko": "대형 트럭·버스 운전기사",
+"alias": [
+"화물차"
+],
+"net": 11,
+"cre": 15,
+"dis": 4,
+"raw": 11.0,
+"rank": 66
+},
+{
+"en": "Product managers",
+"ko": "프로덕트 매니저",
+"alias": [
+"PM",
+"PO"
+],
+"net": 11,
+"cre": 14,
+"dis": 3,
+"raw": 11.0,
+"rank": 67
+},
+{
+"en": "Mechanical engineers",
+"ko": "기계 엔지니어",
+"alias": [],
+"net": 11,
+"cre": 14,
+"dis": 3,
+"raw": 10.8,
+"rank": 68
+},
+{
+"en": "Light truck or delivery services drivers",
+"ko": "소형 트럭·배송 기사",
+"alias": [
+"택배"
+],
+"net": 11,
+"cre": 20,
+"dis": 10,
+"raw": 10.6,
+"rank": 69
+},
+{
+"en": "Mechanics",
+"ko": "정비사",
+"alias": [],
+"net": 11,
+"cre": 12,
+"dis": 2,
+"raw": 10.6,
+"rank": 70
+},
+{
+"en": "Primary school and early childhood teachers",
+"ko": "초등·유아 교사",
+"alias": [
+"유치원 교사",
+"어린이집"
+],
+"net": 10,
+"cre": 15,
+"dis": 5,
+"raw": 10.4,
+"rank": 71
+},
+{
+"en": "Food processing workers",
+"ko": "식품 가공 종사자",
+"alias": [],
+"net": 10,
+"cre": 18,
+"dis": 7,
+"raw": 10.4,
+"rank": 72
+},
+{
+"en": "Environmental protection professionals",
+"ko": "환경보호 전문가",
+"alias": [],
+"net": 10,
+"cre": 12,
+"dis": 2,
+"raw": 10.4,
+"rank": 73
+},
+{
+"en": "Psychologists and psychiatrists",
+"ko": "심리학자·정신과 의사",
+"alias": [],
+"net": 10,
+"cre": 16,
+"dis": 6,
+"raw": 10.1,
+"rank": 74
+},
+{
+"en": "Petroleum and natural gas refining plant operators",
+"ko": "석유·가스 정제 설비 운전원",
+"alias": [],
+"net": 10,
+"cre": 15,
+"dis": 5,
+"raw": 9.8,
+"rank": 75
+},
+{
+"en": "Gardeners, horticultural and nursery workers",
+"ko": "원예·조경 종사자",
+"alias": [],
+"net": 10,
+"cre": 18,
+"dis": 8,
+"raw": 9.8,
+"rank": 76
+},
+{
+"en": "Electronics and telecommunications installers and repairers",
+"ko": "전자·통신 설치·수리원",
+"alias": [],
+"net": 10,
+"cre": 17,
+"dis": 7,
+"raw": 9.7,
+"rank": 77
+},
+{
+"en": "Home appliance installers and repairers",
+"ko": "가전제품 설치·수리원",
+"alias": [],
+"net": 10,
+"cre": 14,
+"dis": 5,
+"raw": 9.7,
+"rank": 78
+},
+{
+"en": "Mining, petroleum and other extraction workers",
+"ko": "광업·석유 채굴 종사자",
+"alias": [],
+"net": 10,
+"cre": 16,
+"dis": 6,
+"raw": 9.6,
+"rank": 79
+},
+{
+"en": "Online merchants",
+"ko": "온라인 판매자",
+"alias": [
+"셀러",
+"쇼핑몰"
+],
+"net": 10,
+"cre": 15,
+"dis": 6,
+"raw": 9.5,
+"rank": 80
+},
+{
+"en": "Securities and finance dealers and brokers",
+"ko": "증권·금융 딜러·브로커",
+"alias": [],
+"net": 9,
+"cre": 15,
+"dis": 6,
+"raw": 9.3,
+"rank": 81
+},
+{
+"en": "Financial and investment advisers",
+"ko": "금융·투자 자문가",
+"alias": [
+"PB",
+"자산관리"
+],
+"net": 9,
+"cre": 14,
+"dis": 5,
+"raw": 9.0,
+"rank": 82
+},
+{
+"en": "Vocational education teachers",
+"ko": "직업교육 교사",
+"alias": [],
+"net": 8,
+"cre": 14,
+"dis": 6,
+"raw": 8.4,
+"rank": 83
+},
+{
+"en": "Forestry workers",
+"ko": "임업 종사자",
+"alias": [],
+"net": 8,
+"cre": 21,
+"dis": 13,
+"raw": 8.1,
+"rank": 84
+},
+{
+"en": "Online learning managers",
+"ko": "온라인 교육 매니저",
+"alias": [],
+"net": 8,
+"cre": 15,
+"dis": 7,
+"raw": 7.9,
+"rank": 85
+},
+{
+"en": "Agricultural workers",
+"ko": "농업 종사자",
+"alias": [
+"농부"
+],
+"net": 8,
+"cre": 15,
+"dis": 7,
+"raw": 7.9,
+"rank": 86
+},
+{
+"en": "Social media strategist",
+"ko": "소셜미디어 전략가",
+"alias": [
+"SNS"
+],
+"net": 8,
+"cre": 17,
+"dis": 9,
+"raw": 7.7,
+"rank": 87
+},
+{
+"en": "ICT operations and user support technicians",
+"ko": "IT 운영·사용자 지원 기술자",
+"alias": [
+"헬프데스크"
+],
+"net": 8,
+"cre": 17,
+"dis": 10,
+"raw": 7.6,
+"rank": 88
+},
+{
+"en": "Software and applications developers",
+"ko": "소프트웨어·앱 개발자",
+"alias": [
+"프로그래머"
+],
+"net": 7,
+"cre": 18,
+"dis": 10,
+"raw": 7.5,
+"rank": 89
+},
+{
+"en": "Food and beverage serving workers",
+"ko": "식음료 서빙 종사자",
+"alias": [],
+"net": 7,
+"cre": 15,
+"dis": 8,
+"raw": 7.5,
+"rank": 90
+},
+{
+"en": "Occupational health and safety specialists",
+"ko": "산업안전보건 전문가",
+"alias": [
+"안전관리자"
+],
+"net": 7,
+"cre": 11,
+"dis": 3,
+"raw": 7.1,
+"rank": 91
+},
+{
+"en": "Fashion designers",
+"ko": "패션 디자이너",
+"alias": [],
+"net": 7,
+"cre": 15,
+"dis": 8,
+"raw": 7.1,
+"rank": 92
+},
+{
+"en": "Manufacturing, mining, construction, and distribution managers",
+"ko": "제조·광업·건설·유통 관리자",
+"alias": [],
+"net": 7,
+"cre": 16,
+"dis": 9,
+"raw": 6.9,
+"rank": 93
+},
+{
+"en": "Secondary education teachers",
+"ko": "중등 교사",
+"alias": [
+"중학교",
+"고등학교"
+],
+"net": 7,
+"cre": 15,
+"dis": 9,
+"raw": 6.7,
+"rank": 94
+},
+{
+"en": "Baristas",
+"ko": "바리스타",
+"alias": [],
+"net": 7,
+"cre": 13,
+"dis": 7,
+"raw": 6.5,
+"rank": 95
+},
+{
+"en": "Fishing and hunting workers",
+"ko": "어업·수렵 종사자",
+"alias": [],
+"net": 7,
+"cre": 17,
+"dis": 11,
+"raw": 6.5,
+"rank": 96
+},
+{
+"en": "Firefighters",
+"ko": "소방관",
+"alias": [],
+"net": 6,
+"cre": 12,
+"dis": 6,
+"raw": 6.4,
+"rank": 97
+},
+{
+"en": "Economists",
+"ko": "경제학자",
+"alias": [
+"이코노미스트"
+],
+"net": 6,
+"cre": 13,
+"dis": 7,
+"raw": 6.2,
+"rank": 98
+},
+{
+"en": "Janitors and other building cleaners",
+"ko": "건물 청소원",
+"alias": [],
+"net": 6,
+"cre": 13,
+"dis": 7,
+"raw": 6.1,
+"rank": 99
+},
+{
+"en": "Drafters, engineering technicians, and mapping technicians",
+"ko": "제도사·공학 기술자·지도 제작 기술자",
+"alias": [
+"캐드"
+],
+"net": 6,
+"cre": 13,
+"dis": 7,
+"raw": 5.7,
+"rank": 100
+},
+{
+"en": "Advertising professionals",
+"ko": "광고 전문가",
+"alias": [],
+"net": 6,
+"cre": 14,
+"dis": 9,
+"raw": 5.5,
+"rank": 101
+},
+{
+"en": "Sales and purchasing agents and brokers",
+"ko": "판매·구매 대리인·중개인",
+"alias": [],
+"net": 5,
+"cre": 11,
+"dis": 6,
+"raw": 5.3,
+"rank": 102
+},
+{
+"en": "Security guards",
+"ko": "경비원",
+"alias": [],
+"net": 5,
+"cre": 14,
+"dis": 9,
+"raw": 5.1,
+"rank": 103
+},
+{
+"en": "Social scientists and related workers",
+"ko": "사회과학 연구자",
+"alias": [],
+"net": 5,
+"cre": 17,
+"dis": 12,
+"raw": 5.1,
+"rank": 104
+},
+{
+"en": "Database administrators",
+"ko": "데이터베이스 관리자",
+"alias": [
+"DBA"
+],
+"net": 5,
+"cre": 13,
+"dis": 8,
+"raw": 4.9,
+"rank": 105
+},
+{
+"en": "Car, van and motorcycle drivers",
+"ko": "승용차·승합차·오토바이 운전기사",
+"alias": [
+"택시",
+"배달"
+],
+"net": 5,
+"cre": 13,
+"dis": 9,
+"raw": 4.6,
+"rank": 106
+},
+{
+"en": "Regulatory and government associate professionals",
+"ko": "정부 규제·행정 실무자",
+"alias": [],
+"net": 4,
+"cre": 8,
+"dis": 4,
+"raw": 4.5,
+"rank": 107
+},
+{
+"en": "Management and organisation analysts",
+"ko": "경영·조직 분석가",
+"alias": [
+"컨설턴트"
+],
+"net": 4,
+"cre": 13,
+"dis": 9,
+"raw": 4.5,
+"rank": 108
+},
+{
+"en": "Event managers",
+"ko": "행사 기획자",
+"alias": [],
+"net": 4,
+"cre": 11,
+"dis": 6,
+"raw": 4.4,
+"rank": 109
+},
+{
+"en": "Judicial law clerks",
+"ko": "법원 재판 연구원",
+"alias": [],
+"net": 4,
+"cre": 13,
+"dis": 8,
+"raw": 4.2,
+"rank": 110
+},
+{
+"en": "Transportation inspectors",
+"ko": "운송 검사원",
+"alias": [],
+"net": 4,
+"cre": 13,
+"dis": 9,
+"raw": 3.7,
+"rank": 111
+},
+{
+"en": "Training and development specialists",
+"ko": "교육·인재개발 담당자",
+"alias": [
+"HRD"
+],
+"net": 3,
+"cre": 11,
+"dis": 7,
+"raw": 3.4,
+"rank": 112
+},
+{
+"en": "Compliance officers",
+"ko": "준법감시 담당자",
+"alias": [
+"컴플라이언스"
+],
+"net": 3,
+"cre": 10,
+"dis": 7,
+"raw": 3.2,
+"rank": 113
+},
+{
+"en": "Writers and authors",
+"ko": "작가",
+"alias": [],
+"net": 3,
+"cre": 22,
+"dis": 19,
+"raw": 3.1,
+"rank": 114
+},
+{
+"en": "General and operations managers",
+"ko": "총괄·운영 관리자",
+"alias": [],
+"net": 3,
+"cre": 7,
+"dis": 4,
+"raw": 2.9,
+"rank": 115
+},
+{
+"en": "Claims adjusters, examiners, and investigators",
+"ko": "손해사정사·보험 조사원",
+"alias": [],
+"net": 3,
+"cre": 11,
+"dis": 8,
+"raw": 2.9,
+"rank": 116
+},
+{
+"en": "Managing directors and chief executives",
+"ko": "대표이사·최고경영자",
+"alias": [
+"CEO"
+],
+"net": 3,
+"cre": 4,
+"dis": 1,
+"raw": 2.9,
+"rank": 117
+},
+{
+"en": "UI and UX designers",
+"ko": "UI·UX 디자이너",
+"alias": [
+"프로덕트 디자이너"
+],
+"net": 3,
+"cre": 17,
+"dis": 14,
+"raw": 2.7,
+"rank": 118
+},
+{
+"en": "Law enforcement workers",
+"ko": "경찰 등 법 집행 종사자",
+"alias": [
+"경찰관"
+],
+"net": 3,
+"cre": 12,
+"dis": 9,
+"raw": 2.7,
+"rank": 119
+},
+{
+"en": "Assembly and factory workers",
+"ko": "조립·공장 노동자",
+"alias": [
+"생산직"
+],
+"net": 3,
+"cre": 15,
+"dis": 13,
+"raw": 2.7,
+"rank": 120
+},
+{
+"en": "Water transportation workers",
+"ko": "선박 운항 종사자",
+"alias": [
+"선원"
+],
+"net": 2,
+"cre": 9,
+"dis": 6,
+"raw": 2.5,
+"rank": 121
+},
+{
+"en": "Human resources professionals",
+"ko": "인사(HR) 담당자",
+"alias": [],
+"net": 2,
+"cre": 8,
+"dis": 5,
+"raw": 2.5,
+"rank": 122
+},
+{
+"en": "Commercial and industrial designers",
+"ko": "제품·산업 디자이너",
+"alias": [],
+"net": 2,
+"cre": 12,
+"dis": 10,
+"raw": 2.4,
+"rank": 123
+},
+{
+"en": "Concierges",
+"ko": "컨시어지",
+"alias": [],
+"net": 2,
+"cre": 11,
+"dis": 10,
+"raw": 1.8,
+"rank": 124
+},
+{
+"en": "Printing and related trades workers",
+"ko": "인쇄 관련 기능공",
+"alias": [],
+"net": 2,
+"cre": 10,
+"dis": 8,
+"raw": 1.8,
+"rank": 125
+},
+{
+"en": "Garment and related trades workers",
+"ko": "의류 제조 기능공",
+"alias": [
+"봉제"
+],
+"net": 1,
+"cre": 11,
+"dis": 10,
+"raw": 0.8,
+"rank": 126
+},
+{
+"en": "Religious professionals",
+"ko": "성직자",
+"alias": [],
+"net": 1,
+"cre": 10,
+"dis": 10,
+"raw": 0.7,
+"rank": 127
+},
+{
+"en": "Lawyers",
+"ko": "변호사",
+"alias": [],
+"net": 1,
+"cre": 7,
+"dis": 6,
+"raw": 0.7,
+"rank": 128
+},
+{
+"en": "Marketing professionals",
+"ko": "마케팅 전문가",
+"alias": [
+"마케터"
+],
+"net": 0,
+"cre": 10,
+"dis": 10,
+"raw": 0.5,
+"rank": 129
+},
+{
+"en": "Transportation attendants and conductors",
+"ko": "운송 승무원·검표원",
+"alias": [],
+"net": 0,
+"cre": 8,
+"dis": 8,
+"raw": 0.1,
+"rank": 130
+},
+{
+"en": "Financial analysts",
+"ko": "재무 분석가",
+"alias": [
+"애널리스트"
+],
+"net": 0,
+"cre": 8,
+"dis": 8,
+"raw": -0.1,
+"rank": 131
+},
+{
+"en": "Finance and insurance clerks",
+"ko": "금융·보험 사무원",
+"alias": [],
+"net": 0,
+"cre": 10,
+"dis": 10,
+"raw": -0.1,
+"rank": 132
+},
+{
+"en": "Sheet and structural metal workers",
+"ko": "판금·철골 기능공",
+"alias": [],
+"net": -1,
+"cre": 14,
+"dis": 16,
+"raw": -1.3,
+"rank": 133
+},
+{
+"en": "Credit and loans officers",
+"ko": "대출 심사역",
+"alias": [],
+"net": -2,
+"cre": 11,
+"dis": 12,
+"raw": -1.6,
+"rank": 134
+},
+{
+"en": "Shop salespersons",
+"ko": "매장 판매원",
+"alias": [],
+"net": -2,
+"cre": 12,
+"dis": 14,
+"raw": -1.9,
+"rank": 135
+},
+{
+"en": "Business services and administration managers",
+"ko": "경영지원·행정 관리자",
+"alias": [],
+"net": -4,
+"cre": 7,
+"dis": 11,
+"raw": -4.2,
+"rank": 136
+},
+{
+"en": "Title examiners, abstractors, and searchers",
+"ko": "부동산 권리 조사원",
+"alias": [],
+"net": -6,
+"cre": 9,
+"dis": 15,
+"raw": -5.9,
+"rank": 137
+},
+{
+"en": "Paralegals and legal assistants",
+"ko": "법률 사무원",
+"alias": [
+"패럴리걸"
+],
+"net": -7,
+"cre": 8,
+"dis": 14,
+"raw": -6.5,
+"rank": 138
+},
+{
+"en": "Survey researchers",
+"ko": "설문조사 연구원",
+"alias": [],
+"net": -8,
+"cre": 8,
+"dis": 17,
+"raw": -8.4,
+"rank": 139
+},
+{
+"en": "Recruiters",
+"ko": "채용 담당자",
+"alias": [
+"리크루터",
+"헤드헌터"
+],
+"net": -10,
+"cre": 6,
+"dis": 16,
+"raw": -9.7,
+"rank": 140
+},
+{
+"en": "Accountants and auditors",
+"ko": "회계사·감사인",
+"alias": [],
+"net": -10,
+"cre": 4,
+"dis": 14,
+"raw": -9.7,
+"rank": 141
+},
+{
+"en": "Graphic designers",
+"ko": "그래픽 디자이너",
+"alias": [],
+"net": -11,
+"cre": 7,
+"dis": 17,
+"raw": -10.6,
+"rank": 142
+},
+{
+"en": "Insurance underwriters",
+"ko": "보험 심사역",
+"alias": [
+"언더라이터"
+],
+"net": -12,
+"cre": 9,
+"dis": 21,
+"raw": -11.8,
+"rank": 143
+},
+{
+"en": "Executive assistants",
+"ko": "임원 비서",
+"alias": [],
+"net": -13,
+"cre": 6,
+"dis": 19,
+"raw": -12.9,
+"rank": 144
+},
+{
+"en": "Street and door-to-door sales workers",
+"ko": "방문·노점 판매원",
+"alias": [],
+"net": -14,
+"cre": 3,
+"dis": 17,
+"raw": -13.8,
+"rank": 145
+},
+{
+"en": "Telemarketers",
+"ko": "텔레마케터",
+"alias": [],
+"net": -14,
+"cre": 6,
+"dis": 20,
+"raw": -14.3,
+"rank": 146
+},
+{
+"en": "Handicraft workers",
+"ko": "수공예 종사자",
+"alias": [],
+"net": -15,
+"cre": 5,
+"dis": 20,
+"raw": -15.5,
+"rank": 147
+},
+{
+"en": "Cashiers",
+"ko": "계산원",
+"alias": [
+"캐셔"
+],
+"net": -16,
+"cre": 5,
+"dis": 21,
+"raw": -15.6,
+"rank": 148
+},
+{
+"en": "Customer service workers",
+"ko": "고객 상담원",
+"alias": [
+"CS",
+"콜센터"
+],
+"net": -16,
+"cre": 8,
+"dis": 23,
+"raw": -15.9,
+"rank": 149
+},
+{
+"en": "Software testers",
+"ko": "소프트웨어 테스터",
+"alias": [
+"QA"
+],
+"net": -16,
+"cre": 6,
+"dis": 22,
+"raw": -16.2,
+"rank": 150
+},
+{
+"en": "Legal secretaries",
+"ko": "법률 비서",
+"alias": [],
+"net": -17,
+"cre": 4,
+"dis": 21,
+"raw": -16.8,
+"rank": 151
+},
+{
+"en": "Bank tellers and related clerks",
+"ko": "은행 창구 직원",
+"alias": [
+"은행원",
+"텔러"
+],
+"net": -20,
+"cre": 10,
+"dis": 30,
+"raw": -20.4,
+"rank": 152
+},
+{
+"en": "Accounting, bookkeeping and payroll clerks",
+"ko": "회계·경리·급여 사무원",
+"alias": [],
+"net": -21,
+"cre": 2,
+"dis": 23,
+"raw": -21.0,
+"rank": 153
+},
+{
+"en": "Administrative assistants",
+"ko": "행정 보조원",
+"alias": [
+"사무보조"
+],
+"net": -22,
+"cre": 2,
+"dis": 24,
+"raw": -21.7,
+"rank": 154
+},
+{
+"en": "Web developers",
+"ko": "웹 개발자",
+"alias": [],
+"net": -22,
+"cre": 5,
+"dis": 27,
+"raw": -22.0,
+"rank": 155
+},
+{
+"en": "Material-recording and stock-keeping clerks",
+"ko": "자재·재고 기록 사무원",
+"alias": [],
+"net": -25,
+"cre": 2,
+"dis": 27,
+"raw": -24.7,
+"rank": 156
+},
+{
+"en": "Data entry clerks",
+"ko": "데이터 입력 사무원",
+"alias": [],
+"net": -26,
+"cre": 3,
+"dis": 28,
+"raw": -25.6,
+"rank": 157
+},
+{
+"en": "Postal workers",
+"ko": "우편 업무 종사자",
+"alias": [
+"집배원"
+],
+"net": -30,
+"cre": 2,
+"dis": 32,
+"raw": -30.0,
+"rank": 158
+}
+]

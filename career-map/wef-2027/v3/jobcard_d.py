@@ -43,7 +43,7 @@ def card(r):
 .ft span{{font-size:28px;font-weight:700;color:{YEL}}}
 </style></head><body><div id="c">
 <div class="hd"><div class="t"><b>2032</b> 직업 전망 차트</div>
-<div class="s">WEF 미래 일자리 보고서 2027 · 2032년까지 일자리가 많이 늘어나는 순서 · 전체 158개 직업</div></div>
+<div class="s">WEF 미래 일자리 보고서 2027 · 2032년까지 일자리 증가율이 높은 순서 · 전체 158개 직업</div></div>
 <div class="list">{''.join(rows)}</div>
 <div class="ft"><img src="{F}/wednesdata_logo_w_v2.1.png" style="height:58px"><span>158개 직업에서 내 직업 찾기 →</span></div>
 </div><script>

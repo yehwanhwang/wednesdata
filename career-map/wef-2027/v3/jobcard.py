@@ -14,13 +14,13 @@ def num(v):
 
 def card(r, source="WEF 미래 일자리 보고서 2027"):
     W, H, P = 1200, 630, 64
-    FOOT = 92
+    FOOT = 104
     n = len(D)
     # strip: right column
     sx0, sx1 = 668, W - P
     pitch = (sx1 - sx0) / n
-    ppu = 3.0
-    base = 250 + 44 * ppu
+    ppu = 3.2
+    base = 214 + 44 * ppu
     bars = []
     me = None
     for i, d in enumerate(D):
@@ -34,15 +34,14 @@ def card(r, source="WEF 미래 일자리 보고서 2027"):
     cx = mx + (pitch - 0.9) / 2
     # marker: dot + label on the opposite side of the bar
     up = mv < 0  # bar goes down -> label above baseline
-    ly = base - 26 if up else base + 44
+    ly = base - 24 if up else base + 50
     anchor = "end" if cx > (sx0 + sx1) / 2 else "start"
     lx = cx + (-10 if anchor == "end" else 10)
     tick = f'<line x1="{cx:.1f}" x2="{cx:.1f}" y1="{base-18 if up else base+18}" y2="{base}" stroke="{INK}" stroke-width="3"/>'
     svg = f'<svg width="{W}" height="{H}" style="position:absolute;left:0;top:0">' + "".join(bars) + \
         f'<line x1="{sx0}" x2="{sx1}" y1="{base}" y2="{base}" stroke="{INK}" stroke-width="2"/>' + tick + \
-        f'<text x="{lx:.1f}" y="{ly}" font-size="26" font-weight="700" fill="{INK}" text-anchor="{anchor}" font-family="Spoqa">158개 중 {r["rank"]}번째</text>' + \
-        f'<text x="{sx0}" y="{250-14}" font-size="19" fill="{INK}" opacity="0.7" font-family="Spoqa">← 빨리 늘어나는 직업</text>' + \
-        f'<text x="{sx1}" y="{base+30*ppu+30}" font-size="19" fill="{INK}" opacity="0.7" text-anchor="end" font-family="Spoqa">빨리 줄어드는 직업 →</text>' + "</svg>"
+        f'<text x="{lx:.1f}" y="{ly}" font-size="32" font-weight="700" fill="{INK}" text-anchor="{anchor}" font-family="Spoqa">158개 중 {r["rank"]}번째</text>' + \
+        "</svg>"
     name = r["ko"]
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{{font-family:Spoqa;src:url('{F}/SpoqaHanSansNeo-Regular.otf');font-weight:400}}
@@ -52,15 +51,15 @@ def card(r, source="WEF 미래 일자리 보고서 2027"):
 #c{{position:relative;width:{W}px;height:{H}px;background:{YEL};color:{INK};overflow:hidden}}
 .a{{position:absolute}}
 </style></head><body><div id="c">{svg}
-<div class="a" style="left:{P}px;top:54px;font-size:24px;font-weight:700;letter-spacing:.02em">직업 지도<span style="font-weight:400;opacity:.7;margin-left:14px">{source}</span></div>
-<div class="a" id="nm" style="left:{P}px;top:118px;width:{W-2*P}px;font-size:60px;font-weight:700;line-height:1.15;letter-spacing:-.02em;white-space:nowrap">{name}</div>
-<div class="a" style="left:{P-8}px;top:206px;font-size:232px;font-weight:700;line-height:1;letter-spacing:-.045em;white-space:nowrap">{num(r["net"])}<span style="font-size:120px;letter-spacing:0;margin-left:10px">%</span></div>
-<div class="a" style="left:{P}px;top:452px;font-size:26px;font-weight:500">2027년 대비 2032년 인원 전망</div>
+<div class="a" style="left:{P}px;top:50px;font-size:28px;font-weight:500">{source}</div>
+<div class="a" id="nm" style="left:{P}px;top:100px;width:{W-2*P}px;font-size:72px;font-weight:700;line-height:1.15;letter-spacing:-.02em;white-space:nowrap">{name}</div>
+<div class="a" style="left:{P-8}px;top:196px;font-size:250px;font-weight:700;line-height:1;letter-spacing:-.045em;white-space:nowrap">{num(r["net"])}<span style="font-size:120px;letter-spacing:0;margin-left:4px">%</span></div>
+<div class="a" style="left:{P}px;top:446px;font-size:32px;font-weight:500">2032년까지 인원 전망</div>
 <div class="a" style="left:0;top:{H-FOOT}px;width:{W}px;height:{FOOT}px;background:{INK}"></div>
-<img class="a" src="{F}/wednesdata_logo_w_v2.1.png" style="left:{P}px;top:{H-FOOT+26}px;height:40px">
-<div class="a" style="right:{P}px;top:{H-FOOT+28}px;font-size:26px;font-weight:700;color:#fff">내 직업은 늘까, 줄까?<span style="color:{YEL};margin-left:14px">158개 직업에서 찾아보기 →</span></div>
+<img class="a" src="{F}/wednesdata_logo_w_v2.1.png" style="left:{P}px;top:{H-FOOT+30}px;height:44px">
+<div class="a" style="right:{P}px;top:{H-FOOT+30}px;font-size:34px;font-weight:700;color:{YEL}">내 직업 찾아보기 →</div>
 </div><script>
-const e=document.getElementById('nm');let s=60;while(e.scrollWidth>e.clientWidth&&s>36){{s-=2;e.style.fontSize=s+'px'}}
+const e=document.getElementById('nm');let s=72;while(e.scrollWidth>e.clientWidth&&s>36){{s-=2;e.style.fontSize=s+'px'}}
 </script></body></html>"""
 
 if __name__ == "__main__":

@@ -56,7 +56,7 @@ def build(rank, image):
                  ["증감률: 보고서 Figure 2.2(24쪽)의 직업별 2027~2032년 순증감률. 새로 생길 자리에서 사라질 자리를 뺀 값을 2027년 인원에 견준 것입니다. 그림에서 읽은 값이라 1%p 안팎 차이가 날 수 있습니다"],
                  [f"직업 이름과 직업군: 보고서의 영어 이름({r['en']})을 웬즈데이터가 우리말로 옮기고 직업군으로 묶었습니다"]])]
     doc = {"root": {"children": kids, "direction": "ltr", "format": "", "indent": 0, "type": "root", "version": 1}}
-    num = pct(v).replace("-", "\u2212")
+    num = pct(v)
     return {"title": title, "slug": slug(r), "custom_excerpt": excerpt, "lexical": json.dumps(doc, ensure_ascii=False),
             "feature_image": image, "feature_image_alt": f"{name} {pct(v)}, 158개 직업 중 {rank}번째. WEF 미래 일자리 보고서 2027",
             "og_image": image, "twitter_image": image,

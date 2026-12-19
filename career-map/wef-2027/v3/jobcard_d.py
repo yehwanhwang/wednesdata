@@ -29,25 +29,23 @@ def card(r):
 @font-face{{font-family:Spoqa;src:url('{F}/SpoqaHanSansNeo-Bold.otf');font-weight:700}}
 *{{margin:0;padding:0;box-sizing:border-box}} body{{font-family:Spoqa;-webkit-font-smoothing:antialiased}}
 #c{{position:relative;width:{W}px;height:{H}px;background:#fff;color:{INK};overflow:hidden}}
-.hd{{height:176px;background:{INK};color:#fff;padding:34px {P}px 0}}
+.hd{{height:190px;background:{INK};color:#fff;padding:50px {P}px 0}}
 .t{{font-size:84px;font-weight:700;letter-spacing:-.03em;line-height:1}}
 .t b{{color:{YEL}}}
 .s{{font-size:24px;font-weight:500;color:#BDBDBD;margin-top:18px}}
-.list{{padding:16px 0 0}}
-.row{{display:flex;align-items:center;height:116px;padding:0 {P}px}}
+.list{{padding:12px 0 0}}
+.row{{display:flex;align-items:center;height:112px;padding:0 {P}px}}
 .rk{{width:236px;white-space:nowrap;font-size:68px;font-weight:700;letter-spacing:-.03em}}
 .mv{{width:150px;font-size:34px;font-weight:700}}
 .rk small{{font-size:38px;font-weight:700;margin-left:6px;letter-spacing:0}}
-.nm{{flex:1;margin-right:40px;font-size:46px;font-weight:700;white-space:nowrap;overflow:hidden;letter-spacing:-.02em}}
-.ft{{position:absolute;left:0;bottom:0;width:{W}px;height:84px;border-top:1px solid #E3E3E3;display:flex;align-items:center;justify-content:space-between;padding:0 {P}px}}
-.ft span{{font-size:26px;font-weight:700}}
+.nm{{flex:1;font-size:46px;font-weight:700;white-space:nowrap;overflow:hidden;letter-spacing:-.02em}}
+.ft{{position:absolute;left:0;bottom:0;width:{W}px;height:92px;background:{INK};display:flex;align-items:center;justify-content:space-between;padding:0 {P}px}}
+.ft span{{font-size:28px;font-weight:700;color:{YEL}}}
 </style></head><body><div id="c">
 <div class="hd"><div class="t"><b>2032</b> 직업 전망 차트</div>
 <div class="s">WEF 미래 일자리 보고서 2027 · 2032년까지 일자리가 많이 늘어나는 순서 · 전체 158개 직업</div></div>
 <div class="list">{''.join(rows)}</div>
-<div style="position:absolute;right:22px;top:200px;width:8px;height:330px;border-radius:4px;background:#E6E6E6"></div>
-<div style="position:absolute;right:22px;top:{200 + (lo - 1) / (n - 3) * (330 - 30):.1f}px;width:8px;height:30px;border-radius:4px;background:{INK}"></div>
-<div class="ft"><img src="{F}/wednesdata_logo_b_v2.png" style="height:34px"><span>158개 직업에서 내 직업 찾기 →</span></div>
+<div class="ft"><img src="{F}/wednesdata_logo_w_v2.1.png" style="height:58px"><span>158개 직업에서 내 직업 찾기 →</span></div>
 </div><script>
 document.querySelectorAll('.nm').forEach(e=>{{let s=46;while(e.scrollWidth>e.clientWidth&&s>26){{s-=2;e.style.fontSize=s+'px'}}}})
 </script></body></html>"""

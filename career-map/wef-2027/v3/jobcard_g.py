@@ -10,20 +10,20 @@ def josa(w):
     return "은" if "가" <= c <= "힣" and (ord(c) - 0xAC00) % 28 else "는"
 
 def card(p):
-    v = p["verdict"]; name = p["ko"]; two = bool(v["l2"])
+    v = p["verdict"]; name = p["ko"]; two = bool(v["l2"]); RULE = 630 - 52 - 26 - 46 - 4
     sub = f'<div class="l2">{v["l2"]}</div>' if two else ""
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{{font-family:Spoqa;src:url('{F}/SpoqaHanSansNeo-Bold.otf');font-weight:700}}
 *{{margin:0;padding:0;box-sizing:border-box}} body{{font-family:Spoqa;-webkit-font-smoothing:antialiased}}
 #c{{position:relative;width:1200px;height:630px;background:{YEL};color:{INK};overflow:hidden}}
-.main{{position:absolute;left:72px;right:72px;top:60px;bottom:120px;display:flex;flex-direction:column;justify-content:center}}
+.main{{position:absolute;left:72px;right:72px;top:0;height:{RULE}px;display:flex;flex-direction:column;justify-content:center}}
 .top{{font-size:84px;font-weight:700;letter-spacing:-.035em;white-space:nowrap;line-height:1.1}}
-.l1{{font-size:{160 if two else 176}px;font-weight:700;letter-spacing:-.05em;line-height:1.08;white-space:nowrap;margin-top:10px;margin-left:-6px}}
-.l2{{font-size:78px;font-weight:700;letter-spacing:-.035em;line-height:1.1;white-space:nowrap;margin-top:12px}}
+.l1{{font-size:{150 if two else 176}px;font-weight:700;letter-spacing:-.05em;line-height:1.08;white-space:nowrap;margin-top:10px;margin-left:-6px}}
+.l2{{font-size:74px;font-weight:700;letter-spacing:-.035em;line-height:1.1;white-space:nowrap;margin-top:12px}}
 .ft{{position:absolute;left:72px;right:72px;bottom:52px;display:flex;align-items:center;justify-content:space-between;border-top:4px solid {INK};padding-top:26px}}
 .ft img{{height:46px;filter:brightness(0);margin-left:-6px}}
 .ft span{{font-size:34px;font-weight:700;letter-spacing:-.02em}}
-</style></head><body><div id="c"><div class="main"><div class="top">2032년, {name}{josa(name)}</div><div class="l1">{v["l1"]}</div>{sub}</div>
+</style></head><body><div id="c"><div class="main" style="transform:translateY({10 if two else 15}px)"><div class="top">2032년, {name}{josa(name)}</div><div class="l1">{v["l1"]}</div>{sub}</div>
 <div class="ft"><img src="{F}/wednesdata_logo_b_v2.png"><span>내 직업은 어떨까? →</span></div></div><script>
 document.querySelectorAll('.top').forEach(e=>{{let s=84;while(e.scrollWidth>1056&&s>40){{s-=2;e.style.fontSize=s+'px'}}}})
 document.querySelectorAll('.l1').forEach(e=>{{let s=parseFloat(getComputedStyle(e).fontSize);while(e.scrollWidth>1062&&s>80){{s-=4;e.style.fontSize=s+'px'}}}})

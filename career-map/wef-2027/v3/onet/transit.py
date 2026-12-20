@@ -45,7 +45,7 @@ def plan(a):
     row = lambda x: {"en": x[1], "ko": KO[x[1]], "net": x[2], "r": round(x[0], 1), "tier": tier(x[0])}
     return {"en": a, "ko": KO[a], "net": NET[a],
             "picks": [row(x) for x in grow[:3]],
-            "far": [row(x) for x in sorted(far, key=lambda x: x[0])[:2]],
+            "far": [row(x) for x in sorted(far, key=lambda x: x[0])[:3]],
             "nearest": [row(x) for x in ds[:3]],
             "n_related": len(ds), "n_near": len(near),
             "n_near_fast": sum(1 for x in near if x[2] >= MED)}

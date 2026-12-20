@@ -1,19 +1,17 @@
-"""직업 지도 카드: 2032년 채용 공고 말투 판정 한 줄만 크게."""
+"""직업 지도 카드: 노란 바탕에 2032년 채용 공고 말투 판정만 크게, 이직 줄은 작게."""
 import json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 _T = os.path.join(HERE, "onet", "transit.json")
 T = json.load(open(_T))
 F = "file://" + os.path.join(HERE, "fonts")
 INK = "#1B1B1B"; YEL = "#FFCC00"; UP = "#14905A"; DN = "#E0393E"; GR = "#7A7A7A"
-COL = {"hot": UP, "up": UP, "up_near": UP, "flat": GR, "down_near": DN, "down_far": DN, "down_none": DN}
 
 def card(p):
     W, H, P = 1200, 630, 64
-    v = p["verdict"]; c = COL[v["key"]]
+    v = p["verdict"]
     two = bool(v["l2"])
-    l1 = v["l1"] + ("," if two else "")
-    size = 136 if two else 164
-    body = f'<div class="v" style="font-size:{size}px"><div>{l1}</div>' + (f'<div>{v["l2"]}</div>' if two else "") + "</div>"
+    body = (f'<div><div class="v" style="font-size:{150 if two else 164}px">{v["l1"]}</div>'
+            + (f'<div class="v2">{v["l2"]}</div>' if two else "") + "</div>")
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{{font-family:Spoqa;src:url('{F}/SpoqaHanSansNeo-Medium.otf');font-weight:500}}
 @font-face{{font-family:Spoqa;src:url('{F}/SpoqaHanSansNeo-Bold.otf');font-weight:700}}
@@ -22,7 +20,8 @@ def card(p):
 .hd{{padding:54px {P}px 0;display:flex;align-items:baseline;gap:18px;font-size:54px;font-weight:700;letter-spacing:-.03em;white-space:nowrap}}
 .hd .n{{flex:1;overflow:hidden}}
 .bd{{height:{H - 92 - 118}px;display:flex;align-items:center;padding:0 {P}px 14px}}
-.v{{font-weight:700;letter-spacing:-.045em;line-height:1.12;white-space:nowrap}}
+.v{{font-weight:700;letter-spacing:-.045em;line-height:1.1;white-space:nowrap}}
+.v2{{font-size:76px;font-weight:700;letter-spacing:-.035em;line-height:1.1;white-space:nowrap;margin-top:14px}}
 .ft{{position:absolute;left:0;bottom:0;width:{W}px;height:92px;background:{INK};display:flex;align-items:center;justify-content:space-between;padding:0 {P}px}}
 .ft span{{font-size:28px;font-weight:700;color:{YEL}}}
 </style></head><body><div id="c">

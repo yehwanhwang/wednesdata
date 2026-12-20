@@ -40,6 +40,13 @@
     "net": 18,
     "r": 15,
     "tier": "distant"
+   },
+   {
+    "en": "Database and network professionals",
+    "ko": "데이터베이스·네트워크 전문가",
+    "net": 19,
+    "r": 16,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -71,7 +78,8 @@
   "verdict": {
    "key": "hot",
    "l1": "대규모 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Process automation specialists": {
@@ -115,6 +123,13 @@
     "net": 28,
     "r": 14.3,
     "tier": "distant"
+   },
+   {
+    "en": "Energy engineers",
+    "ko": "에너지 엔지니어",
+    "net": 22,
+    "r": 15.7,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -146,7 +161,8 @@
   "verdict": {
    "key": "hot",
    "l1": "대규모 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "AI and machine learning specialists": {
@@ -190,6 +206,13 @@
     "net": 19,
     "r": 10.5,
     "tier": "distant"
+   },
+   {
+    "en": "System engineers",
+    "ko": "시스템 엔지니어",
+    "net": 18,
+    "r": 11.5,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -221,7 +244,8 @@
   "verdict": {
    "key": "hot",
    "l1": "대규모 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Internet of things specialists": {
@@ -265,6 +289,13 @@
     "net": 16,
     "r": 14,
     "tier": "distant"
+   },
+   {
+    "en": "Electronics and telecommunications installers and repairers",
+    "ko": "전자·통신 설치·수리원",
+    "net": 10,
+    "r": 15,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -296,7 +327,8 @@
   "verdict": {
    "key": "hot",
    "l1": "대규모 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Data warehousing specialists": {
@@ -357,7 +389,8 @@
   "verdict": {
    "key": "hot",
    "l1": "대규모 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Information security analysts": {
@@ -394,6 +427,13 @@
     "net": 24,
     "r": 11,
     "tier": "distant"
+   },
+   {
+    "en": "Software and applications developers",
+    "ko": "소프트웨어·앱 개발자",
+    "net": 7,
+    "r": 13.5,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -425,7 +465,8 @@
   "verdict": {
    "key": "hot",
    "l1": "대규모 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Mathematicians, actuaries and statisticians": {
@@ -454,6 +495,13 @@
     "ko": "증권·금융 딜러·브로커",
     "net": 9,
     "r": 10.3,
+    "tier": "distant"
+   },
+   {
+    "en": "Investment fund managers",
+    "ko": "투자 펀드 매니저",
+    "net": 15,
+    "r": 11,
     "tier": "distant"
    }
   ],
@@ -486,7 +534,8 @@
   "verdict": {
    "key": "hot",
    "l1": "대규모 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Nurses": {
@@ -554,7 +603,8 @@
   "verdict": {
    "key": "hot",
    "l1": "대규모 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Full stack engineers": {
@@ -583,6 +633,13 @@
     "ko": "IT 운영·사용자 지원 기술자",
     "net": 8,
     "r": 13.5,
+    "tier": "distant"
+   },
+   {
+    "en": "Data warehousing specialists",
+    "ko": "데이터 웨어하우스 전문가",
+    "net": 35,
+    "r": 15,
     "tier": "distant"
    }
   ],
@@ -615,7 +672,8 @@
   "verdict": {
    "key": "hot",
    "l1": "대규모 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Big data specialists": {
@@ -659,6 +717,13 @@
     "net": 3,
     "r": 12,
     "tier": "distant"
+   },
+   {
+    "en": "Business intelligence analysts",
+    "ko": "비즈니스 인텔리전스(BI) 분석가",
+    "net": 19,
+    "r": 12.5,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -690,7 +755,8 @@
   "verdict": {
    "key": "hot",
    "l1": "대규모 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Broadcasting technicians": {
@@ -719,6 +785,13 @@
     "ko": "IT 운영·사용자 지원 기술자",
     "net": 8,
     "r": 18,
+    "tier": "distant"
+   },
+   {
+    "en": "Database and network professionals",
+    "ko": "데이터베이스·네트워크 전문가",
+    "net": 19,
+    "r": 19,
     "tier": "distant"
    }
   ],
@@ -751,7 +824,8 @@
   "verdict": {
    "key": "hot",
    "l1": "대규모 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Autonomous and electric vehicle specialists": {
@@ -819,7 +893,8 @@
   "verdict": {
    "key": "hot",
    "l1": "대규모 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Solar energy installation and system engineers": {
@@ -863,6 +938,13 @@
     "net": 11,
     "r": 11,
     "tier": "distant"
+   },
+   {
+    "en": "Industrial engineers",
+    "ko": "산업공학 엔지니어",
+    "net": 18,
+    "r": 16,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -894,7 +976,8 @@
   "verdict": {
    "key": "hot",
    "l1": "대규모 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Data analysts and scientists": {
@@ -938,6 +1021,13 @@
     "net": 18,
     "r": 11.5,
     "tier": "distant"
+   },
+   {
+    "en": "Business intelligence analysts",
+    "ko": "비즈니스 인텔리전스(BI) 분석가",
+    "net": 19,
+    "r": 12,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -969,7 +1059,8 @@
   "verdict": {
    "key": "hot",
    "l1": "대규모 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Environmental engineers": {
@@ -1037,7 +1128,8 @@
   "verdict": {
    "key": "hot",
    "l1": "대규모 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Digital transformation specialists": {
@@ -1081,6 +1173,13 @@
     "net": 25,
     "r": 11,
     "tier": "distant"
+   },
+   {
+    "en": "ICT operations and user support technicians",
+    "ko": "IT 운영·사용자 지원 기술자",
+    "net": 8,
+    "r": 13,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -1112,7 +1211,8 @@
   "verdict": {
    "key": "hot",
    "l1": "대규모 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Robotics engineers": {
@@ -1187,7 +1287,8 @@
   "verdict": {
    "key": "hot",
    "l1": "대규모 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Renewable energy engineers": {
@@ -1231,6 +1332,13 @@
     "net": 19,
     "r": 18,
     "tier": "distant"
+   },
+   {
+    "en": "Home appliance installers and repairers",
+    "ko": "가전제품 설치·수리원",
+    "net": 10,
+    "r": 19,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -1262,7 +1370,8 @@
   "verdict": {
    "key": "hot",
    "l1": "대규모 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Fintech engineers": {
@@ -1306,6 +1415,13 @@
     "net": 21,
     "r": 12,
     "tier": "distant"
+   },
+   {
+    "en": "Data analysts and scientists",
+    "ko": "데이터 분석가·데이터 과학자",
+    "net": 25,
+    "r": 12.3,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -1337,7 +1453,8 @@
   "verdict": {
    "key": "hot",
    "l1": "대규모 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Data engineers": {
@@ -1381,6 +1498,13 @@
     "net": 19,
     "r": 12,
     "tier": "distant"
+   },
+   {
+    "en": "Supply chain and logistics specialists",
+    "ko": "공급망·물류 전문가",
+    "net": 14,
+    "r": 13,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -1412,7 +1536,8 @@
   "verdict": {
    "key": "hot",
    "l1": "대규모 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Sustainability specialists": {
@@ -1480,7 +1605,8 @@
   "verdict": {
    "key": "hot",
    "l1": "대규모 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Special education teachers": {
@@ -1517,6 +1643,13 @@
     "net": 12,
     "r": 14,
     "tier": "distant"
+   },
+   {
+    "en": "Social work and counselling professionals",
+    "ko": "사회복지사·상담 전문가",
+    "net": 20,
+    "r": 18,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -1548,7 +1681,8 @@
   "verdict": {
    "key": "hot",
    "l1": "대규모 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Energy engineers": {
@@ -1623,7 +1757,8 @@
   "verdict": {
    "key": "hot",
    "l1": "대규모 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Blockchain developers": {
@@ -1667,6 +1802,13 @@
     "net": 28,
     "r": 16,
     "tier": "distant"
+   },
+   {
+    "en": "Process automation specialists",
+    "ko": "공정 자동화 전문가",
+    "net": 43,
+    "r": 16,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -1698,7 +1840,8 @@
   "verdict": {
    "key": "hot",
    "l1": "대규모 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Social work and counselling professionals": {
@@ -1742,6 +1885,13 @@
     "net": 12,
     "r": 12,
     "tier": "distant"
+   },
+   {
+    "en": "Personal care workers",
+    "ko": "돌봄 종사자",
+    "net": 17,
+    "r": 17,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -1773,7 +1923,8 @@
   "verdict": {
    "key": "hot",
    "l1": "대규모 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Entertainers and performers, sports and related workers": {
@@ -1817,6 +1968,13 @@
     "net": 18,
     "r": 12.5,
     "tier": "distant"
+   },
+   {
+    "en": "Primary school and early childhood teachers",
+    "ko": "초등·유아 교사",
+    "net": 10,
+    "r": 14,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -1848,7 +2006,8 @@
   "verdict": {
    "key": "hot",
    "l1": "대규모 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Power production plant operators": {
@@ -1885,6 +2044,13 @@
     "net": 19,
     "r": 14,
     "tier": "distant"
+   },
+   {
+    "en": "Electronics and telecommunications installers and repairers",
+    "ko": "전자·통신 설치·수리원",
+    "net": 10,
+    "r": 18,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -1916,7 +2082,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Renewable energy technicians": {
@@ -1945,6 +2112,13 @@
     "ko": "기계 엔지니어",
     "net": 11,
     "r": 13,
+    "tier": "distant"
+   },
+   {
+    "en": "Electrical engineers",
+    "ko": "전기 엔지니어",
+    "net": 16,
+    "r": 15,
     "tier": "distant"
    }
   ],
@@ -1975,9 +2149,10 @@
   "n_near": 4,
   "n_near_fast": 4,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Business intelligence analysts": {
@@ -2021,6 +2196,13 @@
     "net": 14,
     "r": 11,
     "tier": "distant"
+   },
+   {
+    "en": "Strategic advisors",
+    "ko": "전략 자문가",
+    "net": 14,
+    "r": 11,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -2050,9 +2232,10 @@
   "n_near": 10,
   "n_near_fast": 8,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Database and network professionals": {
@@ -2096,6 +2279,13 @@
     "net": 3,
     "r": 13.5,
     "tier": "distant"
+   },
+   {
+    "en": "Electrical engineers",
+    "ko": "전기 엔지니어",
+    "net": 16,
+    "r": 14,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -2125,9 +2315,10 @@
   "n_near": 15,
   "n_near_fast": 12,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Public relations professionals": {
@@ -2171,6 +2362,13 @@
     "net": 25,
     "r": 12,
     "tier": "distant"
+   },
+   {
+    "en": "Management and organisation analysts",
+    "ko": "경영·조직 분석가",
+    "net": 4,
+    "r": 12,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -2202,7 +2400,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Devops engineer": {
@@ -2246,6 +2445,13 @@
     "net": 3,
     "r": 13.5,
     "tier": "distant"
+   },
+   {
+    "en": "Data warehousing specialists",
+    "ko": "데이터 웨어하우스 전문가",
+    "net": 35,
+    "r": 16,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -2275,9 +2481,10 @@
   "n_near": 13,
   "n_near_fast": 9,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Media and communication workers": {
@@ -2305,6 +2512,13 @@
     "en": "Online learning managers",
     "ko": "온라인 교육 매니저",
     "net": 8,
+    "r": 13,
+    "tier": "distant"
+   },
+   {
+    "en": "Social scientists and related workers",
+    "ko": "사회과학 연구자",
+    "net": 5,
     "r": 13,
     "tier": "distant"
    }
@@ -2338,7 +2552,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Industrial engineers": {
@@ -2411,9 +2626,10 @@
   "n_near": 9,
   "n_near_fast": 7,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Civil engineers": {
@@ -2442,6 +2658,13 @@
     "ko": "태양광 설치·시스템 엔지니어",
     "net": 26,
     "r": 12,
+    "tier": "distant"
+   },
+   {
+    "en": "Renewable energy engineers",
+    "ko": "재생에너지 엔지니어",
+    "net": 24,
+    "r": 13,
     "tier": "distant"
    }
   ],
@@ -2472,9 +2695,10 @@
   "n_near": 4,
   "n_near_fast": 2,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "System engineers": {
@@ -2518,6 +2742,13 @@
     "net": 8,
     "r": 12,
     "tier": "distant"
+   },
+   {
+    "en": "Management and organisation analysts",
+    "ko": "경영·조직 분석가",
+    "net": 4,
+    "r": 16,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -2547,9 +2778,10 @@
   "n_near": 12,
   "n_near_fast": 9,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Digital marketing and strategy specialists": {
@@ -2593,6 +2825,13 @@
     "net": 14,
     "r": 11.5,
     "tier": "distant"
+   },
+   {
+    "en": "Management and organisation analysts",
+    "ko": "경영·조직 분석가",
+    "net": 4,
+    "r": 12,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -2622,9 +2861,10 @@
   "n_near": 16,
   "n_near_fast": 8,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Health technologists and technicians": {
@@ -2670,7 +2910,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Chefs and cooks": {
@@ -2745,7 +2986,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Risk management specialists": {
@@ -2818,9 +3060,10 @@
   "n_near": 12,
   "n_near_fast": 7,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Personal care workers": {
@@ -2886,9 +3129,10 @@
   "n_near": 3,
   "n_near_fast": 3,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Pharmacists": {
@@ -2956,7 +3200,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Electrical engineers": {
@@ -3014,9 +3259,10 @@
   "n_near": 10,
   "n_near_fast": 9,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Construction laborers": {
@@ -3055,7 +3301,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Investment fund managers": {
@@ -3099,6 +3346,13 @@
     "net": 33,
     "r": 14,
     "tier": "distant"
+   },
+   {
+    "en": "Digital marketing and strategy specialists",
+    "ko": "디지털 마케팅·전략 전문가",
+    "net": 18,
+    "r": 17,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -3128,9 +3382,10 @@
   "n_near": 10,
   "n_near_fast": 5,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Sales, account, and relationship managers": {
@@ -3158,6 +3413,13 @@
     "en": "Management and organisation analysts",
     "ko": "경영·조직 분석가",
     "net": 4,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Organisational development specialists",
+    "ko": "조직개발 전문가",
+    "net": 14,
     "r": 11,
     "tier": "distant"
    }
@@ -3191,7 +3453,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Life scientists": {
@@ -3219,6 +3482,13 @@
     "en": "AI and machine learning specialists",
     "ko": "AI·머신러닝 전문가",
     "net": 38,
+    "r": 17,
+    "tier": "distant"
+   },
+   {
+    "en": "Big data specialists",
+    "ko": "빅데이터 전문가",
+    "net": 31,
     "r": 17,
     "tier": "distant"
    }
@@ -3252,7 +3522,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Construction trades workers": {
@@ -3289,6 +3560,13 @@
     "net": 19,
     "r": 14,
     "tier": "distant"
+   },
+   {
+    "en": "Solar energy installation and system engineers",
+    "ko": "태양광 설치·시스템 엔지니어",
+    "net": 26,
+    "r": 14,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -3320,7 +3598,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Organisational development specialists": {
@@ -3393,9 +3672,10 @@
   "n_near": 16,
   "n_near_fast": 10,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Project managers": {
@@ -3439,6 +3719,13 @@
     "net": 35,
     "r": 11.5,
     "tier": "distant"
+   },
+   {
+    "en": "Supply chain and logistics specialists",
+    "ko": "공급망·물류 전문가",
+    "net": 14,
+    "r": 11.5,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -3468,9 +3755,10 @@
   "n_near": 15,
   "n_near_fast": 9,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Supply chain and logistics specialists": {
@@ -3507,6 +3795,13 @@
     "net": 28,
     "r": 13,
     "tier": "distant"
+   },
+   {
+    "en": "General and operations managers",
+    "ko": "총괄·운영 관리자",
+    "net": 3,
+    "r": 13,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -3536,9 +3831,10 @@
   "n_near": 10,
   "n_near_fast": 6,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Architects and surveyors": {
@@ -3575,6 +3871,13 @@
     "net": 10,
     "r": 13,
     "tier": "distant"
+   },
+   {
+    "en": "Solar energy installation and system engineers",
+    "ko": "태양광 설치·시스템 엔지니어",
+    "net": 26,
+    "r": 13,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -3606,7 +3909,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Strategic advisors": {
@@ -3679,9 +3983,10 @@
   "n_near": 8,
   "n_near_fast": 7,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Paramedical and emergency medical technicians": {
@@ -3747,9 +4052,10 @@
   "n_near": 2,
   "n_near_fast": 2,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Hotel and restaurant managers": {
@@ -3778,6 +4084,13 @@
     "ko": "식품 가공 종사자",
     "net": 10,
     "r": 14,
+    "tier": "distant"
+   },
+   {
+    "en": "Food scientists and technologists",
+    "ko": "식품 과학자·기술자",
+    "net": 12,
+    "r": 18,
     "tier": "distant"
    }
   ],
@@ -3810,7 +4123,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Chemical engineers": {
@@ -3883,9 +4197,10 @@
   "n_near": 4,
   "n_near_fast": 4,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Generalist medical practitioners": {
@@ -3946,7 +4261,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Specialist medical practitioners": {
@@ -4021,7 +4337,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Chemical processing plant operators": {
@@ -4050,6 +4367,13 @@
     "ko": "발전소 운전원",
     "net": 19,
     "r": 11.5,
+    "tier": "distant"
+   },
+   {
+    "en": "Mechanics",
+    "ko": "정비사",
+    "net": 11,
+    "r": 17,
     "tier": "distant"
    }
   ],
@@ -4082,7 +4406,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Food scientists and technologists": {
@@ -4119,6 +4444,13 @@
     "net": 6,
     "r": 13.5,
     "tier": "distant"
+   },
+   {
+    "en": "Industrial engineers",
+    "ko": "산업공학 엔지니어",
+    "net": 18,
+    "r": 14,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -4150,7 +4482,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "University and higher education teachers": {
@@ -4194,6 +4527,13 @@
     "net": 7,
     "r": 12.3,
     "tier": "distant"
+   },
+   {
+    "en": "Online learning managers",
+    "ko": "온라인 교육 매니저",
+    "net": 8,
+    "r": 12.5,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -4223,9 +4563,10 @@
   "n_near": 9,
   "n_near_fast": 6,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Arbitrators, mediators, and conciliators": {
@@ -4253,6 +4594,13 @@
     "en": "Digital transformation specialists",
     "ko": "디지털 전환 전문가",
     "net": 25,
+    "r": 18,
+    "tier": "distant"
+   },
+   {
+    "en": "Management and organisation analysts",
+    "ko": "경영·조직 분석가",
+    "net": 4,
     "r": 18,
     "tier": "distant"
    }
@@ -4284,9 +4632,10 @@
   "n_near": 4,
   "n_near_fast": 1,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Medical and health services manager": {
@@ -4352,9 +4701,10 @@
   "n_near": 6,
   "n_near_fast": 5,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Biochemical and biomedical engineers": {
@@ -4420,9 +4770,10 @@
   "n_near": 6,
   "n_near_fast": 5,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Sales representatives, wholesale and manufacturing": {
@@ -4483,7 +4834,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Heavy truck and bus drivers": {
@@ -4551,7 +4903,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Product managers": {
@@ -4595,6 +4948,13 @@
     "net": 5,
     "r": 11,
     "tier": "distant"
+   },
+   {
+    "en": "Project managers",
+    "ko": "프로젝트 매니저",
+    "net": 14,
+    "r": 11.5,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -4624,9 +4984,10 @@
   "n_near": 11,
   "n_near_fast": 6,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Mechanical engineers": {
@@ -4670,6 +5031,13 @@
     "net": 3,
     "r": 12,
     "tier": "distant"
+   },
+   {
+    "en": "Electronics and telecommunications installers and repairers",
+    "ko": "전자·통신 설치·수리원",
+    "net": 10,
+    "r": 14,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -4699,9 +5067,10 @@
   "n_near": 6,
   "n_near_fast": 5,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Light truck or delivery services drivers": {
@@ -4738,6 +5107,13 @@
     "net": 4,
     "r": 15,
     "tier": "distant"
+   },
+   {
+    "en": "Food and beverage serving workers",
+    "ko": "식음료 서빙 종사자",
+    "net": 7,
+    "r": 18,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -4769,7 +5145,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Mechanics": {
@@ -4816,7 +5193,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Primary school and early childhood teachers": {
@@ -4845,6 +5223,13 @@
     "ko": "온라인 교육 매니저",
     "net": 8,
     "r": 16,
+    "tier": "distant"
+   },
+   {
+    "en": "Psychologists and psychiatrists",
+    "ko": "심리학자·정신과 의사",
+    "net": 10,
+    "r": 19.5,
     "tier": "distant"
    }
   ],
@@ -4875,9 +5260,10 @@
   "n_near": 2,
   "n_near_fast": 1,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Food processing workers": {
@@ -4906,6 +5292,13 @@
     "ko": "호텔·레스토랑 관리자",
     "net": 13,
     "r": 14,
+    "tier": "distant"
+   },
+   {
+    "en": "Gardeners, horticultural and nursery workers",
+    "ko": "원예·조경 종사자",
+    "net": 10,
+    "r": 16,
     "tier": "distant"
    }
   ],
@@ -4938,7 +5331,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Environmental protection professionals": {
@@ -4975,6 +5369,13 @@
     "net": 6,
     "r": 16,
     "tier": "distant"
+   },
+   {
+    "en": "Risk management specialists",
+    "ko": "리스크 관리 전문가",
+    "net": 17,
+    "r": 18,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -5004,9 +5405,10 @@
   "n_near": 2,
   "n_near_fast": 2,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Psychologists and psychiatrists": {
@@ -5050,6 +5452,13 @@
     "net": 10,
     "r": 13,
     "tier": "distant"
+   },
+   {
+    "en": "University and higher education teachers",
+    "ko": "대학 교수·강사",
+    "net": 12,
+    "r": 15,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -5079,9 +5488,10 @@
   "n_near": 3,
   "n_near_fast": 3,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Petroleum and natural gas refining plant operators": {
@@ -5149,7 +5559,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Gardeners, horticultural and nursery workers": {
@@ -5178,6 +5589,13 @@
     "ko": "식품 가공 종사자",
     "net": 10,
     "r": 15,
+    "tier": "distant"
+   },
+   {
+    "en": "Construction trades workers",
+    "ko": "건설 기능공",
+    "net": 14,
+    "r": 16,
     "tier": "distant"
    }
   ],
@@ -5210,7 +5628,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Electronics and telecommunications installers and repairers": {
@@ -5254,6 +5673,13 @@
     "net": 8,
     "r": 12,
     "tier": "distant"
+   },
+   {
+    "en": "Database and network professionals",
+    "ko": "데이터베이스·네트워크 전문가",
+    "net": 19,
+    "r": 14,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -5283,9 +5709,10 @@
   "n_near": 3,
   "n_near_fast": 3,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Home appliance installers and repairers": {
@@ -5314,6 +5741,13 @@
     "ko": "조립·공장 노동자",
     "net": 3,
     "r": 12,
+    "tier": "distant"
+   },
+   {
+    "en": "Electronics and telecommunications installers and repairers",
+    "ko": "전자·통신 설치·수리원",
+    "net": 10,
+    "r": 13,
     "tier": "distant"
    }
   ],
@@ -5346,7 +5780,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Mining, petroleum and other extraction workers": {
@@ -5383,6 +5818,13 @@
     "net": 3,
     "r": 13.3,
     "tier": "distant"
+   },
+   {
+    "en": "Chemical processing plant operators",
+    "ko": "화학 공정 설비 운전원",
+    "net": 12,
+    "r": 14,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -5414,7 +5856,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Online merchants": {
@@ -5480,9 +5923,10 @@
   "n_near": 10,
   "n_near_fast": 5,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Securities and finance dealers and brokers": {
@@ -5526,6 +5970,13 @@
     "net": 6,
     "r": 11,
     "tier": "distant"
+   },
+   {
+    "en": "Business intelligence analysts",
+    "ko": "비즈니스 인텔리전스(BI) 분석가",
+    "net": 19,
+    "r": 14,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -5555,9 +6006,10 @@
   "n_near": 14,
   "n_near_fast": 8,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Financial and investment advisers": {
@@ -5601,6 +6053,13 @@
     "net": 6,
     "r": 15,
     "tier": "distant"
+   },
+   {
+    "en": "Sales and purchasing agents and brokers",
+    "ko": "판매·구매 대리인·중개인",
+    "net": 5,
+    "r": 16,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -5630,9 +6089,10 @@
   "n_near": 9,
   "n_near_fast": 5,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Vocational education teachers": {
@@ -5669,6 +6129,13 @@
     "net": 3,
     "r": 11,
     "tier": "distant"
+   },
+   {
+    "en": "Industrial engineers",
+    "ko": "산업공학 엔지니어",
+    "net": 18,
+    "r": 12,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -5698,9 +6165,10 @@
   "n_near": 5,
   "n_near_fast": 2,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Forestry workers": {
@@ -5737,6 +6205,13 @@
     "net": 14,
     "r": 15,
     "tier": "distant"
+   },
+   {
+    "en": "Firefighters",
+    "ko": "소방관",
+    "net": 6,
+    "r": 18,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -5768,7 +6243,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Online learning managers": {
@@ -5841,9 +6317,10 @@
   "n_near": 6,
   "n_near_fast": 5,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Agricultural workers": {
@@ -5880,6 +6357,13 @@
     "net": 7,
     "r": 13,
     "tier": "distant"
+   },
+   {
+    "en": "Assembly and factory workers",
+    "ko": "조립·공장 노동자",
+    "net": 3,
+    "r": 17,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -5911,7 +6395,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Social media strategist": {
@@ -5955,6 +6440,13 @@
     "net": 3,
     "r": 13,
     "tier": "distant"
+   },
+   {
+    "en": "Sales and purchasing agents and brokers",
+    "ko": "판매·구매 대리인·중개인",
+    "net": 5,
+    "r": 13,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -5984,9 +6476,10 @@
   "n_near": 15,
   "n_near_fast": 9,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "ICT operations and user support technicians": {
@@ -6030,6 +6523,13 @@
     "net": 31,
     "r": 15,
     "tier": "distant"
+   },
+   {
+    "en": "Drafters, engineering technicians, and mapping technicians",
+    "ko": "제도사·공학 기술자·지도 제작 기술자",
+    "net": 6,
+    "r": 15.5,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -6059,9 +6559,10 @@
   "n_near": 11,
   "n_near_fast": 9,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Software and applications developers": {
@@ -6105,6 +6606,13 @@
     "net": 14,
     "r": 15,
     "tier": "distant"
+   },
+   {
+    "en": "AI and machine learning specialists",
+    "ko": "AI·머신러닝 전문가",
+    "net": 38,
+    "r": 16.5,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -6134,9 +6642,10 @@
   "n_near": 15,
   "n_near_fast": 11,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Food and beverage serving workers": {
@@ -6165,6 +6674,13 @@
     "ko": "건물 청소원",
     "net": 6,
     "r": 12,
+    "tier": "distant"
+   },
+   {
+    "en": "Food processing workers",
+    "ko": "식품 가공 종사자",
+    "net": 10,
+    "r": 15.5,
     "tier": "distant"
    }
   ],
@@ -6197,7 +6713,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Occupational health and safety specialists": {
@@ -6255,9 +6772,10 @@
   "n_near": 3,
   "n_near_fast": 3,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Fashion designers": {
@@ -6310,7 +6828,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Manufacturing, mining, construction, and distribution managers": {
@@ -6354,6 +6873,13 @@
     "net": 25,
     "r": 19,
     "tier": "distant"
+   },
+   {
+    "en": "Management and organisation analysts",
+    "ko": "경영·조직 분석가",
+    "net": 4,
+    "r": 19,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -6383,9 +6909,10 @@
   "n_near": 10,
   "n_near_fast": 7,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Secondary education teachers": {
@@ -6458,9 +6985,10 @@
   "n_near": 3,
   "n_near_fast": 2,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Baristas": {
@@ -6521,7 +7049,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Fishing and hunting workers": {
@@ -6589,7 +7118,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Firefighters": {
@@ -6664,7 +7194,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Economists": {
@@ -6708,6 +7239,13 @@
     "net": 10,
     "r": 13,
     "tier": "distant"
+   },
+   {
+    "en": "Digital marketing and strategy specialists",
+    "ko": "디지털 마케팅·전략 전문가",
+    "net": 18,
+    "r": 14,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -6737,9 +7275,10 @@
   "n_near": 12,
   "n_near_fast": 8,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Janitors and other building cleaners": {
@@ -6776,6 +7315,13 @@
     "net": 15,
     "r": 17,
     "tier": "distant"
+   },
+   {
+    "en": "Assembly and factory workers",
+    "ko": "조립·공장 노동자",
+    "net": 3,
+    "r": 19,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -6807,7 +7353,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Drafters, engineering technicians, and mapping technicians": {
@@ -6851,6 +7398,13 @@
     "net": 10,
     "r": 11,
     "tier": "distant"
+   },
+   {
+    "en": "Manufacturing, mining, construction, and distribution managers",
+    "ko": "제조·광업·건설·유통 관리자",
+    "net": 7,
+    "r": 11.3,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -6880,9 +7434,10 @@
   "n_near": 4,
   "n_near_fast": 3,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Advertising professionals": {
@@ -6926,6 +7481,13 @@
     "net": 3,
     "r": 11.5,
     "tier": "distant"
+   },
+   {
+    "en": "Online merchants",
+    "ko": "온라인 판매자",
+    "net": 10,
+    "r": 13.5,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -6957,7 +7519,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Sales and purchasing agents and brokers": {
@@ -7001,6 +7564,13 @@
     "net": 7,
     "r": 12,
     "tier": "distant"
+   },
+   {
+    "en": "Digital marketing and strategy specialists",
+    "ko": "디지털 마케팅·전략 전문가",
+    "net": 18,
+    "r": 14,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -7032,7 +7602,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Security guards": {
@@ -7093,7 +7664,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Social scientists and related workers": {
@@ -7137,6 +7709,13 @@
     "net": 25,
     "r": 13,
     "tier": "distant"
+   },
+   {
+    "en": "Management and organisation analysts",
+    "ko": "경영·조직 분석가",
+    "net": 4,
+    "r": 13,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -7166,9 +7745,10 @@
   "n_near": 7,
   "n_near_fast": 5,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Database administrators": {
@@ -7212,6 +7792,13 @@
     "net": 8,
     "r": 14,
     "tier": "distant"
+   },
+   {
+    "en": "UI and UX designers",
+    "ko": "UI·UX 디자이너",
+    "net": 3,
+    "r": 15,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -7241,9 +7828,10 @@
   "n_near": 12,
   "n_near_fast": 11,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Car, van and motorcycle drivers": {
@@ -7304,7 +7892,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Regulatory and government associate professionals": {
@@ -7341,6 +7930,13 @@
     "net": 4,
     "r": 13,
     "tier": "distant"
+   },
+   {
+    "en": "Organisational development specialists",
+    "ko": "조직개발 전문가",
+    "net": 14,
+    "r": 13,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -7372,7 +7968,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Management and organisation analysts": {
@@ -7445,9 +8042,10 @@
   "n_near": 8,
   "n_near_fast": 7,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Event managers": {
@@ -7491,6 +8089,13 @@
     "net": 4,
     "r": 11,
     "tier": "distant"
+   },
+   {
+    "en": "Organisational development specialists",
+    "ko": "조직개발 전문가",
+    "net": 14,
+    "r": 11,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -7522,7 +8127,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Judicial law clerks": {
@@ -7551,6 +8157,13 @@
     "ko": "정부 규제·행정 실무자",
     "net": 4,
     "r": 14,
+    "tier": "distant"
+   },
+   {
+    "en": "Law enforcement workers",
+    "ko": "경찰 등 법 집행 종사자",
+    "net": 3,
+    "r": 16,
     "tier": "distant"
    }
   ],
@@ -7583,7 +8196,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Transportation inspectors": {
@@ -7636,7 +8250,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Training and development specialists": {
@@ -7702,9 +8317,10 @@
   "n_near": 10,
   "n_near_fast": 5,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Compliance officers": {
@@ -7732,6 +8348,13 @@
     "en": "Management and organisation analysts",
     "ko": "경영·조직 분석가",
     "net": 4,
+    "r": 13,
+    "tier": "distant"
+   },
+   {
+    "en": "Organisational development specialists",
+    "ko": "조직개발 전문가",
+    "net": 14,
     "r": 13,
     "tier": "distant"
    }
@@ -7765,7 +8388,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Writers and authors": {
@@ -7840,7 +8464,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "General and operations managers": {
@@ -7884,6 +8509,13 @@
     "net": 4,
     "r": 17,
     "tier": "distant"
+   },
+   {
+    "en": "Organisational development specialists",
+    "ko": "조직개발 전문가",
+    "net": 14,
+    "r": 17,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -7915,7 +8547,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Claims adjusters, examiners, and investigators": {
@@ -7976,7 +8609,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Managing directors and chief executives": {
@@ -8020,6 +8654,13 @@
     "net": 8,
     "r": 16,
     "tier": "distant"
+   },
+   {
+    "en": "Sales, account, and relationship managers",
+    "ko": "영업·고객 관리 매니저",
+    "net": 14,
+    "r": 20,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -8049,9 +8690,10 @@
   "n_near": 5,
   "n_near_fast": 3,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "UI and UX designers": {
@@ -8095,6 +8737,13 @@
     "net": 8,
     "r": 11,
     "tier": "distant"
+   },
+   {
+    "en": "Blockchain developers",
+    "ko": "블록체인 개발자",
+    "net": 21,
+    "r": 14,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -8124,9 +8773,10 @@
   "n_near": 13,
   "n_near_fast": 9,
   "verdict": {
-   "key": "up_near",
-   "l1": "채용 중",
-   "l2": "옆 팀은 급구"
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": "",
+   "wef": null
   }
  },
  "Law enforcement workers": {
@@ -8147,6 +8797,13 @@
     "ko": "경비원",
     "net": 5,
     "r": 12.7,
+    "tier": "distant"
+   },
+   {
+    "en": "Compliance officers",
+    "ko": "준법감시 담당자",
+    "net": 3,
+    "r": 16,
     "tier": "distant"
    }
   ],
@@ -8179,7 +8836,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Assembly and factory workers": {
@@ -8223,6 +8881,13 @@
     "net": 11,
     "r": 15,
     "tier": "distant"
+   },
+   {
+    "en": "Process automation specialists",
+    "ko": "공정 자동화 전문가",
+    "net": 43,
+    "r": 15,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -8254,7 +8919,8 @@
   "verdict": {
    "key": "up",
    "l1": "꾸준히 채용 중",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Water transportation workers": {
@@ -8282,6 +8948,13 @@
     "en": "Mining, petroleum and other extraction workers",
     "ko": "광업·석유 채굴 종사자",
     "net": 10,
+    "r": 13,
+    "tier": "distant"
+   },
+   {
+    "en": "Transportation inspectors",
+    "ko": "운송 검사원",
+    "net": 4,
     "r": 13,
     "tier": "distant"
    }
@@ -8315,7 +8988,8 @@
   "verdict": {
    "key": "flat",
    "l1": "채용 동결",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Human resources professionals": {
@@ -8352,6 +9026,13 @@
     "net": 4,
     "r": 11,
     "tier": "distant"
+   },
+   {
+    "en": "Strategic advisors",
+    "ko": "전략 자문가",
+    "net": 14,
+    "r": 11,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -8383,7 +9064,8 @@
   "verdict": {
    "key": "flat",
    "l1": "채용 동결",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Commercial and industrial designers": {
@@ -8451,7 +9133,8 @@
   "verdict": {
    "key": "flat",
    "l1": "채용 동결",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Concierges": {
@@ -8480,6 +9163,13 @@
     "ko": "행사 기획자",
     "net": 4,
     "r": 16,
+    "tier": "distant"
+   },
+   {
+    "en": "Janitors and other building cleaners",
+    "ko": "건물 청소원",
+    "net": 6,
+    "r": 17,
     "tier": "distant"
    }
   ],
@@ -8512,7 +9202,8 @@
   "verdict": {
    "key": "flat",
    "l1": "채용 동결",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Printing and related trades workers": {
@@ -8559,7 +9250,8 @@
   "verdict": {
    "key": "flat",
    "l1": "채용 동결",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Garment and related trades workers": {
@@ -8620,7 +9312,8 @@
   "verdict": {
    "key": "flat",
    "l1": "채용 동결",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Religious professionals": {
@@ -8688,7 +9381,8 @@
   "verdict": {
    "key": "flat",
    "l1": "채용 동결",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Lawyers": {
@@ -8732,6 +9426,13 @@
     "net": 4,
     "r": 15,
     "tier": "distant"
+   },
+   {
+    "en": "Law enforcement workers",
+    "ko": "경찰 등 법 집행 종사자",
+    "net": 3,
+    "r": 20,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -8763,7 +9464,8 @@
   "verdict": {
    "key": "flat",
    "l1": "채용 동결",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Marketing professionals": {
@@ -8807,6 +9509,13 @@
     "net": 9,
     "r": 12.5,
     "tier": "distant"
+   },
+   {
+    "en": "Online merchants",
+    "ko": "온라인 판매자",
+    "net": 10,
+    "r": 14,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -8838,7 +9547,8 @@
   "verdict": {
    "key": "flat",
    "l1": "채용 동결",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Transportation attendants and conductors": {
@@ -8866,6 +9576,13 @@
     "en": "Concierges",
     "ko": "컨시어지",
     "net": 2,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Transportation inspectors",
+    "ko": "운송 검사원",
+    "net": 4,
     "r": 11,
     "tier": "distant"
    }
@@ -8899,7 +9616,8 @@
   "verdict": {
    "key": "flat",
    "l1": "채용 동결",
-   "l2": ""
+   "l2": "",
+   "wef": null
   }
  },
  "Financial analysts": {
@@ -8943,6 +9661,13 @@
     "net": 6,
     "r": 15,
     "tier": "distant"
+   },
+   {
+    "en": "Digital transformation specialists",
+    "ko": "디지털 전환 전문가",
+    "net": 25,
+    "r": 16,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -8974,7 +9699,8 @@
   "verdict": {
    "key": "down_near",
    "l1": "채용 축소",
-   "l2": "옆 팀은 급구"
+   "l2": "경력 살려서 이직 가능",
+   "wef": "Clear"
   }
  },
  "Finance and insurance clerks": {
@@ -8995,6 +9721,13 @@
     "ko": "증권·금융 딜러·브로커",
     "net": 9,
     "r": 13,
+    "tier": "distant"
+   },
+   {
+    "en": "Financial and investment advisers",
+    "ko": "금융·투자 자문가",
+    "net": 9,
+    "r": 14.3,
     "tier": "distant"
    }
   ],
@@ -9027,7 +9760,8 @@
   "verdict": {
    "key": "down_far",
    "l1": "채용 축소",
-   "l2": "옆 건물은 채용 중"
+   "l2": "직무 바꿔서 이직 가능",
+   "wef": "Stretch"
   }
  },
  "Sheet and structural metal workers": {
@@ -9056,6 +9790,13 @@
     "ko": "정비사",
     "net": 11,
     "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Assembly and factory workers",
+    "ko": "조립·공장 노동자",
+    "net": 3,
+    "r": 11.5,
     "tier": "distant"
    }
   ],
@@ -9087,8 +9828,9 @@
   "n_near_fast": 1,
   "verdict": {
    "key": "down_none",
-   "l1": "채용 마감 임박",
-   "l2": ""
+   "l1": "채용 계획 없음",
+   "l2": "",
+   "wef": "Limited"
   }
  },
  "Credit and loans officers": {
@@ -9156,7 +9898,8 @@
   "verdict": {
    "key": "down_near",
    "l1": "채용 축소",
-   "l2": "옆 팀은 채용 중"
+   "l2": "경력 살려서 이직 가능",
+   "wef": "Clear"
   }
  },
  "Shop salespersons": {
@@ -9193,6 +9936,13 @@
     "net": 5,
     "r": 12,
     "tier": "distant"
+   },
+   {
+    "en": "Sales, account, and relationship managers",
+    "ko": "영업·고객 관리 매니저",
+    "net": 14,
+    "r": 12,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -9224,7 +9974,8 @@
   "verdict": {
    "key": "down_far",
    "l1": "채용 축소",
-   "l2": "옆 건물은 채용 중"
+   "l2": "직무 바꿔서 이직 가능",
+   "wef": "Stretch"
   }
  },
  "Business services and administration managers": {
@@ -9268,6 +10019,13 @@
     "net": 3,
     "r": 13,
     "tier": "distant"
+   },
+   {
+    "en": "Digital transformation specialists",
+    "ko": "디지털 전환 전문가",
+    "net": 25,
+    "r": 14,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -9299,7 +10057,8 @@
   "verdict": {
    "key": "down_near",
    "l1": "채용 축소",
-   "l2": "옆 팀은 채용 중"
+   "l2": "경력 살려서 이직 가능",
+   "wef": "Clear"
   }
  },
  "Title examiners, abstractors, and searchers": {
@@ -9319,6 +10078,13 @@
     "en": "Compliance officers",
     "ko": "준법감시 담당자",
     "net": 3,
+    "r": 14,
+    "tier": "distant"
+   },
+   {
+    "en": "Regulatory and government associate professionals",
+    "ko": "정부 규제·행정 실무자",
+    "net": 4,
     "r": 14,
     "tier": "distant"
    }
@@ -9352,7 +10118,8 @@
   "verdict": {
    "key": "down_near",
    "l1": "채용 축소",
-   "l2": "옆 팀은 채용 중"
+   "l2": "경력 살려서 이직 가능",
+   "wef": "Clear"
   }
  },
  "Paralegals and legal assistants": {
@@ -9373,6 +10140,13 @@
     "ko": "법원 재판 연구원",
     "net": 4,
     "r": 12,
+    "tier": "distant"
+   },
+   {
+    "en": "Arbitrators, mediators, and conciliators",
+    "ko": "중재인·조정인",
+    "net": 11,
+    "r": 13,
     "tier": "distant"
    }
   ],
@@ -9405,7 +10179,8 @@
   "verdict": {
    "key": "down_near",
    "l1": "채용 축소",
-   "l2": "옆 팀은 채용 중"
+   "l2": "경력 살려서 이직 가능",
+   "wef": "Clear"
   }
  },
  "Survey researchers": {
@@ -9449,6 +10224,13 @@
     "net": 24,
     "r": 19,
     "tier": "distant"
+   },
+   {
+    "en": "Securities and finance dealers and brokers",
+    "ko": "증권·금융 딜러·브로커",
+    "net": 9,
+    "r": 19,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -9480,7 +10262,8 @@
   "verdict": {
    "key": "down_near",
    "l1": "채용 축소",
-   "l2": "옆 팀은 급구"
+   "l2": "경력 살려서 이직 가능",
+   "wef": "Clear"
   }
  },
  "Recruiters": {
@@ -9517,6 +10300,13 @@
     "net": 4,
     "r": 11,
     "tier": "distant"
+   },
+   {
+    "en": "Strategic advisors",
+    "ko": "전략 자문가",
+    "net": 14,
+    "r": 11,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -9548,7 +10338,8 @@
   "verdict": {
    "key": "down_near",
    "l1": "채용 축소",
-   "l2": "옆 팀은 채용 중"
+   "l2": "경력 살려서 이직 가능",
+   "wef": "Clear"
   }
  },
  "Accountants and auditors": {
@@ -9576,6 +10367,13 @@
     "en": "Management and organisation analysts",
     "ko": "경영·조직 분석가",
     "net": 4,
+    "r": 12,
+    "tier": "distant"
+   },
+   {
+    "en": "Organisational development specialists",
+    "ko": "조직개발 전문가",
+    "net": 14,
     "r": 12,
     "tier": "distant"
    }
@@ -9609,7 +10407,8 @@
   "verdict": {
    "key": "down_far",
    "l1": "채용 축소",
-   "l2": "옆 건물은 채용 중"
+   "l2": "직무 바꿔서 이직 가능",
+   "wef": "Stretch"
   }
  },
  "Graphic designers": {
@@ -9653,6 +10452,13 @@
     "net": 2,
     "r": 13,
     "tier": "distant"
+   },
+   {
+    "en": "Writers and authors",
+    "ko": "작가",
+    "net": 3,
+    "r": 14,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -9684,7 +10490,8 @@
   "verdict": {
    "key": "down_near",
    "l1": "채용 축소",
-   "l2": "옆 팀은 급구"
+   "l2": "경력 살려서 이직 가능",
+   "wef": "Clear"
   }
  },
  "Insurance underwriters": {
@@ -9759,7 +10566,8 @@
   "verdict": {
    "key": "down_near",
    "l1": "채용 축소",
-   "l2": "옆 팀은 채용 중"
+   "l2": "경력 살려서 이직 가능",
+   "wef": "Clear"
   }
  },
  "Executive assistants": {
@@ -9780,6 +10588,13 @@
     "ko": "인사(HR) 담당자",
     "net": 2,
     "r": 12,
+    "tier": "distant"
+   },
+   {
+    "en": "Digital transformation specialists",
+    "ko": "디지털 전환 전문가",
+    "net": 25,
+    "r": 13,
     "tier": "distant"
    }
   ],
@@ -9812,7 +10627,8 @@
   "verdict": {
    "key": "down_far",
    "l1": "채용 축소",
-   "l2": "옆 건물은 채용 중"
+   "l2": "직무 바꿔서 이직 가능",
+   "wef": "Stretch"
   }
  },
  "Street and door-to-door sales workers": {
@@ -9856,6 +10672,13 @@
     "net": 14,
     "r": 13,
     "tier": "distant"
+   },
+   {
+    "en": "Baristas",
+    "ko": "바리스타",
+    "net": 7,
+    "r": 19,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -9887,7 +10710,8 @@
   "verdict": {
    "key": "down_far",
    "l1": "채용 축소",
-   "l2": "옆 건물은 채용 중"
+   "l2": "직무 바꿔서 이직 가능",
+   "wef": "Stretch"
   }
  },
  "Telemarketers": {
@@ -9924,6 +10748,13 @@
     "net": 8,
     "r": 15,
     "tier": "distant"
+   },
+   {
+    "en": "Sales representatives, wholesale and manufacturing",
+    "ko": "도매·제조 영업 담당자",
+    "net": 11,
+    "r": 16,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -9955,7 +10786,8 @@
   "verdict": {
    "key": "down_far",
    "l1": "채용 축소",
-   "l2": "옆 건물은 채용 중"
+   "l2": "직무 바꿔서 이직 가능",
+   "wef": "Stretch"
   }
  },
  "Handicraft workers": {
@@ -10007,8 +10839,9 @@
   "n_near_fast": 0,
   "verdict": {
    "key": "down_none",
-   "l1": "채용 마감 임박",
-   "l2": ""
+   "l1": "채용 계획 없음",
+   "l2": "",
+   "wef": "Limited"
   }
  },
  "Cashiers": {
@@ -10045,8 +10878,9 @@
   "n_near_fast": 0,
   "verdict": {
    "key": "down_none",
-   "l1": "채용 마감 임박",
-   "l2": ""
+   "l1": "채용 계획 없음",
+   "l2": "",
+   "wef": "Limited"
   }
  },
  "Customer service workers": {
@@ -10074,6 +10908,13 @@
     "en": "Management and organisation analysts",
     "ko": "경영·조직 분석가",
     "net": 4,
+    "r": 18,
+    "tier": "distant"
+   },
+   {
+    "en": "Organisational development specialists",
+    "ko": "조직개발 전문가",
+    "net": 14,
     "r": 18,
     "tier": "distant"
    }
@@ -10107,7 +10948,8 @@
   "verdict": {
    "key": "down_far",
    "l1": "채용 축소",
-   "l2": "옆 건물은 채용 중"
+   "l2": "직무 바꿔서 이직 가능",
+   "wef": "Stretch"
   }
  },
  "Software testers": {
@@ -10151,6 +10993,13 @@
     "net": 35,
     "r": 12,
     "tier": "distant"
+   },
+   {
+    "en": "UI and UX designers",
+    "ko": "UI·UX 디자이너",
+    "net": 3,
+    "r": 14,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -10182,7 +11031,8 @@
   "verdict": {
    "key": "down_near",
    "l1": "채용 축소",
-   "l2": "옆 팀은 급구"
+   "l2": "경력 살려서 이직 가능",
+   "wef": "Clear"
   }
  },
  "Legal secretaries": {
@@ -10203,6 +11053,13 @@
     "ko": "법원 재판 연구원",
     "net": 4,
     "r": 12,
+    "tier": "distant"
+   },
+   {
+    "en": "Compliance officers",
+    "ko": "준법감시 담당자",
+    "net": 3,
+    "r": 20,
     "tier": "distant"
    }
   ],
@@ -10235,7 +11092,8 @@
   "verdict": {
    "key": "down_far",
    "l1": "채용 축소",
-   "l2": "옆 건물은 채용 중"
+   "l2": "직무 바꿔서 이직 가능",
+   "wef": null
   }
  },
  "Bank tellers and related clerks": {
@@ -10296,7 +11154,8 @@
   "verdict": {
    "key": "down_near",
    "l1": "채용 축소",
-   "l2": "옆 팀은 채용 중"
+   "l2": "경력 살려서 이직 가능",
+   "wef": "Clear"
   }
  },
  "Accounting, bookkeeping and payroll clerks": {
@@ -10317,6 +11176,13 @@
     "ko": "증권·금융 딜러·브로커",
     "net": 9,
     "r": 19,
+    "tier": "distant"
+   },
+   {
+    "en": "Sales and purchasing agents and brokers",
+    "ko": "판매·구매 대리인·중개인",
+    "net": 5,
+    "r": 20,
     "tier": "distant"
    }
   ],
@@ -10348,8 +11214,9 @@
   "n_near_fast": 0,
   "verdict": {
    "key": "down_none",
-   "l1": "채용 마감 임박",
-   "l2": ""
+   "l1": "채용 계획 없음",
+   "l2": "",
+   "wef": "Limited"
   }
  },
  "Administrative assistants": {
@@ -10369,6 +11236,13 @@
     "en": "Management and organisation analysts",
     "ko": "경영·조직 분석가",
     "net": 4,
+    "r": 11.5,
+    "tier": "distant"
+   },
+   {
+    "en": "Organisational development specialists",
+    "ko": "조직개발 전문가",
+    "net": 14,
     "r": 11.5,
     "tier": "distant"
    }
@@ -10402,7 +11276,8 @@
   "verdict": {
    "key": "down_far",
    "l1": "채용 축소",
-   "l2": "옆 건물은 채용 중"
+   "l2": "직무 바꿔서 이직 가능",
+   "wef": "Stretch"
   }
  },
  "Web developers": {
@@ -10446,6 +11321,13 @@
     "net": 8,
     "r": 16,
     "tier": "distant"
+   },
+   {
+    "en": "Information security analysts",
+    "ko": "정보보안 분석가",
+    "net": 34,
+    "r": 18,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -10477,7 +11359,8 @@
   "verdict": {
    "key": "down_near",
    "l1": "채용 축소",
-   "l2": "옆 팀은 급구"
+   "l2": "경력 살려서 이직 가능",
+   "wef": "Clear"
   }
  },
  "Material-recording and stock-keeping clerks": {
@@ -10521,6 +11404,13 @@
     "net": 18,
     "r": 12,
     "tier": "distant"
+   },
+   {
+    "en": "Manufacturing, mining, construction, and distribution managers",
+    "ko": "제조·광업·건설·유통 관리자",
+    "net": 7,
+    "r": 12.5,
+    "tier": "distant"
    }
   ],
   "nearest": [
@@ -10552,7 +11442,8 @@
   "verdict": {
    "key": "down_near",
    "l1": "채용 축소",
-   "l2": "옆 팀은 채용 중"
+   "l2": "경력 살려서 이직 가능",
+   "wef": "Clear"
   }
  },
  "Data entry clerks": {
@@ -10589,8 +11480,9 @@
   "n_near_fast": 0,
   "verdict": {
    "key": "down_none",
-   "l1": "채용 마감 임박",
-   "l2": ""
+   "l1": "채용 계획 없음",
+   "l2": "",
+   "wef": "Limited"
   }
  },
  "Postal workers": {
@@ -10642,8 +11534,9 @@
   "n_near_fast": 0,
   "verdict": {
    "key": "down_none",
-   "l1": "채용 마감 임박",
-   "l2": ""
+   "l1": "채용 계획 없음",
+   "l2": "",
+   "wef": "Limited"
   }
  }
 }

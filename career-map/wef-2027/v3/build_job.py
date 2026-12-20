@@ -3,7 +3,7 @@ import json, os, re, sys
 from families import FAMILIES
 HERE = os.path.dirname(os.path.abspath(__file__))
 D = json.load(open(os.path.join(HERE, "..", "wef_roles.json")))
-BASE = "/career-map/"
+BASE = "/job-outlook/"
 PDF = "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf"
 NOTES = {155: "보고서는 웹 개발자가 줄어드는 주된 이유로 생성형 AI를 꼽았습니다.",
          150: "보고서는 소프트웨어 테스터가 줄어드는 주된 이유로 생성형 AI를 꼽았습니다."}
@@ -102,7 +102,7 @@ def build(rank, image):
              p("직업 이름으로 ", link("검색", "#/search"), "하거나, 158개 직업을 직업군별로 모아 둔 목록에서 찾아보세요."),
              button("158개 직업 전체 보기", BASE + "wef-2027/"),
              HR,
-             p("웬즈데이터는 매주 수요일 아침, 커리어 트렌드를 숫자로 읽어 드립니다. 직업별 숫자가 담긴 자료가 나오면 직업 지도에 더합니다."),
+             p("웬즈데이터는 매주 수요일 아침, 커리어 트렌드를 숫자로 읽어 드립니다. 직업별 숫자가 담긴 자료가 나오면 일자리 전망에 더합니다."),
              dict(button("무료로 구독하기", "#/portal/signup/free"), visibility={"web": {"nonMember": True, "memberSegment": "status:free,status:-free"}, "email": {"memberSegment": "status:free,status:-free"}}),
              HR,
              h("숫자의 출처"), ul(src)]
@@ -113,7 +113,7 @@ def build(rank, image):
     else:       desc = "2032년까지 일자리 제자리 전망. 비슷한 직업은?"
     return {"title": title, "slug": slug(r), "custom_excerpt": excerpt, "lexical": json.dumps(doc, ensure_ascii=False),
             "feature_image": image, "feature_image_alt": f"2032년, {name}{josa(name)} {line}. WEF 미래 일자리 보고서 2027의 전망을 채용 시장 말로 옮긴 카드",
-            "og_image": image, "tags": [{"slug": "career-map"}, {"slug": "hash"}], "twitter_image": image,
+            "og_image": image, "tags": [{"slug": "job-outlook"}, {"slug": "hash"}], "twitter_image": image,
             "og_title": og, "twitter_title": og, "og_description": desc, "twitter_description": desc,
             "meta_title": f"{name} 전망: 2032년까지 {pct(v)} | WEF 미래 일자리 보고서 2027",
             "meta_description": f"{name} 인원은 2027년 대비 2032년 {pct(v)} 전망. 채용 공고로 치면 '{line}'. 옮겨 갈 만한 비슷한 직업도 함께 봅니다."}

@@ -1,4 +1,4 @@
-"""직업 지도 WEF 2027 전체 목록 글(Ghost 기본 서식). usage: python3 build_hub.py IMAGE_URL > hub.json"""
+"""일자리 전망 WEF 2027 전체 목록 글(Ghost 기본 서식). usage: python3 build_hub.py IMAGE_URL > hub.json"""
 import json, sys
 from build_job import D, T, BY_EN, BASE, PDF, ONET, HR, slug, ko, pct, t, link, p, h, ul, button
 from families import FAMILIES
@@ -67,7 +67,7 @@ def build(image):
             "og_description": desc, "twitter_description": desc,
             "meta_title": "내 직업 전망 찾기: WEF 미래 일자리 보고서 2027 158개 직업",
             "meta_description": "세계경제포럼 미래 일자리 보고서 2027이 내다본 158개 직업의 2032년까지 일자리 증감 전망. 내 직업이 늘어나는지 줄어드는지, 옮겨 갈 만한 직업은 어디인지 확인하세요.",
-            "tags": [{"slug": "career-map"}]}
+            "tags": [{"slug": "job-outlook"}]}
 
 if __name__ == "__main__":
     print(json.dumps(build(sys.argv[1]), ensure_ascii=False))

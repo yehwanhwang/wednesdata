@@ -1,35 +1,32 @@
-"""직업 지도 카드: 노란 바탕에 2032년 채용 공고 말투 판정만 크게, 이직 줄은 작게."""
+"""직업 지도 카드: 노란 바탕에 "2032년, {직업}은/는" + 채용 공고 말투 판정, 아래에 로고와 '내 직업은 어떨까? →'."""
 import json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
-_T = os.path.join(HERE, "onet", "transit.json")
-T = json.load(open(_T))
+T = json.load(open(os.path.join(HERE, "onet", "transit.json")))
 F = "file://" + os.path.join(HERE, "fonts")
-INK = "#1B1B1B"; YEL = "#FFCC00"; UP = "#14905A"; DN = "#E0393E"; GR = "#7A7A7A"
+INK = "#1B1B1B"; YEL = "#FFCC00"
+
+def josa(w):
+    c = w.rstrip(")）")[-1]
+    return "은" if "가" <= c <= "힣" and (ord(c) - 0xAC00) % 28 else "는"
 
 def card(p):
-    W, H, P = 1200, 630, 64
-    v = p["verdict"]
-    two = bool(v["l2"])
-    body = (f'<div><div class="v" style="font-size:{150 if two else 164}px">{v["l1"]}</div>'
-            + (f'<div class="v2">{v["l2"]}</div>' if two else "") + "</div>")
+    v = p["verdict"]; name = p["ko"]; two = bool(v["l2"])
+    sub = f'<div class="l2">{v["l2"]}</div>' if two else ""
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>
-@font-face{{font-family:Spoqa;src:url('{F}/SpoqaHanSansNeo-Medium.otf');font-weight:500}}
 @font-face{{font-family:Spoqa;src:url('{F}/SpoqaHanSansNeo-Bold.otf');font-weight:700}}
 *{{margin:0;padding:0;box-sizing:border-box}} body{{font-family:Spoqa;-webkit-font-smoothing:antialiased}}
-#c{{position:relative;width:{W}px;height:{H}px;background:{YEL};color:{INK};overflow:hidden}}
-.hd{{padding:54px {P}px 0;display:flex;align-items:baseline;gap:18px;font-size:54px;font-weight:700;letter-spacing:-.03em;white-space:nowrap}}
-.hd .n{{flex:1;overflow:hidden}}
-.bd{{height:{H - 92 - 118}px;display:flex;align-items:center;padding:0 {P}px 14px}}
-.v{{font-weight:700;letter-spacing:-.045em;line-height:1.1;white-space:nowrap}}
-.v2{{font-size:76px;font-weight:700;letter-spacing:-.035em;line-height:1.1;white-space:nowrap;margin-top:14px}}
-.ft{{position:absolute;left:0;bottom:0;width:{W}px;height:92px;background:{INK};display:flex;align-items:center;justify-content:space-between;padding:0 {P}px}}
-.ft span{{font-size:28px;font-weight:700;color:{YEL}}}
-</style></head><body><div id="c">
-<div class="hd"><span>2032</span><div class="n">{p["ko"]}</div></div>
-<div class="bd">{body}</div>
-<div class="ft"><img src="{F}/wednesdata_logo_w_v2.1.png" style="height:58px"><span>내 직업은 채용 중일까? →</span></div>
-</div><script>
-document.querySelectorAll('.hd .n').forEach(e=>{{let s=54;while(e.scrollWidth>e.clientWidth&&s>30){{s-=2;e.style.fontSize=s+'px'}}}})
+#c{{position:relative;width:1200px;height:630px;background:{YEL};color:{INK};overflow:hidden}}
+.main{{position:absolute;left:72px;right:72px;top:60px;bottom:120px;display:flex;flex-direction:column;justify-content:center}}
+.top{{font-size:84px;font-weight:700;letter-spacing:-.035em;white-space:nowrap;line-height:1.1}}
+.l1{{font-size:{160 if two else 176}px;font-weight:700;letter-spacing:-.05em;line-height:1.08;white-space:nowrap;margin-top:10px;margin-left:-6px}}
+.l2{{font-size:78px;font-weight:700;letter-spacing:-.035em;line-height:1.1;white-space:nowrap;margin-top:12px}}
+.ft{{position:absolute;left:72px;right:72px;bottom:52px;display:flex;align-items:center;justify-content:space-between;border-top:4px solid {INK};padding-top:26px}}
+.ft img{{height:46px;filter:brightness(0);margin-left:-6px}}
+.ft span{{font-size:34px;font-weight:700;letter-spacing:-.02em}}
+</style></head><body><div id="c"><div class="main"><div class="top">2032년, {name}{josa(name)}</div><div class="l1">{v["l1"]}</div>{sub}</div>
+<div class="ft"><img src="{F}/wednesdata_logo_b_v2.png"><span>내 직업은 어떨까? →</span></div></div><script>
+document.querySelectorAll('.top').forEach(e=>{{let s=84;while(e.scrollWidth>1056&&s>40){{s-=2;e.style.fontSize=s+'px'}}}})
+document.querySelectorAll('.l1').forEach(e=>{{let s=parseFloat(getComputedStyle(e).fontSize);while(e.scrollWidth>1062&&s>80){{s-=4;e.style.fontSize=s+'px'}}}})
 </script></body></html>"""
 
 if __name__ == "__main__":

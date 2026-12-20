@@ -9698,7 +9698,7 @@
   "n_near_fast": 5,
   "verdict": {
    "key": "down_near",
-   "l1": "채용 축소",
+   "l1": "채용 한파",
    "l2": "경력 살려서 이직 가능",
    "wef": "Clear"
   }
@@ -9759,7 +9759,7 @@
   "n_near_fast": 0,
   "verdict": {
    "key": "down_far",
-   "l1": "채용 축소",
+   "l1": "채용 한파",
    "l2": "직무 바꿔서 이직 가능",
    "wef": "Stretch"
   }
@@ -9897,7 +9897,7 @@
   "n_near_fast": 1,
   "verdict": {
    "key": "down_near",
-   "l1": "채용 축소",
+   "l1": "채용 한파",
    "l2": "경력 살려서 이직 가능",
    "wef": "Clear"
   }
@@ -9973,7 +9973,7 @@
   "n_near_fast": 1,
   "verdict": {
    "key": "down_far",
-   "l1": "채용 축소",
+   "l1": "채용 한파",
    "l2": "직무 바꿔서 이직 가능",
    "wef": "Stretch"
   }
@@ -10056,7 +10056,7 @@
   "n_near_fast": 2,
   "verdict": {
    "key": "down_near",
-   "l1": "채용 축소",
+   "l1": "채용 한파",
    "l2": "경력 살려서 이직 가능",
    "wef": "Clear"
   }
@@ -10117,7 +10117,7 @@
   "n_near_fast": 0,
   "verdict": {
    "key": "down_near",
-   "l1": "채용 축소",
+   "l1": "채용 한파",
    "l2": "경력 살려서 이직 가능",
    "wef": "Clear"
   }
@@ -10178,7 +10178,7 @@
   "n_near_fast": 0,
   "verdict": {
    "key": "down_near",
-   "l1": "채용 축소",
+   "l1": "채용 한파",
    "l2": "경력 살려서 이직 가능",
    "wef": "Clear"
   }
@@ -10261,7 +10261,7 @@
   "n_near_fast": 9,
   "verdict": {
    "key": "down_near",
-   "l1": "채용 축소",
+   "l1": "채용 한파",
    "l2": "경력 살려서 이직 가능",
    "wef": "Clear"
   }
@@ -10337,7 +10337,7 @@
   "n_near_fast": 1,
   "verdict": {
    "key": "down_near",
-   "l1": "채용 축소",
+   "l1": "채용 한파",
    "l2": "경력 살려서 이직 가능",
    "wef": "Clear"
   }
@@ -10406,7 +10406,7 @@
   "n_near_fast": 0,
   "verdict": {
    "key": "down_far",
-   "l1": "채용 축소",
+   "l1": "채용 한파",
    "l2": "직무 바꿔서 이직 가능",
    "wef": "Stretch"
   }
@@ -10489,7 +10489,7 @@
   "n_near_fast": 3,
   "verdict": {
    "key": "down_near",
-   "l1": "채용 축소",
+   "l1": "채용 한파",
    "l2": "경력 살려서 이직 가능",
    "wef": "Clear"
   }
@@ -10565,7 +10565,7 @@
   "n_near_fast": 1,
   "verdict": {
    "key": "down_near",
-   "l1": "채용 축소",
+   "l1": "채용 한파",
    "l2": "경력 살려서 이직 가능",
    "wef": "Clear"
   }
@@ -10626,7 +10626,7 @@
   "n_near_fast": 0,
   "verdict": {
    "key": "down_far",
-   "l1": "채용 축소",
+   "l1": "채용 한파",
    "l2": "직무 바꿔서 이직 가능",
    "wef": "Stretch"
   }
@@ -10709,7 +10709,7 @@
   "n_near_fast": 2,
   "verdict": {
    "key": "down_far",
-   "l1": "채용 축소",
+   "l1": "채용 한파",
    "l2": "직무 바꿔서 이직 가능",
    "wef": "Stretch"
   }
@@ -10785,7 +10785,7 @@
   "n_near_fast": 0,
   "verdict": {
    "key": "down_far",
-   "l1": "채용 축소",
+   "l1": "채용 한파",
    "l2": "직무 바꿔서 이직 가능",
    "wef": "Stretch"
   }
@@ -10947,7 +10947,7 @@
   "n_near_fast": 0,
   "verdict": {
    "key": "down_far",
-   "l1": "채용 축소",
+   "l1": "채용 한파",
    "l2": "직무 바꿔서 이직 가능",
    "wef": "Stretch"
   }
@@ -11030,7 +11030,7 @@
   "n_near_fast": 11,
   "verdict": {
    "key": "down_near",
-   "l1": "채용 축소",
+   "l1": "채용 한파",
    "l2": "경력 살려서 이직 가능",
    "wef": "Clear"
   }
@@ -11091,7 +11091,7 @@
   "n_near_fast": 0,
   "verdict": {
    "key": "down_far",
-   "l1": "채용 축소",
+   "l1": "채용 한파",
    "l2": "직무 바꿔서 이직 가능",
    "wef": null
   }
@@ -11153,7 +11153,7 @@
   "n_near_fast": 0,
   "verdict": {
    "key": "down_near",
-   "l1": "채용 축소",
+   "l1": "채용 한파",
    "l2": "경력 살려서 이직 가능",
    "wef": "Clear"
   }
@@ -11275,7 +11275,7 @@
   "n_near_fast": 0,
   "verdict": {
    "key": "down_far",
-   "l1": "채용 축소",
+   "l1": "채용 한파",
    "l2": "직무 바꿔서 이직 가능",
    "wef": "Stretch"
   }
@@ -11358,7 +11358,7 @@
   "n_near_fast": 11,
   "verdict": {
    "key": "down_near",
-   "l1": "채용 축소",
+   "l1": "채용 한파",
    "l2": "경력 살려서 이직 가능",
    "wef": "Clear"
   }
@@ -11441,7 +11441,7 @@
   "n_near_fast": 1,
   "verdict": {
    "key": "down_near",
-   "l1": "채용 축소",
+   "l1": "채용 한파",
    "l2": "경력 살려서 이직 가능",
    "wef": "Clear"
   }

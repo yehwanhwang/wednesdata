@@ -9,6 +9,9 @@ NOTES = {155: "보고서는 웹 개발자가 줄어드는 주된 이유로 생�
          150: "보고서는 소프트웨어 테스터가 줄어드는 주된 이유로 생성형 AI를 꼽았습니다."}
 KO_FIX = {"Devops engineer": "데브옵스 엔지니어"}
 
+def josa(w):
+    c = w.rstrip(")）")[-1]
+    return "은" if "가" <= c <= "힣" and (ord(c) - 0xAC00) % 28 else "는"
 def slug(r): return "wef-2027-" + re.sub(r"[^a-z0-9]+", "-", r["en"].lower()).strip("-")
 def ko(r): return KO_FIX.get(r["en"], r["ko"])
 def pct(v): return ("+" if v > 0 else "") + f"{v}%"
@@ -29,8 +32,8 @@ ONET = "https://www.onetcenter.org/database.html"
 WHY = {"hot": "채용 공고로 치면 '대규모 채용 중'입니다. 158개 직업 가운데 20% 이상 늘어날 것으로 본 직업은 {n_hot}개뿐입니다.",
        "up": "채용 공고로 치면 '꾸준히 채용 중'입니다. 크게 불어나지는 않아도 자리는 계속 늘어난다는 뜻입니다.",
        "flat": "채용 공고로 치면 '채용 동결'입니다. 새로 생기는 자리와 사라지는 자리가 거의 같아 전체 인원은 그대로입니다.",
-       "down_near": "채용 공고로 치면 '채용 축소'입니다. 다만 하는 일이 비슷하면서 빨리 늘어나는 직업이 가까이에 있어, 지금 경력을 살려서 옮겨 갈 길이 있습니다.",
-       "down_far": "채용 공고로 치면 '채용 축소'입니다. 가장 비슷한 직업들은 함께 줄어들지만, 조금 먼 곳에는 늘어나는 직업이 여럿 있어 직무를 바꿔서 옮겨 갈 수 있습니다.",
+       "down_near": "채용 공고로 치면 '채용 한파'입니다. 다만 하는 일이 비슷하면서 빨리 늘어나는 직업이 가까이에 있어, 지금 경력을 살려서 옮겨 갈 길이 있습니다.",
+       "down_far": "채용 공고로 치면 '채용 한파'입니다. 가장 비슷한 직업들은 함께 줄어들지만, 조금 먼 곳에는 늘어나는 직업이 여럿 있어 직무를 바꿔서 옮겨 갈 수 있습니다.",
        "down_none": "채용 공고로 치면 '채용 계획 없음'에 가깝습니다. 자리가 줄어드는 데다, 하는 일이 비슷한 직업 가운데 늘어나는 곳이 거의 없습니다."}
 WEFK = {"Clear": "옮겨 갈 길이 뚜렷한 직업(clear pathways)", "Stretch": "돌아서 가야 하는 직업(stretch pathways)", "Limited": "옮겨 갈 길이 좁은 직업(limited pathways)"}
 
@@ -84,7 +87,7 @@ def build(rank, image):
         items.append([t(f"{ko(o)} {pct(o['net'])}", 1)] if k == rank else [link(ko(o), BASE + slug(o) + "/"), f" {pct(o['net'])}"])
     src = [["원문: 세계경제포럼(WEF), ", link("<The Future of Jobs Report 2027>", PDF), ", 2026년 12월 3일 발표. 직원 500명 이상 고용주 1,500여 곳, 28개 업종·55개 경제권 조사"],
            ["증감률: 보고서 Figure 2.2(24쪽)의 직업별 2027~2032년 순증감률. 새로 생길 자리에서 사라질 자리를 뺀 값을 2027년 인원에 견준 것입니다. 그림에서 읽은 값이라 0.5%p 안팎 차이가 날 수 있습니다"],
-           ["채용 공고 말투: 증감률을 웬즈데이터가 옮긴 표현입니다. 20% 이상 증가는 '대규모 채용 중', 3~19% 증가는 '꾸준히 채용 중', 0~2% 증가는 '채용 동결', 감소는 '채용 축소'나 '채용 계획 없음'입니다. 실제 채용 공고 수를 센 것이 아닙니다"]]
+           ["채용 공고 말투: 증감률을 웬즈데이터가 옮긴 표현입니다. 20% 이상 증가는 '대규모 채용 중', 3~19% 증가는 '꾸준히 채용 중', 0~2% 증가는 '채용 동결', 감소는 '채용 한파'나 '채용 계획 없음'입니다. 실제 채용 공고 수를 센 것이 아닙니다"]]
     if v < 0 or vd.get("wef"):
         src.append([f"이직 가능성: 보고서 4장(그림 4.7)은 줄어드는 직업을 옮겨 갈 길에 따라 셋으로 나눕니다. {name}은(는) {WEFK[vd['wef']]}으로 분류됐습니다"] if vd.get("wef")
                    else ["이직 가능성: 보고서 4장(표 4.2)의 기준을 웬즈데이터가 그대로 적용해 계산했습니다. 보고서가 직접 분류한 직업은 아닙니다"])
@@ -100,12 +103,12 @@ def build(rank, image):
              HR,
              h("숫자의 출처"), ul(src)]
     doc = {"root": {"children": kids, "direction": "ltr", "format": "", "indent": 0, "type": "root", "version": 1}}
-    og = f"2032 {name}: {line}"
+    og = f"2032년, {name}{josa(name)} {line}"
     if v < 0:   desc = f"2032년까지 일자리 {-v}% 감소 전망. 옮겨 갈 만한 직업은?"
     elif v > 0: desc = f"2032년까지 일자리 {v}% 증가 전망. 비슷한 직업은?"
     else:       desc = "2032년까지 일자리 제자리 전망. 비슷한 직업은?"
     return {"title": title, "slug": slug(r), "custom_excerpt": excerpt, "lexical": json.dumps(doc, ensure_ascii=False),
-            "feature_image": image, "feature_image_alt": f"2032 {name}: {line}. WEF 미래 일자리 보고서 2027의 전망을 채용 공고 말투로 옮긴 카드",
+            "feature_image": image, "feature_image_alt": f"2032년, {name}{josa(name)} {line}. WEF 미래 일자리 보고서 2027의 전망을 채용 공고 말투로 옮긴 카드",
             "og_image": image, "tags": [{"slug": "career-map"}, {"slug": "hash"}], "twitter_image": image,
             "og_title": og, "twitter_title": og, "og_description": desc, "twitter_description": desc,
             "meta_title": f"{name} 전망: 2032년까지 {pct(v)} | WEF 미래 일자리 보고서 2027",

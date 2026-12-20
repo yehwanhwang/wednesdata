@@ -11,8 +11,8 @@ def verdict(a):
     n = NET[a]
     if a in W or n < 0:
         k = W.get(a) or klass(a)
-        if k == 'Clear': return ('down_near', "채용 축소", "경력 살려서 이직 가능")
-        if k == 'Stretch': return ('down_far', "채용 축소", "직무 바꿔서 이직 가능")
+        if k == 'Clear': return ('down_near', "채용 한파", "경력 살려서 이직 가능")
+        if k == 'Stretch': return ('down_far', "채용 한파", "직무 바꿔서 이직 가능")
         return ('down_none', "채용 계획 없음", "")
     if n <= 2: return ('flat', "채용 동결", "")
     if n >= HOT: return ('hot', "대규모 채용 중", "")

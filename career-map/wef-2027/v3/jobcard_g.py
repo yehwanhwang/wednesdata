@@ -12,26 +12,25 @@ def card(p):
     v = p["verdict"]; c = COL[v["key"]]
     two = bool(v["l2"])
     l1 = v["l1"] + ("," if two else "")
-    size = 128 if two else 156
-    body = f'<div class="v" style="font-size:{size}px"><div style="color:{c}">{l1}</div>' + (f'<div>{v["l2"]}</div>' if two else "") + "</div>"
+    size = 136 if two else 164
+    body = f'<div class="v" style="font-size:{size}px"><div>{l1}</div>' + (f'<div>{v["l2"]}</div>' if two else "") + "</div>"
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{{font-family:Spoqa;src:url('{F}/SpoqaHanSansNeo-Medium.otf');font-weight:500}}
 @font-face{{font-family:Spoqa;src:url('{F}/SpoqaHanSansNeo-Bold.otf');font-weight:700}}
 *{{margin:0;padding:0;box-sizing:border-box}} body{{font-family:Spoqa;-webkit-font-smoothing:antialiased}}
-#c{{position:relative;width:{W}px;height:{H}px;background:#fff;color:{INK};overflow:hidden}}
-.hd{{height:136px;background:{INK};color:#fff;padding:0 {P}px;display:flex;align-items:center;gap:22px}}
-.hd b{{font-size:68px;font-weight:700;color:{YEL};letter-spacing:-.03em}}
-.hd .n{{flex:1;font-size:58px;font-weight:700;letter-spacing:-.03em;white-space:nowrap;overflow:hidden}}
-.bd{{height:402px;display:flex;align-items:center;padding:0 {P}px}}
-.v{{font-weight:700;letter-spacing:-.045em;line-height:1.14;white-space:nowrap}}
+#c{{position:relative;width:{W}px;height:{H}px;background:{YEL};color:{INK};overflow:hidden}}
+.hd{{padding:54px {P}px 0;display:flex;align-items:baseline;gap:18px;font-size:54px;font-weight:700;letter-spacing:-.03em;white-space:nowrap}}
+.hd .n{{flex:1;overflow:hidden}}
+.bd{{height:{H - 92 - 118}px;display:flex;align-items:center;padding:0 {P}px 14px}}
+.v{{font-weight:700;letter-spacing:-.045em;line-height:1.12;white-space:nowrap}}
 .ft{{position:absolute;left:0;bottom:0;width:{W}px;height:92px;background:{INK};display:flex;align-items:center;justify-content:space-between;padding:0 {P}px}}
 .ft span{{font-size:28px;font-weight:700;color:{YEL}}}
 </style></head><body><div id="c">
-<div class="hd"><b>2032</b><div class="n">{p["ko"]}</div></div>
+<div class="hd"><span>2032</span><div class="n">{p["ko"]}</div></div>
 <div class="bd">{body}</div>
 <div class="ft"><img src="{F}/wednesdata_logo_w_v2.1.png" style="height:58px"><span>내 직업은 채용 중일까? →</span></div>
 </div><script>
-document.querySelectorAll('.hd .n').forEach(e=>{{let s=58;while(e.scrollWidth>e.clientWidth&&s>30){{s-=2;e.style.fontSize=s+'px'}}}})
+document.querySelectorAll('.hd .n').forEach(e=>{{let s=54;while(e.scrollWidth>e.clientWidth&&s>30){{s-=2;e.style.fontSize=s+'px'}}}})
 </script></body></html>"""
 
 if __name__ == "__main__":

@@ -67,7 +67,12 @@
   ],
   "n_related": 11,
   "n_near": 5,
-  "n_near_fast": 4
+  "n_near_fast": 4,
+  "verdict": {
+   "key": "hot",
+   "l1": "대규모 채용 중",
+   "l2": ""
+  }
  },
  "Process automation specialists": {
   "en": "Process automation specialists",
@@ -137,7 +142,12 @@
   ],
   "n_related": 12,
   "n_near": 8,
-  "n_near_fast": 6
+  "n_near_fast": 6,
+  "verdict": {
+   "key": "hot",
+   "l1": "대규모 채용 중",
+   "l2": ""
+  }
  },
  "AI and machine learning specialists": {
   "en": "AI and machine learning specialists",
@@ -207,7 +217,12 @@
   ],
   "n_related": 25,
   "n_near": 11,
-  "n_near_fast": 9
+  "n_near_fast": 9,
+  "verdict": {
+   "key": "hot",
+   "l1": "대규모 채용 중",
+   "l2": ""
+  }
  },
  "Internet of things specialists": {
   "en": "Internet of things specialists",
@@ -277,7 +292,12 @@
   ],
   "n_related": 21,
   "n_near": 13,
-  "n_near_fast": 9
+  "n_near_fast": 9,
+  "verdict": {
+   "key": "hot",
+   "l1": "대규모 채용 중",
+   "l2": ""
+  }
  },
  "Data warehousing specialists": {
   "en": "Data warehousing specialists",
@@ -333,7 +353,12 @@
   ],
   "n_related": 19,
   "n_near": 16,
-  "n_near_fast": 13
+  "n_near_fast": 13,
+  "verdict": {
+   "key": "hot",
+   "l1": "대규모 채용 중",
+   "l2": ""
+  }
  },
  "Information security analysts": {
   "en": "Information security analysts",
@@ -396,7 +421,12 @@
   ],
   "n_related": 15,
   "n_near": 10,
-  "n_near_fast": 8
+  "n_near_fast": 8,
+  "verdict": {
+   "key": "hot",
+   "l1": "대규모 채용 중",
+   "l2": ""
+  }
  },
  "Mathematicians, actuaries and statisticians": {
   "en": "Mathematicians, actuaries and statisticians",
@@ -452,7 +482,12 @@
   ],
   "n_related": 28,
   "n_near": 11,
-  "n_near_fast": 5
+  "n_near_fast": 5,
+  "verdict": {
+   "key": "hot",
+   "l1": "대규모 채용 중",
+   "l2": ""
+  }
  },
  "Nurses": {
   "en": "Nurses",
@@ -515,7 +550,12 @@
   ],
   "n_related": 4,
   "n_near": 2,
-  "n_near_fast": 2
+  "n_near_fast": 2,
+  "verdict": {
+   "key": "hot",
+   "l1": "대규모 채용 중",
+   "l2": ""
+  }
  },
  "Full stack engineers": {
   "en": "Full stack engineers",
@@ -571,7 +611,12 @@
   ],
   "n_related": 23,
   "n_near": 16,
-  "n_near_fast": 10
+  "n_near_fast": 10,
+  "verdict": {
+   "key": "hot",
+   "l1": "대규모 채용 중",
+   "l2": ""
+  }
  },
  "Big data specialists": {
   "en": "Big data specialists",
@@ -641,7 +686,12 @@
   ],
   "n_related": 28,
   "n_near": 16,
-  "n_near_fast": 12
+  "n_near_fast": 12,
+  "verdict": {
+   "key": "hot",
+   "l1": "대규모 채용 중",
+   "l2": ""
+  }
  },
  "Broadcasting technicians": {
   "en": "Broadcasting technicians",
@@ -697,7 +747,12 @@
   ],
   "n_related": 7,
   "n_near": 3,
-  "n_near_fast": 2
+  "n_near_fast": 2,
+  "verdict": {
+   "key": "hot",
+   "l1": "대규모 채용 중",
+   "l2": ""
+  }
  },
  "Autonomous and electric vehicle specialists": {
   "en": "Autonomous and electric vehicle specialists",
@@ -760,7 +815,12 @@
   ],
   "n_related": 13,
   "n_near": 11,
-  "n_near_fast": 9
+  "n_near_fast": 9,
+  "verdict": {
+   "key": "hot",
+   "l1": "대규모 채용 중",
+   "l2": ""
+  }
  },
  "Solar energy installation and system engineers": {
   "en": "Solar energy installation and system engineers",
@@ -830,7 +890,12 @@
   ],
   "n_related": 14,
   "n_near": 7,
-  "n_near_fast": 6
+  "n_near_fast": 6,
+  "verdict": {
+   "key": "hot",
+   "l1": "대규모 채용 중",
+   "l2": ""
+  }
  },
  "Data analysts and scientists": {
   "en": "Data analysts and scientists",
@@ -900,7 +965,12 @@
   ],
   "n_related": 28,
   "n_near": 9,
-  "n_near_fast": 7
+  "n_near_fast": 7,
+  "verdict": {
+   "key": "hot",
+   "l1": "대규모 채용 중",
+   "l2": ""
+  }
  },
  "Environmental engineers": {
   "en": "Environmental engineers",
@@ -963,7 +1033,12 @@
   ],
   "n_related": 4,
   "n_near": 2,
-  "n_near_fast": 2
+  "n_near_fast": 2,
+  "verdict": {
+   "key": "hot",
+   "l1": "대규모 채용 중",
+   "l2": ""
+  }
  },
  "Digital transformation specialists": {
   "en": "Digital transformation specialists",
@@ -1033,7 +1108,12 @@
   ],
   "n_related": 27,
   "n_near": 15,
-  "n_near_fast": 11
+  "n_near_fast": 11,
+  "verdict": {
+   "key": "hot",
+   "l1": "대규모 채용 중",
+   "l2": ""
+  }
  },
  "Robotics engineers": {
   "en": "Robotics engineers",
@@ -1103,7 +1183,12 @@
   ],
   "n_related": 11,
   "n_near": 9,
-  "n_near_fast": 8
+  "n_near_fast": 8,
+  "verdict": {
+   "key": "hot",
+   "l1": "대규모 채용 중",
+   "l2": ""
+  }
  },
  "Renewable energy engineers": {
   "en": "Renewable energy engineers",
@@ -1173,7 +1258,12 @@
   ],
   "n_related": 12,
   "n_near": 8,
-  "n_near_fast": 8
+  "n_near_fast": 8,
+  "verdict": {
+   "key": "hot",
+   "l1": "대규모 채용 중",
+   "l2": ""
+  }
  },
  "Fintech engineers": {
   "en": "Fintech engineers",
@@ -1243,7 +1333,12 @@
   ],
   "n_related": 37,
   "n_near": 22,
-  "n_near_fast": 15
+  "n_near_fast": 15,
+  "verdict": {
+   "key": "hot",
+   "l1": "대규모 채용 중",
+   "l2": ""
+  }
  },
  "Data engineers": {
   "en": "Data engineers",
@@ -1313,7 +1408,12 @@
   ],
   "n_related": 23,
   "n_near": 15,
-  "n_near_fast": 12
+  "n_near_fast": 12,
+  "verdict": {
+   "key": "hot",
+   "l1": "대규모 채용 중",
+   "l2": ""
+  }
  },
  "Sustainability specialists": {
   "en": "Sustainability specialists",
@@ -1376,7 +1476,12 @@
   ],
   "n_related": 10,
   "n_near": 8,
-  "n_near_fast": 7
+  "n_near_fast": 7,
+  "verdict": {
+   "key": "hot",
+   "l1": "대규모 채용 중",
+   "l2": ""
+  }
  },
  "Special education teachers": {
   "en": "Special education teachers",
@@ -1439,7 +1544,12 @@
   ],
   "n_related": 6,
   "n_near": 2,
-  "n_near_fast": 1
+  "n_near_fast": 1,
+  "verdict": {
+   "key": "hot",
+   "l1": "대규모 채용 중",
+   "l2": ""
+  }
  },
  "Energy engineers": {
   "en": "Energy engineers",
@@ -1509,7 +1619,12 @@
   ],
   "n_related": 12,
   "n_near": 10,
-  "n_near_fast": 9
+  "n_near_fast": 9,
+  "verdict": {
+   "key": "hot",
+   "l1": "대규모 채용 중",
+   "l2": ""
+  }
  },
  "Blockchain developers": {
   "en": "Blockchain developers",
@@ -1579,7 +1694,12 @@
   ],
   "n_related": 21,
   "n_near": 13,
-  "n_near_fast": 10
+  "n_near_fast": 10,
+  "verdict": {
+   "key": "hot",
+   "l1": "대규모 채용 중",
+   "l2": ""
+  }
  },
  "Social work and counselling professionals": {
   "en": "Social work and counselling professionals",
@@ -1649,7 +1769,12 @@
   ],
   "n_related": 9,
   "n_near": 3,
-  "n_near_fast": 2
+  "n_near_fast": 2,
+  "verdict": {
+   "key": "hot",
+   "l1": "대규모 채용 중",
+   "l2": ""
+  }
  },
  "Entertainers and performers, sports and related workers": {
   "en": "Entertainers and performers, sports and related workers",
@@ -1719,7 +1844,12 @@
   ],
   "n_related": 12,
   "n_near": 4,
-  "n_near_fast": 1
+  "n_near_fast": 1,
+  "verdict": {
+   "key": "hot",
+   "l1": "대규모 채용 중",
+   "l2": ""
+  }
  },
  "Power production plant operators": {
   "en": "Power production plant operators",
@@ -1782,7 +1912,12 @@
   ],
   "n_related": 5,
   "n_near": 2,
-  "n_near_fast": 2
+  "n_near_fast": 2,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Renewable energy technicians": {
   "en": "Renewable energy technicians",
@@ -1838,7 +1973,12 @@
   ],
   "n_related": 10,
   "n_near": 4,
-  "n_near_fast": 4
+  "n_near_fast": 4,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Business intelligence analysts": {
   "en": "Business intelligence analysts",
@@ -1908,7 +2048,12 @@
   ],
   "n_related": 25,
   "n_near": 10,
-  "n_near_fast": 8
+  "n_near_fast": 8,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Database and network professionals": {
   "en": "Database and network professionals",
@@ -1978,7 +2123,12 @@
   ],
   "n_related": 25,
   "n_near": 15,
-  "n_near_fast": 12
+  "n_near_fast": 12,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Public relations professionals": {
   "en": "Public relations professionals",
@@ -2048,7 +2198,12 @@
   ],
   "n_related": 16,
   "n_near": 5,
-  "n_near_fast": 2
+  "n_near_fast": 2,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Devops engineer": {
   "en": "Devops engineer",
@@ -2118,7 +2273,12 @@
   ],
   "n_related": 22,
   "n_near": 13,
-  "n_near_fast": 9
+  "n_near_fast": 9,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Media and communication workers": {
   "en": "Media and communication workers",
@@ -2174,7 +2334,12 @@
   ],
   "n_related": 21,
   "n_near": 5,
-  "n_near_fast": 2
+  "n_near_fast": 2,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Industrial engineers": {
   "en": "Industrial engineers",
@@ -2244,7 +2409,12 @@
   ],
   "n_related": 11,
   "n_near": 9,
-  "n_near_fast": 7
+  "n_near_fast": 7,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Civil engineers": {
   "en": "Civil engineers",
@@ -2300,7 +2470,12 @@
   ],
   "n_related": 10,
   "n_near": 4,
-  "n_near_fast": 2
+  "n_near_fast": 2,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "System engineers": {
   "en": "System engineers",
@@ -2370,7 +2545,12 @@
   ],
   "n_related": 22,
   "n_near": 12,
-  "n_near_fast": 9
+  "n_near_fast": 9,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Digital marketing and strategy specialists": {
   "en": "Digital marketing and strategy specialists",
@@ -2440,7 +2620,12 @@
   ],
   "n_related": 29,
   "n_near": 16,
-  "n_near_fast": 8
+  "n_near_fast": 8,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Health technologists and technicians": {
   "en": "Health technologists and technicians",
@@ -2481,7 +2666,12 @@
   ],
   "n_related": 2,
   "n_near": 0,
-  "n_near_fast": 0
+  "n_near_fast": 0,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Chefs and cooks": {
   "en": "Chefs and cooks",
@@ -2551,7 +2741,12 @@
   ],
   "n_related": 5,
   "n_near": 3,
-  "n_near_fast": 2
+  "n_near_fast": 2,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Risk management specialists": {
   "en": "Risk management specialists",
@@ -2621,7 +2816,12 @@
   ],
   "n_related": 17,
   "n_near": 12,
-  "n_near_fast": 7
+  "n_near_fast": 7,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Personal care workers": {
   "en": "Personal care workers",
@@ -2684,7 +2884,12 @@
   ],
   "n_related": 5,
   "n_near": 3,
-  "n_near_fast": 3
+  "n_near_fast": 3,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Pharmacists": {
   "en": "Pharmacists",
@@ -2747,7 +2952,12 @@
   ],
   "n_related": 4,
   "n_near": 2,
-  "n_near_fast": 2
+  "n_near_fast": 2,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Electrical engineers": {
   "en": "Electrical engineers",
@@ -2802,7 +3012,12 @@
   ],
   "n_related": 10,
   "n_near": 10,
-  "n_near_fast": 9
+  "n_near_fast": 9,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Construction laborers": {
   "en": "Construction laborers",
@@ -2836,7 +3051,12 @@
   ],
   "n_related": 2,
   "n_near": 2,
-  "n_near_fast": 1
+  "n_near_fast": 1,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Investment fund managers": {
   "en": "Investment fund managers",
@@ -2906,7 +3126,12 @@
   ],
   "n_related": 18,
   "n_near": 10,
-  "n_near_fast": 5
+  "n_near_fast": 5,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Sales, account, and relationship managers": {
   "en": "Sales, account, and relationship managers",
@@ -2962,7 +3187,12 @@
   ],
   "n_related": 23,
   "n_near": 8,
-  "n_near_fast": 3
+  "n_near_fast": 3,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Life scientists": {
   "en": "Life scientists",
@@ -3018,7 +3248,12 @@
   ],
   "n_related": 6,
   "n_near": 2,
-  "n_near_fast": 2
+  "n_near_fast": 2,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Construction trades workers": {
   "en": "Construction trades workers",
@@ -3081,7 +3316,12 @@
   ],
   "n_related": 7,
   "n_near": 2,
-  "n_near_fast": 2
+  "n_near_fast": 2,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Organisational development specialists": {
   "en": "Organisational development specialists",
@@ -3151,7 +3391,12 @@
   ],
   "n_related": 20,
   "n_near": 16,
-  "n_near_fast": 10
+  "n_near_fast": 10,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Project managers": {
   "en": "Project managers",
@@ -3221,7 +3466,12 @@
   ],
   "n_related": 21,
   "n_near": 15,
-  "n_near_fast": 9
+  "n_near_fast": 9,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Supply chain and logistics specialists": {
   "en": "Supply chain and logistics specialists",
@@ -3284,7 +3534,12 @@
   ],
   "n_related": 26,
   "n_near": 10,
-  "n_near_fast": 6
+  "n_near_fast": 6,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Architects and surveyors": {
   "en": "Architects and surveyors",
@@ -3347,7 +3602,12 @@
   ],
   "n_related": 12,
   "n_near": 6,
-  "n_near_fast": 3
+  "n_near_fast": 3,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Strategic advisors": {
   "en": "Strategic advisors",
@@ -3417,7 +3677,12 @@
   ],
   "n_related": 12,
   "n_near": 8,
-  "n_near_fast": 7
+  "n_near_fast": 7,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Paramedical and emergency medical technicians": {
   "en": "Paramedical and emergency medical technicians",
@@ -3480,7 +3745,12 @@
   ],
   "n_related": 4,
   "n_near": 2,
-  "n_near_fast": 2
+  "n_near_fast": 2,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Hotel and restaurant managers": {
   "en": "Hotel and restaurant managers",
@@ -3536,7 +3806,12 @@
   ],
   "n_related": 8,
   "n_near": 5,
-  "n_near_fast": 1
+  "n_near_fast": 1,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Chemical engineers": {
   "en": "Chemical engineers",
@@ -3606,7 +3881,12 @@
   ],
   "n_related": 6,
   "n_near": 4,
-  "n_near_fast": 4
+  "n_near_fast": 4,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Generalist medical practitioners": {
   "en": "Generalist medical practitioners",
@@ -3662,7 +3942,12 @@
   ],
   "n_related": 3,
   "n_near": 1,
-  "n_near_fast": 1
+  "n_near_fast": 1,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Specialist medical practitioners": {
   "en": "Specialist medical practitioners",
@@ -3732,7 +4017,12 @@
   ],
   "n_related": 6,
   "n_near": 4,
-  "n_near_fast": 4
+  "n_near_fast": 4,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Chemical processing plant operators": {
   "en": "Chemical processing plant operators",
@@ -3788,7 +4078,12 @@
   ],
   "n_related": 4,
   "n_near": 1,
-  "n_near_fast": 1
+  "n_near_fast": 1,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Food scientists and technologists": {
   "en": "Food scientists and technologists",
@@ -3851,7 +4146,12 @@
   ],
   "n_related": 9,
   "n_near": 2,
-  "n_near_fast": 2
+  "n_near_fast": 2,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "University and higher education teachers": {
   "en": "University and higher education teachers",
@@ -3921,7 +4221,12 @@
   ],
   "n_related": 25,
   "n_near": 9,
-  "n_near_fast": 6
+  "n_near_fast": 6,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Arbitrators, mediators, and conciliators": {
   "en": "Arbitrators, mediators, and conciliators",
@@ -3977,7 +4282,12 @@
   ],
   "n_related": 13,
   "n_near": 4,
-  "n_near_fast": 1
+  "n_near_fast": 1,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Medical and health services manager": {
   "en": "Medical and health services manager",
@@ -4040,7 +4350,12 @@
   ],
   "n_related": 8,
   "n_near": 6,
-  "n_near_fast": 5
+  "n_near_fast": 5,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Biochemical and biomedical engineers": {
   "en": "Biochemical and biomedical engineers",
@@ -4103,7 +4418,12 @@
   ],
   "n_related": 7,
   "n_near": 6,
-  "n_near_fast": 5
+  "n_near_fast": 5,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Sales representatives, wholesale and manufacturing": {
   "en": "Sales representatives, wholesale and manufacturing",
@@ -4159,7 +4479,12 @@
   ],
   "n_related": 12,
   "n_near": 5,
-  "n_near_fast": 2
+  "n_near_fast": 2,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Heavy truck and bus drivers": {
   "en": "Heavy truck and bus drivers",
@@ -4222,7 +4547,12 @@
   ],
   "n_related": 5,
   "n_near": 4,
-  "n_near_fast": 2
+  "n_near_fast": 2,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Product managers": {
   "en": "Product managers",
@@ -4292,7 +4622,12 @@
   ],
   "n_related": 27,
   "n_near": 11,
-  "n_near_fast": 6
+  "n_near_fast": 6,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Mechanical engineers": {
   "en": "Mechanical engineers",
@@ -4362,7 +4697,12 @@
   ],
   "n_related": 9,
   "n_near": 6,
-  "n_near_fast": 5
+  "n_near_fast": 5,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Light truck or delivery services drivers": {
   "en": "Light truck or delivery services drivers",
@@ -4425,7 +4765,12 @@
   ],
   "n_related": 12,
   "n_near": 6,
-  "n_near_fast": 1
+  "n_near_fast": 1,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Mechanics": {
   "en": "Mechanics",
@@ -4467,7 +4812,12 @@
   ],
   "n_related": 2,
   "n_near": 1,
-  "n_near_fast": 0
+  "n_near_fast": 0,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Primary school and early childhood teachers": {
   "en": "Primary school and early childhood teachers",
@@ -4523,7 +4873,12 @@
   ],
   "n_related": 5,
   "n_near": 2,
-  "n_near_fast": 1
+  "n_near_fast": 1,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Food processing workers": {
   "en": "Food processing workers",
@@ -4579,7 +4934,12 @@
   ],
   "n_related": 6,
   "n_near": 2,
-  "n_near_fast": 1
+  "n_near_fast": 1,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Environmental protection professionals": {
   "en": "Environmental protection professionals",
@@ -4642,7 +5002,12 @@
   ],
   "n_related": 6,
   "n_near": 2,
-  "n_near_fast": 2
+  "n_near_fast": 2,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Psychologists and psychiatrists": {
   "en": "Psychologists and psychiatrists",
@@ -4712,7 +5077,12 @@
   ],
   "n_related": 6,
   "n_near": 3,
-  "n_near_fast": 3
+  "n_near_fast": 3,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Petroleum and natural gas refining plant operators": {
   "en": "Petroleum and natural gas refining plant operators",
@@ -4775,7 +5145,12 @@
   ],
   "n_related": 4,
   "n_near": 2,
-  "n_near_fast": 2
+  "n_near_fast": 2,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Gardeners, horticultural and nursery workers": {
   "en": "Gardeners, horticultural and nursery workers",
@@ -4831,7 +5206,12 @@
   ],
   "n_related": 7,
   "n_near": 3,
-  "n_near_fast": 1
+  "n_near_fast": 1,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Electronics and telecommunications installers and repairers": {
   "en": "Electronics and telecommunications installers and repairers",
@@ -4901,7 +5281,12 @@
   ],
   "n_related": 14,
   "n_near": 3,
-  "n_near_fast": 3
+  "n_near_fast": 3,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Home appliance installers and repairers": {
   "en": "Home appliance installers and repairers",
@@ -4957,7 +5342,12 @@
   ],
   "n_related": 6,
   "n_near": 1,
-  "n_near_fast": 1
+  "n_near_fast": 1,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Mining, petroleum and other extraction workers": {
   "en": "Mining, petroleum and other extraction workers",
@@ -5020,7 +5410,12 @@
   ],
   "n_related": 8,
   "n_near": 3,
-  "n_near_fast": 3
+  "n_near_fast": 3,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Online merchants": {
   "en": "Online merchants",
@@ -5083,7 +5478,12 @@
   ],
   "n_related": 14,
   "n_near": 10,
-  "n_near_fast": 5
+  "n_near_fast": 5,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Securities and finance dealers and brokers": {
   "en": "Securities and finance dealers and brokers",
@@ -5153,7 +5553,12 @@
   ],
   "n_related": 24,
   "n_near": 14,
-  "n_near_fast": 8
+  "n_near_fast": 8,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Financial and investment advisers": {
   "en": "Financial and investment advisers",
@@ -5223,7 +5628,12 @@
   ],
   "n_related": 21,
   "n_near": 9,
-  "n_near_fast": 5
+  "n_near_fast": 5,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Vocational education teachers": {
   "en": "Vocational education teachers",
@@ -5286,7 +5696,12 @@
   ],
   "n_related": 11,
   "n_near": 5,
-  "n_near_fast": 2
+  "n_near_fast": 2,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Forestry workers": {
   "en": "Forestry workers",
@@ -5349,7 +5764,12 @@
   ],
   "n_related": 7,
   "n_near": 3,
-  "n_near_fast": 2
+  "n_near_fast": 2,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Online learning managers": {
   "en": "Online learning managers",
@@ -5419,7 +5839,12 @@
   ],
   "n_related": 8,
   "n_near": 6,
-  "n_near_fast": 5
+  "n_near_fast": 5,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Agricultural workers": {
   "en": "Agricultural workers",
@@ -5482,7 +5907,12 @@
   ],
   "n_related": 8,
   "n_near": 4,
-  "n_near_fast": 2
+  "n_near_fast": 2,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Social media strategist": {
   "en": "Social media strategist",
@@ -5552,7 +5982,12 @@
   ],
   "n_related": 28,
   "n_near": 15,
-  "n_near_fast": 9
+  "n_near_fast": 9,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "ICT operations and user support technicians": {
   "en": "ICT operations and user support technicians",
@@ -5622,7 +6057,12 @@
   ],
   "n_related": 18,
   "n_near": 11,
-  "n_near_fast": 9
+  "n_near_fast": 9,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Software and applications developers": {
   "en": "Software and applications developers",
@@ -5692,7 +6132,12 @@
   ],
   "n_related": 22,
   "n_near": 15,
-  "n_near_fast": 11
+  "n_near_fast": 11,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Food and beverage serving workers": {
   "en": "Food and beverage serving workers",
@@ -5748,7 +6193,12 @@
   ],
   "n_related": 8,
   "n_near": 2,
-  "n_near_fast": 1
+  "n_near_fast": 1,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Occupational health and safety specialists": {
   "en": "Occupational health and safety specialists",
@@ -5803,7 +6253,12 @@
   ],
   "n_related": 3,
   "n_near": 3,
-  "n_near_fast": 3
+  "n_near_fast": 3,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Fashion designers": {
   "en": "Fashion designers",
@@ -5851,7 +6306,12 @@
   ],
   "n_related": 5,
   "n_near": 4,
-  "n_near_fast": 0
+  "n_near_fast": 0,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Manufacturing, mining, construction, and distribution managers": {
   "en": "Manufacturing, mining, construction, and distribution managers",
@@ -5921,7 +6381,12 @@
   ],
   "n_related": 17,
   "n_near": 10,
-  "n_near_fast": 7
+  "n_near_fast": 7,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Secondary education teachers": {
   "en": "Secondary education teachers",
@@ -5991,7 +6456,12 @@
   ],
   "n_related": 5,
   "n_near": 3,
-  "n_near_fast": 2
+  "n_near_fast": 2,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Baristas": {
   "en": "Baristas",
@@ -6047,7 +6517,12 @@
   ],
   "n_related": 5,
   "n_near": 2,
-  "n_near_fast": 1
+  "n_near_fast": 1,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Fishing and hunting workers": {
   "en": "Fishing and hunting workers",
@@ -6110,7 +6585,12 @@
   ],
   "n_related": 6,
   "n_near": 5,
-  "n_near_fast": 2
+  "n_near_fast": 2,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Firefighters": {
   "en": "Firefighters",
@@ -6180,7 +6660,12 @@
   ],
   "n_related": 5,
   "n_near": 3,
-  "n_near_fast": 1
+  "n_near_fast": 1,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Economists": {
   "en": "Economists",
@@ -6250,7 +6735,12 @@
   ],
   "n_related": 16,
   "n_near": 12,
-  "n_near_fast": 8
+  "n_near_fast": 8,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Janitors and other building cleaners": {
   "en": "Janitors and other building cleaners",
@@ -6313,7 +6803,12 @@
   ],
   "n_related": 5,
   "n_near": 2,
-  "n_near_fast": 1
+  "n_near_fast": 1,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Drafters, engineering technicians, and mapping technicians": {
   "en": "Drafters, engineering technicians, and mapping technicians",
@@ -6383,7 +6878,12 @@
   ],
   "n_related": 23,
   "n_near": 4,
-  "n_near_fast": 3
+  "n_near_fast": 3,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Advertising professionals": {
   "en": "Advertising professionals",
@@ -6453,7 +6953,12 @@
   ],
   "n_related": 19,
   "n_near": 7,
-  "n_near_fast": 5
+  "n_near_fast": 5,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Sales and purchasing agents and brokers": {
   "en": "Sales and purchasing agents and brokers",
@@ -6523,7 +7028,12 @@
   ],
   "n_related": 23,
   "n_near": 9,
-  "n_near_fast": 4
+  "n_near_fast": 4,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Security guards": {
   "en": "Security guards",
@@ -6579,7 +7089,12 @@
   ],
   "n_related": 3,
   "n_near": 1,
-  "n_near_fast": 0
+  "n_near_fast": 0,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Social scientists and related workers": {
   "en": "Social scientists and related workers",
@@ -6649,7 +7164,12 @@
   ],
   "n_related": 14,
   "n_near": 7,
-  "n_near_fast": 5
+  "n_near_fast": 5,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Database administrators": {
   "en": "Database administrators",
@@ -6719,7 +7239,12 @@
   ],
   "n_related": 17,
   "n_near": 12,
-  "n_near_fast": 11
+  "n_near_fast": 11,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Car, van and motorcycle drivers": {
   "en": "Car, van and motorcycle drivers",
@@ -6775,7 +7300,12 @@
   ],
   "n_related": 4,
   "n_near": 3,
-  "n_near_fast": 2
+  "n_near_fast": 2,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Regulatory and government associate professionals": {
   "en": "Regulatory and government associate professionals",
@@ -6838,7 +7368,12 @@
   ],
   "n_related": 16,
   "n_near": 3,
-  "n_near_fast": 0
+  "n_near_fast": 0,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Management and organisation analysts": {
   "en": "Management and organisation analysts",
@@ -6908,7 +7443,12 @@
   ],
   "n_related": 12,
   "n_near": 8,
-  "n_near_fast": 7
+  "n_near_fast": 7,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Event managers": {
   "en": "Event managers",
@@ -6978,7 +7518,12 @@
   ],
   "n_related": 12,
   "n_near": 4,
-  "n_near_fast": 2
+  "n_near_fast": 2,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Judicial law clerks": {
   "en": "Judicial law clerks",
@@ -7034,7 +7579,12 @@
   ],
   "n_related": 9,
   "n_near": 4,
-  "n_near_fast": 1
+  "n_near_fast": 1,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Transportation inspectors": {
   "en": "Transportation inspectors",
@@ -7082,7 +7632,12 @@
   ],
   "n_related": 4,
   "n_near": 1,
-  "n_near_fast": 0
+  "n_near_fast": 0,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Training and development specialists": {
   "en": "Training and development specialists",
@@ -7145,7 +7700,12 @@
   ],
   "n_related": 11,
   "n_near": 10,
-  "n_near_fast": 5
+  "n_near_fast": 5,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Compliance officers": {
   "en": "Compliance officers",
@@ -7201,7 +7761,12 @@
   ],
   "n_related": 12,
   "n_near": 3,
-  "n_near_fast": 0
+  "n_near_fast": 0,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Writers and authors": {
   "en": "Writers and authors",
@@ -7271,7 +7836,12 @@
   ],
   "n_related": 9,
   "n_near": 5,
-  "n_near_fast": 3
+  "n_near_fast": 3,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "General and operations managers": {
   "en": "General and operations managers",
@@ -7341,7 +7911,12 @@
   ],
   "n_related": 11,
   "n_near": 6,
-  "n_near_fast": 3
+  "n_near_fast": 3,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Claims adjusters, examiners, and investigators": {
   "en": "Claims adjusters, examiners, and investigators",
@@ -7397,7 +7972,12 @@
   ],
   "n_related": 11,
   "n_near": 5,
-  "n_near_fast": 0
+  "n_near_fast": 0,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Managing directors and chief executives": {
   "en": "Managing directors and chief executives",
@@ -7467,7 +8047,12 @@
   ],
   "n_related": 11,
   "n_near": 5,
-  "n_near_fast": 3
+  "n_near_fast": 3,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "UI and UX designers": {
   "en": "UI and UX designers",
@@ -7537,7 +8122,12 @@
   ],
   "n_related": 19,
   "n_near": 13,
-  "n_near_fast": 9
+  "n_near_fast": 9,
+  "verdict": {
+   "key": "up_near",
+   "l1": "채용 중",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Law enforcement workers": {
   "en": "Law enforcement workers",
@@ -7585,7 +8175,12 @@
   ],
   "n_related": 7,
   "n_near": 0,
-  "n_near_fast": 0
+  "n_near_fast": 0,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Assembly and factory workers": {
   "en": "Assembly and factory workers",
@@ -7655,7 +8250,12 @@
   ],
   "n_related": 10,
   "n_near": 3,
-  "n_near_fast": 2
+  "n_near_fast": 2,
+  "verdict": {
+   "key": "up",
+   "l1": "꾸준히 채용 중",
+   "l2": ""
+  }
  },
  "Water transportation workers": {
   "en": "Water transportation workers",
@@ -7711,7 +8311,12 @@
   ],
   "n_related": 6,
   "n_near": 1,
-  "n_near_fast": 1
+  "n_near_fast": 1,
+  "verdict": {
+   "key": "flat",
+   "l1": "채용 동결",
+   "l2": ""
+  }
  },
  "Human resources professionals": {
   "en": "Human resources professionals",
@@ -7774,7 +8379,12 @@
   ],
   "n_related": 9,
   "n_near": 3,
-  "n_near_fast": 1
+  "n_near_fast": 1,
+  "verdict": {
+   "key": "flat",
+   "l1": "채용 동결",
+   "l2": ""
+  }
  },
  "Commercial and industrial designers": {
   "en": "Commercial and industrial designers",
@@ -7837,7 +8447,12 @@
   ],
   "n_related": 5,
   "n_near": 3,
-  "n_near_fast": 1
+  "n_near_fast": 1,
+  "verdict": {
+   "key": "flat",
+   "l1": "채용 동결",
+   "l2": ""
+  }
  },
  "Concierges": {
   "en": "Concierges",
@@ -7893,7 +8508,12 @@
   ],
   "n_related": 6,
   "n_near": 2,
-  "n_near_fast": 1
+  "n_near_fast": 1,
+  "verdict": {
+   "key": "flat",
+   "l1": "채용 동결",
+   "l2": ""
+  }
  },
  "Printing and related trades workers": {
   "en": "Printing and related trades workers",
@@ -7935,7 +8555,12 @@
   ],
   "n_related": 2,
   "n_near": 1,
-  "n_near_fast": 0
+  "n_near_fast": 0,
+  "verdict": {
+   "key": "flat",
+   "l1": "채용 동결",
+   "l2": ""
+  }
  },
  "Garment and related trades workers": {
   "en": "Garment and related trades workers",
@@ -7991,7 +8616,12 @@
   ],
   "n_related": 4,
   "n_near": 1,
-  "n_near_fast": 0
+  "n_near_fast": 0,
+  "verdict": {
+   "key": "flat",
+   "l1": "채용 동결",
+   "l2": ""
+  }
  },
  "Religious professionals": {
   "en": "Religious professionals",
@@ -8054,7 +8684,12 @@
   ],
   "n_related": 4,
   "n_near": 3,
-  "n_near_fast": 2
+  "n_near_fast": 2,
+  "verdict": {
+   "key": "flat",
+   "l1": "채용 동결",
+   "l2": ""
+  }
  },
  "Lawyers": {
   "en": "Lawyers",
@@ -8124,7 +8759,12 @@
   ],
   "n_related": 10,
   "n_near": 4,
-  "n_near_fast": 1
+  "n_near_fast": 1,
+  "verdict": {
+   "key": "flat",
+   "l1": "채용 동결",
+   "l2": ""
+  }
  },
  "Marketing professionals": {
   "en": "Marketing professionals",
@@ -8194,7 +8834,12 @@
   ],
   "n_related": 25,
   "n_near": 14,
-  "n_near_fast": 11
+  "n_near_fast": 11,
+  "verdict": {
+   "key": "flat",
+   "l1": "채용 동결",
+   "l2": ""
+  }
  },
  "Transportation attendants and conductors": {
   "en": "Transportation attendants and conductors",
@@ -8250,7 +8895,12 @@
   ],
   "n_related": 6,
   "n_near": 1,
-  "n_near_fast": 0
+  "n_near_fast": 0,
+  "verdict": {
+   "key": "flat",
+   "l1": "채용 동결",
+   "l2": ""
+  }
  },
  "Financial analysts": {
   "en": "Financial analysts",
@@ -8320,7 +8970,12 @@
   ],
   "n_related": 19,
   "n_near": 8,
-  "n_near_fast": 5
+  "n_near_fast": 5,
+  "verdict": {
+   "key": "down_near",
+   "l1": "채용 축소",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Finance and insurance clerks": {
   "en": "Finance and insurance clerks",
@@ -8368,7 +9023,12 @@
   ],
   "n_related": 13,
   "n_near": 5,
-  "n_near_fast": 0
+  "n_near_fast": 0,
+  "verdict": {
+   "key": "down_far",
+   "l1": "채용 축소",
+   "l2": "옆 건물은 채용 중"
+  }
  },
  "Sheet and structural metal workers": {
   "en": "Sheet and structural metal workers",
@@ -8424,7 +9084,12 @@
   ],
   "n_related": 4,
   "n_near": 1,
-  "n_near_fast": 1
+  "n_near_fast": 1,
+  "verdict": {
+   "key": "down_none",
+   "l1": "채용 마감 임박",
+   "l2": ""
+  }
  },
  "Credit and loans officers": {
   "en": "Credit and loans officers",
@@ -8487,7 +9152,12 @@
   ],
   "n_related": 10,
   "n_near": 5,
-  "n_near_fast": 1
+  "n_near_fast": 1,
+  "verdict": {
+   "key": "down_near",
+   "l1": "채용 축소",
+   "l2": "옆 팀은 채용 중"
+  }
  },
  "Shop salespersons": {
   "en": "Shop salespersons",
@@ -8550,7 +9220,12 @@
   ],
   "n_related": 12,
   "n_near": 7,
-  "n_near_fast": 1
+  "n_near_fast": 1,
+  "verdict": {
+   "key": "down_far",
+   "l1": "채용 축소",
+   "l2": "옆 건물은 채용 중"
+  }
  },
  "Business services and administration managers": {
   "en": "Business services and administration managers",
@@ -8620,7 +9295,12 @@
   ],
   "n_related": 16,
   "n_near": 7,
-  "n_near_fast": 2
+  "n_near_fast": 2,
+  "verdict": {
+   "key": "down_near",
+   "l1": "채용 축소",
+   "l2": "옆 팀은 채용 중"
+  }
  },
  "Title examiners, abstractors, and searchers": {
   "en": "Title examiners, abstractors, and searchers",
@@ -8668,7 +9348,12 @@
   ],
   "n_related": 8,
   "n_near": 3,
-  "n_near_fast": 0
+  "n_near_fast": 0,
+  "verdict": {
+   "key": "down_near",
+   "l1": "채용 축소",
+   "l2": "옆 팀은 채용 중"
+  }
  },
  "Paralegals and legal assistants": {
   "en": "Paralegals and legal assistants",
@@ -8716,7 +9401,12 @@
   ],
   "n_related": 11,
   "n_near": 4,
-  "n_near_fast": 0
+  "n_near_fast": 0,
+  "verdict": {
+   "key": "down_near",
+   "l1": "채용 축소",
+   "l2": "옆 팀은 채용 중"
+  }
  },
  "Survey researchers": {
   "en": "Survey researchers",
@@ -8786,7 +9476,12 @@
   ],
   "n_related": 15,
   "n_near": 12,
-  "n_near_fast": 9
+  "n_near_fast": 9,
+  "verdict": {
+   "key": "down_near",
+   "l1": "채용 축소",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Recruiters": {
   "en": "Recruiters",
@@ -8849,7 +9544,12 @@
   ],
   "n_related": 9,
   "n_near": 3,
-  "n_near_fast": 1
+  "n_near_fast": 1,
+  "verdict": {
+   "key": "down_near",
+   "l1": "채용 축소",
+   "l2": "옆 팀은 채용 중"
+  }
  },
  "Accountants and auditors": {
   "en": "Accountants and auditors",
@@ -8905,7 +9605,12 @@
   ],
   "n_related": 11,
   "n_near": 4,
-  "n_near_fast": 0
+  "n_near_fast": 0,
+  "verdict": {
+   "key": "down_far",
+   "l1": "채용 축소",
+   "l2": "옆 건물은 채용 중"
+  }
  },
  "Graphic designers": {
   "en": "Graphic designers",
@@ -8975,7 +9680,12 @@
   ],
   "n_related": 11,
   "n_near": 6,
-  "n_near_fast": 3
+  "n_near_fast": 3,
+  "verdict": {
+   "key": "down_near",
+   "l1": "채용 축소",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Insurance underwriters": {
   "en": "Insurance underwriters",
@@ -9045,7 +9755,12 @@
   ],
   "n_related": 11,
   "n_near": 7,
-  "n_near_fast": 1
+  "n_near_fast": 1,
+  "verdict": {
+   "key": "down_near",
+   "l1": "채용 축소",
+   "l2": "옆 팀은 채용 중"
+  }
  },
  "Executive assistants": {
   "en": "Executive assistants",
@@ -9093,7 +9808,12 @@
   ],
   "n_related": 14,
   "n_near": 4,
-  "n_near_fast": 0
+  "n_near_fast": 0,
+  "verdict": {
+   "key": "down_far",
+   "l1": "채용 축소",
+   "l2": "옆 건물은 채용 중"
+  }
  },
  "Street and door-to-door sales workers": {
   "en": "Street and door-to-door sales workers",
@@ -9163,7 +9883,12 @@
   ],
   "n_related": 11,
   "n_near": 6,
-  "n_near_fast": 2
+  "n_near_fast": 2,
+  "verdict": {
+   "key": "down_far",
+   "l1": "채용 축소",
+   "l2": "옆 건물은 채용 중"
+  }
  },
  "Telemarketers": {
   "en": "Telemarketers",
@@ -9226,7 +9951,12 @@
   ],
   "n_related": 14,
   "n_near": 5,
-  "n_near_fast": 0
+  "n_near_fast": 0,
+  "verdict": {
+   "key": "down_far",
+   "l1": "채용 축소",
+   "l2": "옆 건물은 채용 중"
+  }
  },
  "Handicraft workers": {
   "en": "Handicraft workers",
@@ -9274,7 +10004,12 @@
   ],
   "n_related": 4,
   "n_near": 0,
-  "n_near_fast": 0
+  "n_near_fast": 0,
+  "verdict": {
+   "key": "down_none",
+   "l1": "채용 마감 임박",
+   "l2": ""
+  }
  },
  "Cashiers": {
   "en": "Cashiers",
@@ -9307,7 +10042,12 @@
   ],
   "n_related": 9,
   "n_near": 4,
-  "n_near_fast": 0
+  "n_near_fast": 0,
+  "verdict": {
+   "key": "down_none",
+   "l1": "채용 마감 임박",
+   "l2": ""
+  }
  },
  "Customer service workers": {
   "en": "Customer service workers",
@@ -9363,7 +10103,12 @@
   ],
   "n_related": 11,
   "n_near": 5,
-  "n_near_fast": 0
+  "n_near_fast": 0,
+  "verdict": {
+   "key": "down_far",
+   "l1": "채용 축소",
+   "l2": "옆 건물은 채용 중"
+  }
  },
  "Software testers": {
   "en": "Software testers",
@@ -9433,7 +10178,12 @@
   ],
   "n_related": 18,
   "n_near": 12,
-  "n_near_fast": 11
+  "n_near_fast": 11,
+  "verdict": {
+   "key": "down_near",
+   "l1": "채용 축소",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Legal secretaries": {
   "en": "Legal secretaries",
@@ -9481,7 +10231,12 @@
   ],
   "n_related": 9,
   "n_near": 3,
-  "n_near_fast": 0
+  "n_near_fast": 0,
+  "verdict": {
+   "key": "down_far",
+   "l1": "채용 축소",
+   "l2": "옆 건물은 채용 중"
+  }
  },
  "Bank tellers and related clerks": {
   "en": "Bank tellers and related clerks",
@@ -9537,7 +10292,12 @@
   ],
   "n_related": 12,
   "n_near": 7,
-  "n_near_fast": 0
+  "n_near_fast": 0,
+  "verdict": {
+   "key": "down_near",
+   "l1": "채용 축소",
+   "l2": "옆 팀은 채용 중"
+  }
  },
  "Accounting, bookkeeping and payroll clerks": {
   "en": "Accounting, bookkeeping and payroll clerks",
@@ -9585,7 +10345,12 @@
   ],
   "n_related": 14,
   "n_near": 5,
-  "n_near_fast": 0
+  "n_near_fast": 0,
+  "verdict": {
+   "key": "down_none",
+   "l1": "채용 마감 임박",
+   "l2": ""
+  }
  },
  "Administrative assistants": {
   "en": "Administrative assistants",
@@ -9633,7 +10398,12 @@
   ],
   "n_related": 13,
   "n_near": 4,
-  "n_near_fast": 0
+  "n_near_fast": 0,
+  "verdict": {
+   "key": "down_far",
+   "l1": "채용 축소",
+   "l2": "옆 건물은 채용 중"
+  }
  },
  "Web developers": {
   "en": "Web developers",
@@ -9703,7 +10473,12 @@
   ],
   "n_related": 19,
   "n_near": 15,
-  "n_near_fast": 11
+  "n_near_fast": 11,
+  "verdict": {
+   "key": "down_near",
+   "l1": "채용 축소",
+   "l2": "옆 팀은 급구"
+  }
  },
  "Material-recording and stock-keeping clerks": {
   "en": "Material-recording and stock-keeping clerks",
@@ -9773,7 +10548,12 @@
   ],
   "n_related": 9,
   "n_near": 4,
-  "n_near_fast": 1
+  "n_near_fast": 1,
+  "verdict": {
+   "key": "down_near",
+   "l1": "채용 축소",
+   "l2": "옆 팀은 채용 중"
+  }
  },
  "Data entry clerks": {
   "en": "Data entry clerks",
@@ -9806,7 +10586,12 @@
   ],
   "n_related": 7,
   "n_near": 4,
-  "n_near_fast": 0
+  "n_near_fast": 0,
+  "verdict": {
+   "key": "down_none",
+   "l1": "채용 마감 임박",
+   "l2": ""
+  }
  },
  "Postal workers": {
   "en": "Postal workers",
@@ -9854,6 +10639,11 @@
   ],
   "n_related": 9,
   "n_near": 2,
-  "n_near_fast": 0
+  "n_near_fast": 0,
+  "verdict": {
+   "key": "down_none",
+   "l1": "채용 마감 임박",
+   "l2": ""
+  }
  }
 }

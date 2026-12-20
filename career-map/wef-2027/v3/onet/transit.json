@@ -1,0 +1,9859 @@
+{
+ "Security management specialists": {
+  "en": "Security management specialists",
+  "ko": "보안 관리 전문가",
+  "net": 44,
+  "picks": [
+   {
+    "en": "Digital transformation specialists",
+    "ko": "디지털 전환 전문가",
+    "net": 25,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Organisational development specialists",
+    "ko": "조직개발 전문가",
+    "net": 14,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Strategic advisors",
+    "ko": "전략 자문가",
+    "net": 14,
+    "r": 4,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Information security analysts",
+    "ko": "정보보안 분석가",
+    "net": 34,
+    "r": 12,
+    "tier": "distant"
+   },
+   {
+    "en": "System engineers",
+    "ko": "시스템 엔지니어",
+    "net": 18,
+    "r": 15,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Digital transformation specialists",
+    "ko": "디지털 전환 전문가",
+    "net": 25,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Management and organisation analysts",
+    "ko": "경영·조직 분석가",
+    "net": 4,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Organisational development specialists",
+    "ko": "조직개발 전문가",
+    "net": 14,
+    "r": 4,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 11,
+  "n_near": 5,
+  "n_near_fast": 4
+ },
+ "Process automation specialists": {
+  "en": "Process automation specialists",
+  "ko": "공정 자동화 전문가",
+  "net": 43,
+  "picks": [
+   {
+    "en": "Drafters, engineering technicians, and mapping technicians",
+    "ko": "제도사·공학 기술자·지도 제작 기술자",
+    "net": 6,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Full stack engineers",
+    "ko": "풀스택 엔지니어",
+    "net": 32,
+    "r": 10,
+    "tier": "close"
+   },
+   {
+    "en": "Robotics engineers",
+    "ko": "로봇 엔지니어",
+    "net": 25,
+    "r": 8,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Mechanical engineers",
+    "ko": "기계 엔지니어",
+    "net": 11,
+    "r": 13,
+    "tier": "distant"
+   },
+   {
+    "en": "Autonomous and electric vehicle specialists",
+    "ko": "자율주행·전기차 전문가",
+    "net": 28,
+    "r": 14.3,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Drafters, engineering technicians, and mapping technicians",
+    "ko": "제도사·공학 기술자·지도 제작 기술자",
+    "net": 6,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Robotics engineers",
+    "ko": "로봇 엔지니어",
+    "net": 25,
+    "r": 8,
+    "tier": "close"
+   },
+   {
+    "en": "Electronics and telecommunications installers and repairers",
+    "ko": "전자·통신 설치·수리원",
+    "net": 10,
+    "r": 9,
+    "tier": "close"
+   }
+  ],
+  "n_related": 12,
+  "n_near": 8,
+  "n_near_fast": 6
+ },
+ "AI and machine learning specialists": {
+  "en": "AI and machine learning specialists",
+  "ko": "AI·머신러닝 전문가",
+  "net": 38,
+  "picks": [
+   {
+    "en": "Mathematicians, actuaries and statisticians",
+    "ko": "수학자·보험계리사·통계학자",
+    "net": 33,
+    "r": 1.5,
+    "tier": "very close"
+   },
+   {
+    "en": "Full stack engineers",
+    "ko": "풀스택 엔지니어",
+    "net": 32,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Data analysts and scientists",
+    "ko": "데이터 분석가·데이터 과학자",
+    "net": 25,
+    "r": 1,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Data engineers",
+    "ko": "데이터 엔지니어",
+    "net": 23,
+    "r": 10.5,
+    "tier": "distant"
+   },
+   {
+    "en": "Database and network professionals",
+    "ko": "데이터베이스·네트워크 전문가",
+    "net": 19,
+    "r": 10.5,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Data analysts and scientists",
+    "ko": "데이터 분석가·데이터 과학자",
+    "net": 25,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Mathematicians, actuaries and statisticians",
+    "ko": "수학자·보험계리사·통계학자",
+    "net": 33,
+    "r": 1.5,
+    "tier": "very close"
+   },
+   {
+    "en": "Devops engineer",
+    "ko": "데브옵스 엔지니어",
+    "net": 18,
+    "r": 3,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 25,
+  "n_near": 11,
+  "n_near_fast": 9
+ },
+ "Internet of things specialists": {
+  "en": "Internet of things specialists",
+  "ko": "사물인터넷(IoT) 전문가",
+  "net": 35,
+  "picks": [
+   {
+    "en": "Full stack engineers",
+    "ko": "풀스택 엔지니어",
+    "net": 32,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Digital transformation specialists",
+    "ko": "디지털 전환 전문가",
+    "net": 25,
+    "r": 3.5,
+    "tier": "very close"
+   },
+   {
+    "en": "Fintech engineers",
+    "ko": "핀테크 엔지니어",
+    "net": 24,
+    "r": 3.5,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Blockchain developers",
+    "ko": "블록체인 개발자",
+    "net": 21,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Electrical engineers",
+    "ko": "전기 엔지니어",
+    "net": 16,
+    "r": 14,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Devops engineer",
+    "ko": "데브옵스 엔지니어",
+    "net": 18,
+    "r": 1.5,
+    "tier": "very close"
+   },
+   {
+    "en": "Full stack engineers",
+    "ko": "풀스택 엔지니어",
+    "net": 32,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Database and network professionals",
+    "ko": "데이터베이스·네트워크 전문가",
+    "net": 19,
+    "r": 2.5,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 21,
+  "n_near": 13,
+  "n_near_fast": 9
+ },
+ "Data warehousing specialists": {
+  "en": "Data warehousing specialists",
+  "ko": "데이터 웨어하우스 전문가",
+  "net": 35,
+  "picks": [
+   {
+    "en": "AI and machine learning specialists",
+    "ko": "AI·머신러닝 전문가",
+    "net": 38,
+    "r": 7,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Supply chain and logistics specialists",
+    "ko": "공급망·물류 전문가",
+    "net": 14,
+    "r": 13,
+    "tier": "distant"
+   },
+   {
+    "en": "Industrial engineers",
+    "ko": "산업공학 엔지니어",
+    "net": 18,
+    "r": 16,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Big data specialists",
+    "ko": "빅데이터 전문가",
+    "net": 31,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Data engineers",
+    "ko": "데이터 엔지니어",
+    "net": 23,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Database and network professionals",
+    "ko": "데이터베이스·네트워크 전문가",
+    "net": 19,
+    "r": 1,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 19,
+  "n_near": 16,
+  "n_near_fast": 13
+ },
+ "Information security analysts": {
+  "en": "Information security analysts",
+  "ko": "정보보안 분석가",
+  "net": 34,
+  "picks": [
+   {
+    "en": "Security management specialists",
+    "ko": "보안 관리 전문가",
+    "net": 44,
+    "r": 7,
+    "tier": "close"
+   },
+   {
+    "en": "Internet of things specialists",
+    "ko": "사물인터넷(IoT) 전문가",
+    "net": 35,
+    "r": 6.5,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Blockchain developers",
+    "ko": "블록체인 개발자",
+    "net": 21,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Fintech engineers",
+    "ko": "핀테크 엔지니어",
+    "net": 24,
+    "r": 11,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Database and network professionals",
+    "ko": "데이터베이스·네트워크 전문가",
+    "net": 19,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Devops engineer",
+    "ko": "데브옵스 엔지니어",
+    "net": 18,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "System engineers",
+    "ko": "시스템 엔지니어",
+    "net": 18,
+    "r": 5,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 15,
+  "n_near": 10,
+  "n_near_fast": 8
+ },
+ "Mathematicians, actuaries and statisticians": {
+  "en": "Mathematicians, actuaries and statisticians",
+  "ko": "수학자·보험계리사·통계학자",
+  "net": 33,
+  "picks": [
+   {
+    "en": "AI and machine learning specialists",
+    "ko": "AI·머신러닝 전문가",
+    "net": 38,
+    "r": 1,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Fintech engineers",
+    "ko": "핀테크 엔지니어",
+    "net": 24,
+    "r": 10.3,
+    "tier": "distant"
+   },
+   {
+    "en": "Securities and finance dealers and brokers",
+    "ko": "증권·금융 딜러·브로커",
+    "net": 9,
+    "r": 10.3,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "AI and machine learning specialists",
+    "ko": "AI·머신러닝 전문가",
+    "net": 38,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Big data specialists",
+    "ko": "빅데이터 전문가",
+    "net": 31,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Financial and investment advisers",
+    "ko": "금융·투자 자문가",
+    "net": 9,
+    "r": 1,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 28,
+  "n_near": 11,
+  "n_near_fast": 5
+ },
+ "Nurses": {
+  "en": "Nurses",
+  "ko": "간호사",
+  "net": 33,
+  "picks": [
+   {
+    "en": "Personal care workers",
+    "ko": "돌봄 종사자",
+    "net": 17,
+    "r": 7.5,
+    "tier": "close"
+   },
+   {
+    "en": "Paramedical and emergency medical technicians",
+    "ko": "응급구조사",
+    "net": 13,
+    "r": 6.5,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Specialist medical practitioners",
+    "ko": "전문의",
+    "net": 12,
+    "r": 12,
+    "tier": "distant"
+   },
+   {
+    "en": "Generalist medical practitioners",
+    "ko": "일반의",
+    "net": 13,
+    "r": 13.5,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Paramedical and emergency medical technicians",
+    "ko": "응급구조사",
+    "net": 13,
+    "r": 6.5,
+    "tier": "close"
+   },
+   {
+    "en": "Personal care workers",
+    "ko": "돌봄 종사자",
+    "net": 17,
+    "r": 7.5,
+    "tier": "close"
+   },
+   {
+    "en": "Specialist medical practitioners",
+    "ko": "전문의",
+    "net": 12,
+    "r": 12,
+    "tier": "distant"
+   }
+  ],
+  "n_related": 4,
+  "n_near": 2,
+  "n_near_fast": 2
+ },
+ "Full stack engineers": {
+  "en": "Full stack engineers",
+  "ko": "풀스택 엔지니어",
+  "net": 32,
+  "picks": [
+   {
+    "en": "Internet of things specialists",
+    "ko": "사물인터넷(IoT) 전문가",
+    "net": 35,
+    "r": 3.3,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Information security analysts",
+    "ko": "정보보안 분석가",
+    "net": 34,
+    "r": 12,
+    "tier": "distant"
+   },
+   {
+    "en": "ICT operations and user support technicians",
+    "ko": "IT 운영·사용자 지원 기술자",
+    "net": 8,
+    "r": 13.5,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Devops engineer",
+    "ko": "데브옵스 엔지니어",
+    "net": 18,
+    "r": 1.7,
+    "tier": "very close"
+   },
+   {
+    "en": "Software and applications developers",
+    "ko": "소프트웨어·앱 개발자",
+    "net": 7,
+    "r": 2.7,
+    "tier": "very close"
+   },
+   {
+    "en": "System engineers",
+    "ko": "시스템 엔지니어",
+    "net": 18,
+    "r": 3,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 23,
+  "n_near": 16,
+  "n_near_fast": 10
+ },
+ "Big data specialists": {
+  "en": "Big data specialists",
+  "ko": "빅데이터 전문가",
+  "net": 31,
+  "picks": [
+   {
+    "en": "Internet of things specialists",
+    "ko": "사물인터넷(IoT) 전문가",
+    "net": 35,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Mathematicians, actuaries and statisticians",
+    "ko": "수학자·보험계리사·통계학자",
+    "net": 33,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Full stack engineers",
+    "ko": "풀스택 엔지니어",
+    "net": 32,
+    "r": 3,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "System engineers",
+    "ko": "시스템 엔지니어",
+    "net": 18,
+    "r": 10.5,
+    "tier": "distant"
+   },
+   {
+    "en": "UI and UX designers",
+    "ko": "UI·UX 디자이너",
+    "net": 3,
+    "r": 12,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Database administrators",
+    "ko": "데이터베이스 관리자",
+    "net": 5,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Mathematicians, actuaries and statisticians",
+    "ko": "수학자·보험계리사·통계학자",
+    "net": 33,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Devops engineer",
+    "ko": "데브옵스 엔지니어",
+    "net": 18,
+    "r": 3,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 28,
+  "n_near": 16,
+  "n_near_fast": 12
+ },
+ "Broadcasting technicians": {
+  "en": "Broadcasting technicians",
+  "ko": "방송 기술자",
+  "net": 29,
+  "picks": [
+   {
+    "en": "Process automation specialists",
+    "ko": "공정 자동화 전문가",
+    "net": 43,
+    "r": 4,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Electrical engineers",
+    "ko": "전기 엔지니어",
+    "net": 16,
+    "r": 12,
+    "tier": "distant"
+   },
+   {
+    "en": "ICT operations and user support technicians",
+    "ko": "IT 운영·사용자 지원 기술자",
+    "net": 8,
+    "r": 18,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Drafters, engineering technicians, and mapping technicians",
+    "ko": "제도사·공학 기술자·지도 제작 기술자",
+    "net": 6,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Electronics and telecommunications installers and repairers",
+    "ko": "전자·통신 설치·수리원",
+    "net": 10,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Process automation specialists",
+    "ko": "공정 자동화 전문가",
+    "net": 43,
+    "r": 4,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 7,
+  "n_near": 3,
+  "n_near_fast": 2
+ },
+ "Autonomous and electric vehicle specialists": {
+  "en": "Autonomous and electric vehicle specialists",
+  "ko": "자율주행·전기차 전문가",
+  "net": 28,
+  "picks": [
+   {
+    "en": "Process automation specialists",
+    "ko": "공정 자동화 전문가",
+    "net": 43,
+    "r": 3.5,
+    "tier": "very close"
+   },
+   {
+    "en": "Full stack engineers",
+    "ko": "풀스택 엔지니어",
+    "net": 32,
+    "r": 10,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Electronics and telecommunications installers and repairers",
+    "ko": "전자·통신 설치·수리원",
+    "net": 10,
+    "r": 17,
+    "tier": "distant"
+   },
+   {
+    "en": "Mechanics",
+    "ko": "정비사",
+    "net": 11,
+    "r": 17,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Mechanical engineers",
+    "ko": "기계 엔지니어",
+    "net": 11,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Process automation specialists",
+    "ko": "공정 자동화 전문가",
+    "net": 43,
+    "r": 3.5,
+    "tier": "very close"
+   },
+   {
+    "en": "Electrical engineers",
+    "ko": "전기 엔지니어",
+    "net": 16,
+    "r": 4.5,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 13,
+  "n_near": 11,
+  "n_near_fast": 9
+ },
+ "Solar energy installation and system engineers": {
+  "en": "Solar energy installation and system engineers",
+  "ko": "태양광 설치·시스템 엔지니어",
+  "net": 26,
+  "picks": [
+   {
+    "en": "Renewable energy technicians",
+    "ko": "재생에너지 기술자",
+    "net": 19,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Manufacturing, mining, construction, and distribution managers",
+    "ko": "제조·광업·건설·유통 관리자",
+    "net": 7,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Renewable energy engineers",
+    "ko": "재생에너지 엔지니어",
+    "net": 24,
+    "r": 8.7,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Electrical engineers",
+    "ko": "전기 엔지니어",
+    "net": 16,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Mechanical engineers",
+    "ko": "기계 엔지니어",
+    "net": 11,
+    "r": 11,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Manufacturing, mining, construction, and distribution managers",
+    "ko": "제조·광업·건설·유통 관리자",
+    "net": 7,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Renewable energy technicians",
+    "ko": "재생에너지 기술자",
+    "net": 19,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Project managers",
+    "ko": "프로젝트 매니저",
+    "net": 14,
+    "r": 6,
+    "tier": "close"
+   }
+  ],
+  "n_related": 14,
+  "n_near": 7,
+  "n_near_fast": 6
+ },
+ "Data analysts and scientists": {
+  "en": "Data analysts and scientists",
+  "ko": "데이터 분석가·데이터 과학자",
+  "net": 25,
+  "picks": [
+   {
+    "en": "AI and machine learning specialists",
+    "ko": "AI·머신러닝 전문가",
+    "net": 38,
+    "r": 3.3,
+    "tier": "very close"
+   },
+   {
+    "en": "Mathematicians, actuaries and statisticians",
+    "ko": "수학자·보험계리사·통계학자",
+    "net": 33,
+    "r": 2.5,
+    "tier": "very close"
+   },
+   {
+    "en": "Big data specialists",
+    "ko": "빅데이터 전문가",
+    "net": 31,
+    "r": 4.3,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Digital transformation specialists",
+    "ko": "디지털 전환 전문가",
+    "net": 25,
+    "r": 11.3,
+    "tier": "distant"
+   },
+   {
+    "en": "Digital marketing and strategy specialists",
+    "ko": "디지털 마케팅·전략 전문가",
+    "net": 18,
+    "r": 11.5,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Mathematicians, actuaries and statisticians",
+    "ko": "수학자·보험계리사·통계학자",
+    "net": 33,
+    "r": 2.5,
+    "tier": "very close"
+   },
+   {
+    "en": "AI and machine learning specialists",
+    "ko": "AI·머신러닝 전문가",
+    "net": 38,
+    "r": 3.3,
+    "tier": "very close"
+   },
+   {
+    "en": "Big data specialists",
+    "ko": "빅데이터 전문가",
+    "net": 31,
+    "r": 4.3,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 28,
+  "n_near": 9,
+  "n_near_fast": 7
+ },
+ "Environmental engineers": {
+  "en": "Environmental engineers",
+  "ko": "환경 엔지니어",
+  "net": 25,
+  "picks": [
+   {
+    "en": "Environmental protection professionals",
+    "ko": "환경보호 전문가",
+    "net": 10,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Civil engineers",
+    "ko": "토목 엔지니어",
+    "net": 18,
+    "r": 9,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Occupational health and safety specialists",
+    "ko": "산업안전보건 전문가",
+    "net": 7,
+    "r": 15,
+    "tier": "distant"
+   },
+   {
+    "en": "Chemical engineers",
+    "ko": "화학 엔지니어",
+    "net": 13,
+    "r": 19,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Environmental protection professionals",
+    "ko": "환경보호 전문가",
+    "net": 10,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Civil engineers",
+    "ko": "토목 엔지니어",
+    "net": 18,
+    "r": 9,
+    "tier": "close"
+   },
+   {
+    "en": "Occupational health and safety specialists",
+    "ko": "산업안전보건 전문가",
+    "net": 7,
+    "r": 15,
+    "tier": "distant"
+   }
+  ],
+  "n_related": 4,
+  "n_near": 2,
+  "n_near_fast": 2
+ },
+ "Digital transformation specialists": {
+  "en": "Digital transformation specialists",
+  "ko": "디지털 전환 전문가",
+  "net": 25,
+  "picks": [
+   {
+    "en": "Internet of things specialists",
+    "ko": "사물인터넷(IoT) 전문가",
+    "net": 35,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Full stack engineers",
+    "ko": "풀스택 엔지니어",
+    "net": 32,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Big data specialists",
+    "ko": "빅데이터 전문가",
+    "net": 31,
+    "r": 4,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "AI and machine learning specialists",
+    "ko": "AI·머신러닝 전문가",
+    "net": 38,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Data analysts and scientists",
+    "ko": "데이터 분석가·데이터 과학자",
+    "net": 25,
+    "r": 11,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Devops engineer",
+    "ko": "데브옵스 엔지니어",
+    "net": 18,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Fintech engineers",
+    "ko": "핀테크 엔지니어",
+    "net": 24,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Full stack engineers",
+    "ko": "풀스택 엔지니어",
+    "net": 32,
+    "r": 1,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 27,
+  "n_near": 15,
+  "n_near_fast": 11
+ },
+ "Robotics engineers": {
+  "en": "Robotics engineers",
+  "ko": "로봇 엔지니어",
+  "net": 25,
+  "picks": [
+   {
+    "en": "Process automation specialists",
+    "ko": "공정 자동화 전문가",
+    "net": 43,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Autonomous and electric vehicle specialists",
+    "ko": "자율주행·전기차 전문가",
+    "net": 28,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Full stack engineers",
+    "ko": "풀스택 엔지니어",
+    "net": 32,
+    "r": 10,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Drafters, engineering technicians, and mapping technicians",
+    "ko": "제도사·공학 기술자·지도 제작 기술자",
+    "net": 6,
+    "r": 15,
+    "tier": "distant"
+   },
+   {
+    "en": "Electronics and telecommunications installers and repairers",
+    "ko": "전자·통신 설치·수리원",
+    "net": 10,
+    "r": 16,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Autonomous and electric vehicle specialists",
+    "ko": "자율주행·전기차 전문가",
+    "net": 28,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Process automation specialists",
+    "ko": "공정 자동화 전문가",
+    "net": 43,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Electrical engineers",
+    "ko": "전기 엔지니어",
+    "net": 16,
+    "r": 2,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 11,
+  "n_near": 9,
+  "n_near_fast": 8
+ },
+ "Renewable energy engineers": {
+  "en": "Renewable energy engineers",
+  "ko": "재생에너지 엔지니어",
+  "net": 24,
+  "picks": [
+   {
+    "en": "Solar energy installation and system engineers",
+    "ko": "태양광 설치·시스템 엔지니어",
+    "net": 26,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Process automation specialists",
+    "ko": "공정 자동화 전문가",
+    "net": 43,
+    "r": 10,
+    "tier": "close"
+   },
+   {
+    "en": "Autonomous and electric vehicle specialists",
+    "ko": "자율주행·전기차 전문가",
+    "net": 28,
+    "r": 9,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Renewable energy technicians",
+    "ko": "재생에너지 기술자",
+    "net": 19,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Power production plant operators",
+    "ko": "발전소 운전원",
+    "net": 19,
+    "r": 18,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Solar energy installation and system engineers",
+    "ko": "태양광 설치·시스템 엔지니어",
+    "net": 26,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Energy engineers",
+    "ko": "에너지 엔지니어",
+    "net": 22,
+    "r": 4.7,
+    "tier": "very close"
+   },
+   {
+    "en": "Electrical engineers",
+    "ko": "전기 엔지니어",
+    "net": 16,
+    "r": 5.7,
+    "tier": "close"
+   }
+  ],
+  "n_related": 12,
+  "n_near": 8,
+  "n_near_fast": 8
+ },
+ "Fintech engineers": {
+  "en": "Fintech engineers",
+  "ko": "핀테크 엔지니어",
+  "net": 24,
+  "picks": [
+   {
+    "en": "Internet of things specialists",
+    "ko": "사물인터넷(IoT) 전문가",
+    "net": 35,
+    "r": 1.5,
+    "tier": "very close"
+   },
+   {
+    "en": "Mathematicians, actuaries and statisticians",
+    "ko": "수학자·보험계리사·통계학자",
+    "net": 33,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Full stack engineers",
+    "ko": "풀스택 엔지니어",
+    "net": 32,
+    "r": 1,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Economists",
+    "ko": "경제학자",
+    "net": 6,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Blockchain developers",
+    "ko": "블록체인 개발자",
+    "net": 21,
+    "r": 12,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Devops engineer",
+    "ko": "데브옵스 엔지니어",
+    "net": 18,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Full stack engineers",
+    "ko": "풀스택 엔지니어",
+    "net": 32,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Internet of things specialists",
+    "ko": "사물인터넷(IoT) 전문가",
+    "net": 35,
+    "r": 1.5,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 37,
+  "n_near": 22,
+  "n_near_fast": 15
+ },
+ "Data engineers": {
+  "en": "Data engineers",
+  "ko": "데이터 엔지니어",
+  "net": 23,
+  "picks": [
+   {
+    "en": "Data warehousing specialists",
+    "ko": "데이터 웨어하우스 전문가",
+    "net": 35,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Internet of things specialists",
+    "ko": "사물인터넷(IoT) 전문가",
+    "net": 35,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Full stack engineers",
+    "ko": "풀스택 엔지니어",
+    "net": 32,
+    "r": 3.3,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Information security analysts",
+    "ko": "정보보안 분석가",
+    "net": 34,
+    "r": 10.5,
+    "tier": "distant"
+   },
+   {
+    "en": "Business intelligence analysts",
+    "ko": "비즈니스 인텔리전스(BI) 분석가",
+    "net": 19,
+    "r": 12,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Database and network professionals",
+    "ko": "데이터베이스·네트워크 전문가",
+    "net": 19,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Database administrators",
+    "ko": "데이터베이스 관리자",
+    "net": 5,
+    "r": 1.5,
+    "tier": "very close"
+   },
+   {
+    "en": "Big data specialists",
+    "ko": "빅데이터 전문가",
+    "net": 31,
+    "r": 3,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 23,
+  "n_near": 15,
+  "n_near_fast": 12
+ },
+ "Sustainability specialists": {
+  "en": "Sustainability specialists",
+  "ko": "지속가능성 전문가",
+  "net": 22,
+  "picks": [
+   {
+    "en": "Digital transformation specialists",
+    "ko": "디지털 전환 전문가",
+    "net": 25,
+    "r": 8,
+    "tier": "close"
+   },
+   {
+    "en": "Renewable energy engineers",
+    "ko": "재생에너지 엔지니어",
+    "net": 24,
+    "r": 7,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Environmental engineers",
+    "ko": "환경 엔지니어",
+    "net": 25,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Architects and surveyors",
+    "ko": "건축가·측량사",
+    "net": 14,
+    "r": 19,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Environmental protection professionals",
+    "ko": "환경보호 전문가",
+    "net": 10,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Project managers",
+    "ko": "프로젝트 매니저",
+    "net": 14,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Energy engineers",
+    "ko": "에너지 엔지니어",
+    "net": 22,
+    "r": 7,
+    "tier": "close"
+   }
+  ],
+  "n_related": 10,
+  "n_near": 8,
+  "n_near_fast": 7
+ },
+ "Special education teachers": {
+  "en": "Special education teachers",
+  "ko": "특수교육 교사",
+  "net": 22,
+  "picks": [
+   {
+    "en": "Primary school and early childhood teachers",
+    "ko": "초등·유아 교사",
+    "net": 10,
+    "r": 6,
+    "tier": "close"
+   },
+   {
+    "en": "Secondary education teachers",
+    "ko": "중등 교사",
+    "net": 7,
+    "r": 7,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Online learning managers",
+    "ko": "온라인 교육 매니저",
+    "net": 8,
+    "r": 14,
+    "tier": "distant"
+   },
+   {
+    "en": "University and higher education teachers",
+    "ko": "대학 교수·강사",
+    "net": 12,
+    "r": 14,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Primary school and early childhood teachers",
+    "ko": "초등·유아 교사",
+    "net": 10,
+    "r": 6,
+    "tier": "close"
+   },
+   {
+    "en": "Secondary education teachers",
+    "ko": "중등 교사",
+    "net": 7,
+    "r": 7,
+    "tier": "close"
+   },
+   {
+    "en": "Online learning managers",
+    "ko": "온라인 교육 매니저",
+    "net": 8,
+    "r": 14,
+    "tier": "distant"
+   }
+  ],
+  "n_related": 6,
+  "n_near": 2,
+  "n_near_fast": 1
+ },
+ "Energy engineers": {
+  "en": "Energy engineers",
+  "ko": "에너지 엔지니어",
+  "net": 22,
+  "picks": [
+   {
+    "en": "Process automation specialists",
+    "ko": "공정 자동화 전문가",
+    "net": 43,
+    "r": 7,
+    "tier": "close"
+   },
+   {
+    "en": "Autonomous and electric vehicle specialists",
+    "ko": "자율주행·전기차 전문가",
+    "net": 28,
+    "r": 7,
+    "tier": "close"
+   },
+   {
+    "en": "Solar energy installation and system engineers",
+    "ko": "태양광 설치·시스템 엔지니어",
+    "net": 26,
+    "r": 5.5,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Power production plant operators",
+    "ko": "발전소 운전원",
+    "net": 19,
+    "r": 18,
+    "tier": "distant"
+   },
+   {
+    "en": "Home appliance installers and repairers",
+    "ko": "가전제품 설치·수리원",
+    "net": 10,
+    "r": 19,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Drafters, engineering technicians, and mapping technicians",
+    "ko": "제도사·공학 기술자·지도 제작 기술자",
+    "net": 6,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Electrical engineers",
+    "ko": "전기 엔지니어",
+    "net": 16,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Electronics and telecommunications installers and repairers",
+    "ko": "전자·통신 설치·수리원",
+    "net": 10,
+    "r": 4,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 12,
+  "n_near": 10,
+  "n_near_fast": 9
+ },
+ "Blockchain developers": {
+  "en": "Blockchain developers",
+  "ko": "블록체인 개발자",
+  "net": 21,
+  "picks": [
+   {
+    "en": "Internet of things specialists",
+    "ko": "사물인터넷(IoT) 전문가",
+    "net": 35,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Information security analysts",
+    "ko": "정보보안 분석가",
+    "net": 34,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Full stack engineers",
+    "ko": "풀스택 엔지니어",
+    "net": 32,
+    "r": 1,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Data warehousing specialists",
+    "ko": "데이터 웨어하우스 전문가",
+    "net": 35,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Autonomous and electric vehicle specialists",
+    "ko": "자율주행·전기차 전문가",
+    "net": 28,
+    "r": 16,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Devops engineer",
+    "ko": "데브옵스 엔지니어",
+    "net": 18,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Fintech engineers",
+    "ko": "핀테크 엔지니어",
+    "net": 24,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Full stack engineers",
+    "ko": "풀스택 엔지니어",
+    "net": 32,
+    "r": 1,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 21,
+  "n_near": 13,
+  "n_near_fast": 10
+ },
+ "Social work and counselling professionals": {
+  "en": "Social work and counselling professionals",
+  "ko": "사회복지사·상담 전문가",
+  "net": 20,
+  "picks": [
+   {
+    "en": "University and higher education teachers",
+    "ko": "대학 교수·강사",
+    "net": 12,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Online learning managers",
+    "ko": "온라인 교육 매니저",
+    "net": 8,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Psychologists and psychiatrists",
+    "ko": "심리학자·정신과 의사",
+    "net": 10,
+    "r": 6.2,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Special education teachers",
+    "ko": "특수교육 교사",
+    "net": 22,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Specialist medical practitioners",
+    "ko": "전문의",
+    "net": 12,
+    "r": 12,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Online learning managers",
+    "ko": "온라인 교육 매니저",
+    "net": 8,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "University and higher education teachers",
+    "ko": "대학 교수·강사",
+    "net": 12,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Psychologists and psychiatrists",
+    "ko": "심리학자·정신과 의사",
+    "net": 10,
+    "r": 6.2,
+    "tier": "close"
+   }
+  ],
+  "n_related": 9,
+  "n_near": 3,
+  "n_near_fast": 2
+ },
+ "Entertainers and performers, sports and related workers": {
+  "en": "Entertainers and performers, sports and related workers",
+  "ko": "연예·공연·스포츠 종사자",
+  "net": 20,
+  "picks": [
+   {
+    "en": "Organisational development specialists",
+    "ko": "조직개발 전문가",
+    "net": 14,
+    "r": 6,
+    "tier": "close"
+   },
+   {
+    "en": "Vocational education teachers",
+    "ko": "직업교육 교사",
+    "net": 8,
+    "r": 8,
+    "tier": "close"
+   },
+   {
+    "en": "Training and development specialists",
+    "ko": "교육·인재개발 담당자",
+    "net": 3,
+    "r": 6,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Online learning managers",
+    "ko": "온라인 교육 매니저",
+    "net": 8,
+    "r": 12,
+    "tier": "distant"
+   },
+   {
+    "en": "Media and communication workers",
+    "ko": "미디어·커뮤니케이션 종사자",
+    "net": 18,
+    "r": 12.5,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Organisational development specialists",
+    "ko": "조직개발 전문가",
+    "net": 14,
+    "r": 6,
+    "tier": "close"
+   },
+   {
+    "en": "Training and development specialists",
+    "ko": "교육·인재개발 담당자",
+    "net": 3,
+    "r": 6,
+    "tier": "close"
+   },
+   {
+    "en": "Vocational education teachers",
+    "ko": "직업교육 교사",
+    "net": 8,
+    "r": 8,
+    "tier": "close"
+   }
+  ],
+  "n_related": 12,
+  "n_near": 4,
+  "n_near_fast": 1
+ },
+ "Power production plant operators": {
+  "en": "Power production plant operators",
+  "ko": "발전소 운전원",
+  "net": 19,
+  "picks": [
+   {
+    "en": "Petroleum and natural gas refining plant operators",
+    "ko": "석유·가스 정제 설비 운전원",
+    "net": 10,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Chemical processing plant operators",
+    "ko": "화학 공정 설비 운전원",
+    "net": 12,
+    "r": 6.5,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Chemical engineers",
+    "ko": "화학 엔지니어",
+    "net": 13,
+    "r": 12,
+    "tier": "distant"
+   },
+   {
+    "en": "Renewable energy technicians",
+    "ko": "재생에너지 기술자",
+    "net": 19,
+    "r": 14,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Petroleum and natural gas refining plant operators",
+    "ko": "석유·가스 정제 설비 운전원",
+    "net": 10,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Chemical processing plant operators",
+    "ko": "화학 공정 설비 운전원",
+    "net": 12,
+    "r": 6.5,
+    "tier": "close"
+   },
+   {
+    "en": "Chemical engineers",
+    "ko": "화학 엔지니어",
+    "net": 13,
+    "r": 12,
+    "tier": "distant"
+   }
+  ],
+  "n_related": 5,
+  "n_near": 2,
+  "n_near_fast": 2
+ },
+ "Renewable energy technicians": {
+  "en": "Renewable energy technicians",
+  "ko": "재생에너지 기술자",
+  "net": 19,
+  "picks": [
+   {
+    "en": "Solar energy installation and system engineers",
+    "ko": "태양광 설치·시스템 엔지니어",
+    "net": 26,
+    "r": 3.5,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Renewable energy engineers",
+    "ko": "재생에너지 엔지니어",
+    "net": 24,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Mechanical engineers",
+    "ko": "기계 엔지니어",
+    "net": 11,
+    "r": 13,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Power production plant operators",
+    "ko": "발전소 운전원",
+    "net": 19,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Solar energy installation and system engineers",
+    "ko": "태양광 설치·시스템 엔지니어",
+    "net": 26,
+    "r": 3.5,
+    "tier": "very close"
+   },
+   {
+    "en": "Construction trades workers",
+    "ko": "건설 기능공",
+    "net": 14,
+    "r": 6,
+    "tier": "close"
+   }
+  ],
+  "n_related": 10,
+  "n_near": 4,
+  "n_near_fast": 4
+ },
+ "Business intelligence analysts": {
+  "en": "Business intelligence analysts",
+  "ko": "비즈니스 인텔리전스(BI) 분석가",
+  "net": 19,
+  "picks": [
+   {
+    "en": "AI and machine learning specialists",
+    "ko": "AI·머신러닝 전문가",
+    "net": 38,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Big data specialists",
+    "ko": "빅데이터 전문가",
+    "net": 31,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Data analysts and scientists",
+    "ko": "데이터 분석가·데이터 과학자",
+    "net": 25,
+    "r": 1,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Management and organisation analysts",
+    "ko": "경영·조직 분석가",
+    "net": 4,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Organisational development specialists",
+    "ko": "조직개발 전문가",
+    "net": 14,
+    "r": 11,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "AI and machine learning specialists",
+    "ko": "AI·머신러닝 전문가",
+    "net": 38,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Big data specialists",
+    "ko": "빅데이터 전문가",
+    "net": 31,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Data analysts and scientists",
+    "ko": "데이터 분석가·데이터 과학자",
+    "net": 25,
+    "r": 1,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 25,
+  "n_near": 10,
+  "n_near_fast": 8
+ },
+ "Database and network professionals": {
+  "en": "Database and network professionals",
+  "ko": "데이터베이스·네트워크 전문가",
+  "net": 19,
+  "picks": [
+   {
+    "en": "Data warehousing specialists",
+    "ko": "데이터 웨어하우스 전문가",
+    "net": 35,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Internet of things specialists",
+    "ko": "사물인터넷(IoT) 전문가",
+    "net": 35,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Full stack engineers",
+    "ko": "풀스택 엔지니어",
+    "net": 32,
+    "r": 3.5,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Blockchain developers",
+    "ko": "블록체인 개발자",
+    "net": 21,
+    "r": 13.2,
+    "tier": "distant"
+   },
+   {
+    "en": "UI and UX designers",
+    "ko": "UI·UX 디자이너",
+    "net": 3,
+    "r": 13.5,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Data engineers",
+    "ko": "데이터 엔지니어",
+    "net": 23,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Devops engineer",
+    "ko": "데브옵스 엔지니어",
+    "net": 18,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "System engineers",
+    "ko": "시스템 엔지니어",
+    "net": 18,
+    "r": 3.2,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 25,
+  "n_near": 15,
+  "n_near_fast": 12
+ },
+ "Public relations professionals": {
+  "en": "Public relations professionals",
+  "ko": "홍보(PR) 전문가",
+  "net": 19,
+  "picks": [
+   {
+    "en": "Digital marketing and strategy specialists",
+    "ko": "디지털 마케팅·전략 전문가",
+    "net": 18,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Product managers",
+    "ko": "프로덕트 매니저",
+    "net": 11,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Advertising professionals",
+    "ko": "광고 전문가",
+    "net": 6,
+    "r": 2,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Sales and purchasing agents and brokers",
+    "ko": "판매·구매 대리인·중개인",
+    "net": 5,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Digital transformation specialists",
+    "ko": "디지털 전환 전문가",
+    "net": 25,
+    "r": 12,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Advertising professionals",
+    "ko": "광고 전문가",
+    "net": 6,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Digital marketing and strategy specialists",
+    "ko": "디지털 마케팅·전략 전문가",
+    "net": 18,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Marketing professionals",
+    "ko": "마케팅 전문가",
+    "net": 0,
+    "r": 3,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 16,
+  "n_near": 5,
+  "n_near_fast": 2
+ },
+ "Devops engineer": {
+  "en": "Devops engineer",
+  "ko": "데브옵스 엔지니어",
+  "net": 18,
+  "picks": [
+   {
+    "en": "Internet of things specialists",
+    "ko": "사물인터넷(IoT) 전문가",
+    "net": 35,
+    "r": 2.3,
+    "tier": "very close"
+   },
+   {
+    "en": "Full stack engineers",
+    "ko": "풀스택 엔지니어",
+    "net": 32,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Digital transformation specialists",
+    "ko": "디지털 전환 전문가",
+    "net": 25,
+    "r": 3,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Blockchain developers",
+    "ko": "블록체인 개발자",
+    "net": 21,
+    "r": 11.7,
+    "tier": "distant"
+   },
+   {
+    "en": "UI and UX designers",
+    "ko": "UI·UX 디자이너",
+    "net": 3,
+    "r": 13.5,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Full stack engineers",
+    "ko": "풀스택 엔지니어",
+    "net": 32,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Internet of things specialists",
+    "ko": "사물인터넷(IoT) 전문가",
+    "net": 35,
+    "r": 2.3,
+    "tier": "very close"
+   },
+   {
+    "en": "System engineers",
+    "ko": "시스템 엔지니어",
+    "net": 18,
+    "r": 2.3,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 22,
+  "n_near": 13,
+  "n_near_fast": 9
+ },
+ "Media and communication workers": {
+  "en": "Media and communication workers",
+  "ko": "미디어·커뮤니케이션 종사자",
+  "net": 18,
+  "picks": [
+   {
+    "en": "Public relations professionals",
+    "ko": "홍보(PR) 전문가",
+    "net": 19,
+    "r": 9,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Broadcasting technicians",
+    "ko": "방송 기술자",
+    "net": 29,
+    "r": 12,
+    "tier": "distant"
+   },
+   {
+    "en": "Online learning managers",
+    "ko": "온라인 교육 매니저",
+    "net": 8,
+    "r": 13,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "University and higher education teachers",
+    "ko": "대학 교수·강사",
+    "net": 12,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Writers and authors",
+    "ko": "작가",
+    "net": 3,
+    "r": 6,
+    "tier": "close"
+   },
+   {
+    "en": "Secondary education teachers",
+    "ko": "중등 교사",
+    "net": 7,
+    "r": 8,
+    "tier": "close"
+   }
+  ],
+  "n_related": 21,
+  "n_near": 5,
+  "n_near_fast": 2
+ },
+ "Industrial engineers": {
+  "en": "Industrial engineers",
+  "ko": "산업공학 엔지니어",
+  "net": 18,
+  "picks": [
+   {
+    "en": "Process automation specialists",
+    "ko": "공정 자동화 전문가",
+    "net": 43,
+    "r": 7,
+    "tier": "close"
+   },
+   {
+    "en": "Autonomous and electric vehicle specialists",
+    "ko": "자율주행·전기차 전문가",
+    "net": 28,
+    "r": 7,
+    "tier": "close"
+   },
+   {
+    "en": "Energy engineers",
+    "ko": "에너지 엔지니어",
+    "net": 22,
+    "r": 8,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Project managers",
+    "ko": "프로젝트 매니저",
+    "net": 14,
+    "r": 15,
+    "tier": "distant"
+   },
+   {
+    "en": "Assembly and factory workers",
+    "ko": "조립·공장 노동자",
+    "net": 3,
+    "r": 17,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Drafters, engineering technicians, and mapping technicians",
+    "ko": "제도사·공학 기술자·지도 제작 기술자",
+    "net": 6,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Manufacturing, mining, construction, and distribution managers",
+    "ko": "제조·광업·건설·유통 관리자",
+    "net": 7,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Product managers",
+    "ko": "프로덕트 매니저",
+    "net": 11,
+    "r": 3,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 11,
+  "n_near": 9,
+  "n_near_fast": 7
+ },
+ "Civil engineers": {
+  "en": "Civil engineers",
+  "ko": "토목 엔지니어",
+  "net": 18,
+  "picks": [
+   {
+    "en": "Environmental engineers",
+    "ko": "환경 엔지니어",
+    "net": 25,
+    "r": 6,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Industrial engineers",
+    "ko": "산업공학 엔지니어",
+    "net": 18,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Solar energy installation and system engineers",
+    "ko": "태양광 설치·시스템 엔지니어",
+    "net": 26,
+    "r": 12,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Drafters, engineering technicians, and mapping technicians",
+    "ko": "제도사·공학 기술자·지도 제작 기술자",
+    "net": 6,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Manufacturing, mining, construction, and distribution managers",
+    "ko": "제조·광업·건설·유통 관리자",
+    "net": 7,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Environmental engineers",
+    "ko": "환경 엔지니어",
+    "net": 25,
+    "r": 6,
+    "tier": "close"
+   }
+  ],
+  "n_related": 10,
+  "n_near": 4,
+  "n_near_fast": 2
+ },
+ "System engineers": {
+  "en": "System engineers",
+  "ko": "시스템 엔지니어",
+  "net": 18,
+  "picks": [
+   {
+    "en": "Internet of things specialists",
+    "ko": "사물인터넷(IoT) 전문가",
+    "net": 35,
+    "r": 2.5,
+    "tier": "very close"
+   },
+   {
+    "en": "Full stack engineers",
+    "ko": "풀스택 엔지니어",
+    "net": 32,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Fintech engineers",
+    "ko": "핀테크 엔지니어",
+    "net": 24,
+    "r": 1,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Blockchain developers",
+    "ko": "블록체인 개발자",
+    "net": 21,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "ICT operations and user support technicians",
+    "ko": "IT 운영·사용자 지원 기술자",
+    "net": 8,
+    "r": 12,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Devops engineer",
+    "ko": "데브옵스 엔지니어",
+    "net": 18,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Fintech engineers",
+    "ko": "핀테크 엔지니어",
+    "net": 24,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Full stack engineers",
+    "ko": "풀스택 엔지니어",
+    "net": 32,
+    "r": 1,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 22,
+  "n_near": 12,
+  "n_near_fast": 9
+ },
+ "Digital marketing and strategy specialists": {
+  "en": "Digital marketing and strategy specialists",
+  "ko": "디지털 마케팅·전략 전문가",
+  "net": 18,
+  "picks": [
+   {
+    "en": "AI and machine learning specialists",
+    "ko": "AI·머신러닝 전문가",
+    "net": 38,
+    "r": 8,
+    "tier": "close"
+   },
+   {
+    "en": "Full stack engineers",
+    "ko": "풀스택 엔지니어",
+    "net": 32,
+    "r": 6,
+    "tier": "close"
+   },
+   {
+    "en": "Big data specialists",
+    "ko": "빅데이터 전문가",
+    "net": 31,
+    "r": 8,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Digital transformation specialists",
+    "ko": "디지털 전환 전문가",
+    "net": 25,
+    "r": 10.5,
+    "tier": "distant"
+   },
+   {
+    "en": "Sales, account, and relationship managers",
+    "ko": "영업·고객 관리 매니저",
+    "net": 14,
+    "r": 11.5,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "UI and UX designers",
+    "ko": "UI·UX 디자이너",
+    "net": 3,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Marketing professionals",
+    "ko": "마케팅 전문가",
+    "net": 0,
+    "r": 1.5,
+    "tier": "very close"
+   },
+   {
+    "en": "Product managers",
+    "ko": "프로덕트 매니저",
+    "net": 11,
+    "r": 2,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 29,
+  "n_near": 16,
+  "n_near_fast": 8
+ },
+ "Health technologists and technicians": {
+  "en": "Health technologists and technicians",
+  "ko": "보건의료 기술직",
+  "net": 17,
+  "picks": [],
+  "far": [
+   {
+    "en": "Specialist medical practitioners",
+    "ko": "전문의",
+    "net": 12,
+    "r": 11.2,
+    "tier": "distant"
+   },
+   {
+    "en": "Life scientists",
+    "ko": "생명과학자",
+    "net": 14,
+    "r": 11.5,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Specialist medical practitioners",
+    "ko": "전문의",
+    "net": 12,
+    "r": 11.2,
+    "tier": "distant"
+   },
+   {
+    "en": "Life scientists",
+    "ko": "생명과학자",
+    "net": 14,
+    "r": 11.5,
+    "tier": "distant"
+   }
+  ],
+  "n_related": 2,
+  "n_near": 0,
+  "n_near_fast": 0
+ },
+ "Chefs and cooks": {
+  "en": "Chefs and cooks",
+  "ko": "요리사·조리사",
+  "net": 17,
+  "picks": [
+   {
+    "en": "Food processing workers",
+    "ko": "식품 가공 종사자",
+    "net": 10,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Hotel and restaurant managers",
+    "ko": "호텔·레스토랑 관리자",
+    "net": 13,
+    "r": 9,
+    "tier": "close"
+   },
+   {
+    "en": "Food and beverage serving workers",
+    "ko": "식음료 서빙 종사자",
+    "net": 7,
+    "r": 9.7,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Baristas",
+    "ko": "바리스타",
+    "net": 7,
+    "r": 16.3,
+    "tier": "distant"
+   },
+   {
+    "en": "Agricultural workers",
+    "ko": "농업 종사자",
+    "net": 8,
+    "r": 19,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Food processing workers",
+    "ko": "식품 가공 종사자",
+    "net": 10,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Hotel and restaurant managers",
+    "ko": "호텔·레스토랑 관리자",
+    "net": 13,
+    "r": 9,
+    "tier": "close"
+   },
+   {
+    "en": "Food and beverage serving workers",
+    "ko": "식음료 서빙 종사자",
+    "net": 7,
+    "r": 9.7,
+    "tier": "close"
+   }
+  ],
+  "n_related": 5,
+  "n_near": 3,
+  "n_near_fast": 2
+ },
+ "Risk management specialists": {
+  "en": "Risk management specialists",
+  "ko": "리스크 관리 전문가",
+  "net": 17,
+  "picks": [
+   {
+    "en": "Digital transformation specialists",
+    "ko": "디지털 전환 전문가",
+    "net": 25,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Fintech engineers",
+    "ko": "핀테크 엔지니어",
+    "net": 24,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Data analysts and scientists",
+    "ko": "데이터 분석가·데이터 과학자",
+    "net": 25,
+    "r": 10,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Regulatory and government associate professionals",
+    "ko": "정부 규제·행정 실무자",
+    "net": 4,
+    "r": 13,
+    "tier": "distant"
+   },
+   {
+    "en": "Digital marketing and strategy specialists",
+    "ko": "디지털 마케팅·전략 전문가",
+    "net": 18,
+    "r": 20,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Fintech engineers",
+    "ko": "핀테크 엔지니어",
+    "net": 24,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Securities and finance dealers and brokers",
+    "ko": "증권·금융 딜러·브로커",
+    "net": 9,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Financial analysts",
+    "ko": "재무 분석가",
+    "net": 0,
+    "r": 2,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 17,
+  "n_near": 12,
+  "n_near_fast": 7
+ },
+ "Personal care workers": {
+  "en": "Personal care workers",
+  "ko": "돌봄 종사자",
+  "net": 17,
+  "picks": [
+   {
+    "en": "Social work and counselling professionals",
+    "ko": "사회복지사·상담 전문가",
+    "net": 20,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Nurses",
+    "ko": "간호사",
+    "net": 33,
+    "r": 6.7,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Generalist medical practitioners",
+    "ko": "일반의",
+    "net": 13,
+    "r": 16,
+    "tier": "distant"
+   },
+   {
+    "en": "Specialist medical practitioners",
+    "ko": "전문의",
+    "net": 12,
+    "r": 17,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Paramedical and emergency medical technicians",
+    "ko": "응급구조사",
+    "net": 13,
+    "r": 2.5,
+    "tier": "very close"
+   },
+   {
+    "en": "Social work and counselling professionals",
+    "ko": "사회복지사·상담 전문가",
+    "net": 20,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Nurses",
+    "ko": "간호사",
+    "net": 33,
+    "r": 6.7,
+    "tier": "close"
+   }
+  ],
+  "n_related": 5,
+  "n_near": 3,
+  "n_near_fast": 3
+ },
+ "Pharmacists": {
+  "en": "Pharmacists",
+  "ko": "약사",
+  "net": 16,
+  "picks": [
+   {
+    "en": "Generalist medical practitioners",
+    "ko": "일반의",
+    "net": 13,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Specialist medical practitioners",
+    "ko": "전문의",
+    "net": 12,
+    "r": 1,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Nurses",
+    "ko": "간호사",
+    "net": 33,
+    "r": 12,
+    "tier": "distant"
+   },
+   {
+    "en": "Paramedical and emergency medical technicians",
+    "ko": "응급구조사",
+    "net": 13,
+    "r": 13,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Specialist medical practitioners",
+    "ko": "전문의",
+    "net": 12,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Generalist medical practitioners",
+    "ko": "일반의",
+    "net": 13,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Nurses",
+    "ko": "간호사",
+    "net": 33,
+    "r": 12,
+    "tier": "distant"
+   }
+  ],
+  "n_related": 4,
+  "n_near": 2,
+  "n_near_fast": 2
+ },
+ "Electrical engineers": {
+  "en": "Electrical engineers",
+  "ko": "전기 엔지니어",
+  "net": 16,
+  "picks": [
+   {
+    "en": "Energy engineers",
+    "ko": "에너지 엔지니어",
+    "net": 22,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Process automation specialists",
+    "ko": "공정 자동화 전문가",
+    "net": 43,
+    "r": 6,
+    "tier": "close"
+   },
+   {
+    "en": "Autonomous and electric vehicle specialists",
+    "ko": "자율주행·전기차 전문가",
+    "net": 28,
+    "r": 6,
+    "tier": "close"
+   }
+  ],
+  "far": [],
+  "nearest": [
+   {
+    "en": "Drafters, engineering technicians, and mapping technicians",
+    "ko": "제도사·공학 기술자·지도 제작 기술자",
+    "net": 6,
+    "r": 1.5,
+    "tier": "very close"
+   },
+   {
+    "en": "Electronics and telecommunications installers and repairers",
+    "ko": "전자·통신 설치·수리원",
+    "net": 10,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Energy engineers",
+    "ko": "에너지 엔지니어",
+    "net": 22,
+    "r": 3,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 10,
+  "n_near": 10,
+  "n_near_fast": 9
+ },
+ "Construction laborers": {
+  "en": "Construction laborers",
+  "ko": "건설 단순노무자",
+  "net": 15,
+  "picks": [
+   {
+    "en": "Construction trades workers",
+    "ko": "건설 기능공",
+    "net": 14,
+    "r": 3,
+    "tier": "very close"
+   }
+  ],
+  "far": [],
+  "nearest": [
+   {
+    "en": "Construction trades workers",
+    "ko": "건설 기능공",
+    "net": 14,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Sheet and structural metal workers",
+    "ko": "판금·철골 기능공",
+    "net": -1,
+    "r": 5,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 2,
+  "n_near": 2,
+  "n_near_fast": 1
+ },
+ "Investment fund managers": {
+  "en": "Investment fund managers",
+  "ko": "투자 펀드 매니저",
+  "net": 15,
+  "picks": [
+   {
+    "en": "Fintech engineers",
+    "ko": "핀테크 엔지니어",
+    "net": 24,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Risk management specialists",
+    "ko": "리스크 관리 전문가",
+    "net": 17,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Digital transformation specialists",
+    "ko": "디지털 전환 전문가",
+    "net": 25,
+    "r": 10,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Economists",
+    "ko": "경제학자",
+    "net": 6,
+    "r": 12,
+    "tier": "distant"
+   },
+   {
+    "en": "Mathematicians, actuaries and statisticians",
+    "ko": "수학자·보험계리사·통계학자",
+    "net": 33,
+    "r": 14,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Financial analysts",
+    "ko": "재무 분석가",
+    "net": 0,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Financial and investment advisers",
+    "ko": "금융·투자 자문가",
+    "net": 9,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Risk management specialists",
+    "ko": "리스크 관리 전문가",
+    "net": 17,
+    "r": 2,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 18,
+  "n_near": 10,
+  "n_near_fast": 5
+ },
+ "Sales, account, and relationship managers": {
+  "en": "Sales, account, and relationship managers",
+  "ko": "영업·고객 관리 매니저",
+  "net": 14,
+  "picks": [
+   {
+    "en": "Digital marketing and strategy specialists",
+    "ko": "디지털 마케팅·전략 전문가",
+    "net": 18,
+    "r": 3,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Digital transformation specialists",
+    "ko": "디지털 전환 전문가",
+    "net": 25,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Management and organisation analysts",
+    "ko": "경영·조직 분석가",
+    "net": 4,
+    "r": 11,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Marketing professionals",
+    "ko": "마케팅 전문가",
+    "net": 0,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Sales representatives, wholesale and manufacturing",
+    "ko": "도매·제조 영업 담당자",
+    "net": 11,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Product managers",
+    "ko": "프로덕트 매니저",
+    "net": 11,
+    "r": 2.5,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 23,
+  "n_near": 8,
+  "n_near_fast": 3
+ },
+ "Life scientists": {
+  "en": "Life scientists",
+  "ko": "생명과학자",
+  "net": 14,
+  "picks": [
+   {
+    "en": "Health technologists and technicians",
+    "ko": "보건의료 기술직",
+    "net": 17,
+    "r": 8.3,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Biochemical and biomedical engineers",
+    "ko": "생화학·의공학 엔지니어",
+    "net": 11,
+    "r": 12.7,
+    "tier": "distant"
+   },
+   {
+    "en": "AI and machine learning specialists",
+    "ko": "AI·머신러닝 전문가",
+    "net": 38,
+    "r": 17,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Specialist medical practitioners",
+    "ko": "전문의",
+    "net": 12,
+    "r": 6,
+    "tier": "close"
+   },
+   {
+    "en": "Health technologists and technicians",
+    "ko": "보건의료 기술직",
+    "net": 17,
+    "r": 8.3,
+    "tier": "close"
+   },
+   {
+    "en": "Biochemical and biomedical engineers",
+    "ko": "생화학·의공학 엔지니어",
+    "net": 11,
+    "r": 12.7,
+    "tier": "distant"
+   }
+  ],
+  "n_related": 6,
+  "n_near": 2,
+  "n_near_fast": 2
+ },
+ "Construction trades workers": {
+  "en": "Construction trades workers",
+  "ko": "건설 기능공",
+  "net": 14,
+  "picks": [
+   {
+    "en": "Home appliance installers and repairers",
+    "ko": "가전제품 설치·수리원",
+    "net": 10,
+    "r": 7,
+    "tier": "close"
+   },
+   {
+    "en": "Electronics and telecommunications installers and repairers",
+    "ko": "전자·통신 설치·수리원",
+    "net": 10,
+    "r": 10,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Construction laborers",
+    "ko": "건설 단순노무자",
+    "net": 15,
+    "r": 10.2,
+    "tier": "distant"
+   },
+   {
+    "en": "Renewable energy technicians",
+    "ko": "재생에너지 기술자",
+    "net": 19,
+    "r": 14,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Home appliance installers and repairers",
+    "ko": "가전제품 설치·수리원",
+    "net": 10,
+    "r": 7,
+    "tier": "close"
+   },
+   {
+    "en": "Electronics and telecommunications installers and repairers",
+    "ko": "전자·통신 설치·수리원",
+    "net": 10,
+    "r": 10,
+    "tier": "close"
+   },
+   {
+    "en": "Construction laborers",
+    "ko": "건설 단순노무자",
+    "net": 15,
+    "r": 10.2,
+    "tier": "distant"
+   }
+  ],
+  "n_related": 7,
+  "n_near": 2,
+  "n_near_fast": 2
+ },
+ "Organisational development specialists": {
+  "en": "Organisational development specialists",
+  "ko": "조직개발 전문가",
+  "net": 14,
+  "picks": [
+   {
+    "en": "AI and machine learning specialists",
+    "ko": "AI·머신러닝 전문가",
+    "net": 38,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Big data specialists",
+    "ko": "빅데이터 전문가",
+    "net": 31,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Data analysts and scientists",
+    "ko": "데이터 분석가·데이터 과학자",
+    "net": 25,
+    "r": 3,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Risk management specialists",
+    "ko": "리스크 관리 전문가",
+    "net": 17,
+    "r": 17,
+    "tier": "distant"
+   },
+   {
+    "en": "Digital marketing and strategy specialists",
+    "ko": "디지털 마케팅·전략 전문가",
+    "net": 18,
+    "r": 20,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Online learning managers",
+    "ko": "온라인 교육 매니저",
+    "net": 8,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "AI and machine learning specialists",
+    "ko": "AI·머신러닝 전문가",
+    "net": 38,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Big data specialists",
+    "ko": "빅데이터 전문가",
+    "net": 31,
+    "r": 3,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 20,
+  "n_near": 16,
+  "n_near_fast": 10
+ },
+ "Project managers": {
+  "en": "Project managers",
+  "ko": "프로젝트 매니저",
+  "net": 14,
+  "picks": [
+   {
+    "en": "Digital transformation specialists",
+    "ko": "디지털 전환 전문가",
+    "net": 25,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Full stack engineers",
+    "ko": "풀스택 엔지니어",
+    "net": 32,
+    "r": 8,
+    "tier": "close"
+   },
+   {
+    "en": "Big data specialists",
+    "ko": "빅데이터 전문가",
+    "net": 31,
+    "r": 10,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "System engineers",
+    "ko": "시스템 엔지니어",
+    "net": 18,
+    "r": 10.5,
+    "tier": "distant"
+   },
+   {
+    "en": "Internet of things specialists",
+    "ko": "사물인터넷(IoT) 전문가",
+    "net": 35,
+    "r": 11.5,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Digital transformation specialists",
+    "ko": "디지털 전환 전문가",
+    "net": 25,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Management and organisation analysts",
+    "ko": "경영·조직 분석가",
+    "net": 4,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Organisational development specialists",
+    "ko": "조직개발 전문가",
+    "net": 14,
+    "r": 2,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 21,
+  "n_near": 15,
+  "n_near_fast": 9
+ },
+ "Supply chain and logistics specialists": {
+  "en": "Supply chain and logistics specialists",
+  "ko": "공급망·물류 전문가",
+  "net": 14,
+  "picks": [
+   {
+    "en": "Digital transformation specialists",
+    "ko": "디지털 전환 전문가",
+    "net": 25,
+    "r": 8.5,
+    "tier": "close"
+   },
+   {
+    "en": "Industrial engineers",
+    "ko": "산업공학 엔지니어",
+    "net": 18,
+    "r": 8,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Drafters, engineering technicians, and mapping technicians",
+    "ko": "제도사·공학 기술자·지도 제작 기술자",
+    "net": 6,
+    "r": 12,
+    "tier": "distant"
+   },
+   {
+    "en": "Autonomous and electric vehicle specialists",
+    "ko": "자율주행·전기차 전문가",
+    "net": 28,
+    "r": 13,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Manufacturing, mining, construction, and distribution managers",
+    "ko": "제조·광업·건설·유통 관리자",
+    "net": 7,
+    "r": 3.3,
+    "tier": "very close"
+   },
+   {
+    "en": "Material-recording and stock-keeping clerks",
+    "ko": "자재·재고 기록 사무원",
+    "net": -25,
+    "r": 7.5,
+    "tier": "close"
+   },
+   {
+    "en": "Industrial engineers",
+    "ko": "산업공학 엔지니어",
+    "net": 18,
+    "r": 8,
+    "tier": "close"
+   }
+  ],
+  "n_related": 26,
+  "n_near": 10,
+  "n_near_fast": 6
+ },
+ "Architects and surveyors": {
+  "en": "Architects and surveyors",
+  "ko": "건축가·측량사",
+  "net": 14,
+  "picks": [
+   {
+    "en": "Civil engineers",
+    "ko": "토목 엔지니어",
+    "net": 18,
+    "r": 3.7,
+    "tier": "very close"
+   },
+   {
+    "en": "Industrial engineers",
+    "ko": "산업공학 엔지니어",
+    "net": 18,
+    "r": 7,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Sustainability specialists",
+    "ko": "지속가능성 전문가",
+    "net": 22,
+    "r": 12.5,
+    "tier": "distant"
+   },
+   {
+    "en": "Environmental protection professionals",
+    "ko": "환경보호 전문가",
+    "net": 10,
+    "r": 13,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Civil engineers",
+    "ko": "토목 엔지니어",
+    "net": 18,
+    "r": 3.7,
+    "tier": "very close"
+   },
+   {
+    "en": "Drafters, engineering technicians, and mapping technicians",
+    "ko": "제도사·공학 기술자·지도 제작 기술자",
+    "net": 6,
+    "r": 5.3,
+    "tier": "close"
+   },
+   {
+    "en": "Industrial engineers",
+    "ko": "산업공학 엔지니어",
+    "net": 18,
+    "r": 7,
+    "tier": "close"
+   }
+  ],
+  "n_related": 12,
+  "n_near": 6,
+  "n_near_fast": 3
+ },
+ "Strategic advisors": {
+  "en": "Strategic advisors",
+  "ko": "전략 자문가",
+  "net": 14,
+  "picks": [
+   {
+    "en": "AI and machine learning specialists",
+    "ko": "AI·머신러닝 전문가",
+    "net": 38,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Big data specialists",
+    "ko": "빅데이터 전문가",
+    "net": 31,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Data analysts and scientists",
+    "ko": "데이터 분석가·데이터 과학자",
+    "net": 25,
+    "r": 3,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Risk management specialists",
+    "ko": "리스크 관리 전문가",
+    "net": 17,
+    "r": 17,
+    "tier": "distant"
+   },
+   {
+    "en": "Digital marketing and strategy specialists",
+    "ko": "디지털 마케팅·전략 전문가",
+    "net": 18,
+    "r": 20,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Project managers",
+    "ko": "프로젝트 매니저",
+    "net": 14,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "AI and machine learning specialists",
+    "ko": "AI·머신러닝 전문가",
+    "net": 38,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Big data specialists",
+    "ko": "빅데이터 전문가",
+    "net": 31,
+    "r": 3,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 12,
+  "n_near": 8,
+  "n_near_fast": 7
+ },
+ "Paramedical and emergency medical technicians": {
+  "en": "Paramedical and emergency medical technicians",
+  "ko": "응급구조사",
+  "net": 13,
+  "picks": [
+   {
+    "en": "Nurses",
+    "ko": "간호사",
+    "net": 33,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Personal care workers",
+    "ko": "돌봄 종사자",
+    "net": 17,
+    "r": 8,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Specialist medical practitioners",
+    "ko": "전문의",
+    "net": 12,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Generalist medical practitioners",
+    "ko": "일반의",
+    "net": 13,
+    "r": 19,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Nurses",
+    "ko": "간호사",
+    "net": 33,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Personal care workers",
+    "ko": "돌봄 종사자",
+    "net": 17,
+    "r": 8,
+    "tier": "close"
+   },
+   {
+    "en": "Specialist medical practitioners",
+    "ko": "전문의",
+    "net": 12,
+    "r": 11,
+    "tier": "distant"
+   }
+  ],
+  "n_related": 4,
+  "n_near": 2,
+  "n_near_fast": 2
+ },
+ "Hotel and restaurant managers": {
+  "en": "Hotel and restaurant managers",
+  "ko": "호텔·레스토랑 관리자",
+  "net": 13,
+  "picks": [
+   {
+    "en": "Chefs and cooks",
+    "ko": "요리사·조리사",
+    "net": 17,
+    "r": 1,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Food and beverage serving workers",
+    "ko": "식음료 서빙 종사자",
+    "net": 7,
+    "r": 12,
+    "tier": "distant"
+   },
+   {
+    "en": "Food processing workers",
+    "ko": "식품 가공 종사자",
+    "net": 10,
+    "r": 14,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Chefs and cooks",
+    "ko": "요리사·조리사",
+    "net": 17,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Concierges",
+    "ko": "컨시어지",
+    "net": 2,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Business services and administration managers",
+    "ko": "경영지원·행정 관리자",
+    "net": -4,
+    "r": 4,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 8,
+  "n_near": 5,
+  "n_near_fast": 1
+ },
+ "Chemical engineers": {
+  "en": "Chemical engineers",
+  "ko": "화학 엔지니어",
+  "net": 13,
+  "picks": [
+   {
+    "en": "Process automation specialists",
+    "ko": "공정 자동화 전문가",
+    "net": 43,
+    "r": 10,
+    "tier": "close"
+   },
+   {
+    "en": "Autonomous and electric vehicle specialists",
+    "ko": "자율주행·전기차 전문가",
+    "net": 28,
+    "r": 10,
+    "tier": "close"
+   },
+   {
+    "en": "Industrial engineers",
+    "ko": "산업공학 엔지니어",
+    "net": 18,
+    "r": 6,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Chemical processing plant operators",
+    "ko": "화학 공정 설비 운전원",
+    "net": 12,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Drafters, engineering technicians, and mapping technicians",
+    "ko": "제도사·공학 기술자·지도 제작 기술자",
+    "net": 6,
+    "r": 12,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Industrial engineers",
+    "ko": "산업공학 엔지니어",
+    "net": 18,
+    "r": 6,
+    "tier": "close"
+   },
+   {
+    "en": "Mechanical engineers",
+    "ko": "기계 엔지니어",
+    "net": 11,
+    "r": 8,
+    "tier": "close"
+   },
+   {
+    "en": "Autonomous and electric vehicle specialists",
+    "ko": "자율주행·전기차 전문가",
+    "net": 28,
+    "r": 10,
+    "tier": "close"
+   }
+  ],
+  "n_related": 6,
+  "n_near": 4,
+  "n_near_fast": 4
+ },
+ "Generalist medical practitioners": {
+  "en": "Generalist medical practitioners",
+  "ko": "일반의",
+  "net": 13,
+  "picks": [
+   {
+    "en": "Specialist medical practitioners",
+    "ko": "전문의",
+    "net": 12,
+    "r": 1,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Psychologists and psychiatrists",
+    "ko": "심리학자·정신과 의사",
+    "net": 10,
+    "r": 12.5,
+    "tier": "distant"
+   },
+   {
+    "en": "Nurses",
+    "ko": "간호사",
+    "net": 33,
+    "r": 16,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Specialist medical practitioners",
+    "ko": "전문의",
+    "net": 12,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Psychologists and psychiatrists",
+    "ko": "심리학자·정신과 의사",
+    "net": 10,
+    "r": 12.5,
+    "tier": "distant"
+   },
+   {
+    "en": "Nurses",
+    "ko": "간호사",
+    "net": 33,
+    "r": 16,
+    "tier": "distant"
+   }
+  ],
+  "n_related": 3,
+  "n_near": 1,
+  "n_near_fast": 1
+ },
+ "Specialist medical practitioners": {
+  "en": "Specialist medical practitioners",
+  "ko": "전문의",
+  "net": 12,
+  "picks": [
+   {
+    "en": "Health technologists and technicians",
+    "ko": "보건의료 기술직",
+    "net": 17,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Paramedical and emergency medical technicians",
+    "ko": "응급구조사",
+    "net": 13,
+    "r": 6,
+    "tier": "close"
+   },
+   {
+    "en": "Generalist medical practitioners",
+    "ko": "일반의",
+    "net": 13,
+    "r": 6.3,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Life scientists",
+    "ko": "생명과학자",
+    "net": 14,
+    "r": 13,
+    "tier": "distant"
+   },
+   {
+    "en": "Nurses",
+    "ko": "간호사",
+    "net": 33,
+    "r": 16.3,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Health technologists and technicians",
+    "ko": "보건의료 기술직",
+    "net": 17,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Paramedical and emergency medical technicians",
+    "ko": "응급구조사",
+    "net": 13,
+    "r": 6,
+    "tier": "close"
+   },
+   {
+    "en": "Generalist medical practitioners",
+    "ko": "일반의",
+    "net": 13,
+    "r": 6.3,
+    "tier": "close"
+   }
+  ],
+  "n_related": 6,
+  "n_near": 4,
+  "n_near_fast": 4
+ },
+ "Chemical processing plant operators": {
+  "en": "Chemical processing plant operators",
+  "ko": "화학 공정 설비 운전원",
+  "net": 12,
+  "picks": [
+   {
+    "en": "Petroleum and natural gas refining plant operators",
+    "ko": "석유·가스 정제 설비 운전원",
+    "net": 10,
+    "r": 7,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Chemical engineers",
+    "ko": "화학 엔지니어",
+    "net": 13,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Power production plant operators",
+    "ko": "발전소 운전원",
+    "net": 19,
+    "r": 11.5,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Petroleum and natural gas refining plant operators",
+    "ko": "석유·가스 정제 설비 운전원",
+    "net": 10,
+    "r": 7,
+    "tier": "close"
+   },
+   {
+    "en": "Chemical engineers",
+    "ko": "화학 엔지니어",
+    "net": 13,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Power production plant operators",
+    "ko": "발전소 운전원",
+    "net": 19,
+    "r": 11.5,
+    "tier": "distant"
+   }
+  ],
+  "n_related": 4,
+  "n_near": 1,
+  "n_near_fast": 1
+ },
+ "Food scientists and technologists": {
+  "en": "Food scientists and technologists",
+  "ko": "식품 과학자·기술자",
+  "net": 12,
+  "picks": [
+   {
+    "en": "Life scientists",
+    "ko": "생명과학자",
+    "net": 14,
+    "r": 8.5,
+    "tier": "close"
+   },
+   {
+    "en": "Chemical engineers",
+    "ko": "화학 엔지니어",
+    "net": 13,
+    "r": 10,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Food processing workers",
+    "ko": "식품 가공 종사자",
+    "net": 10,
+    "r": 13,
+    "tier": "distant"
+   },
+   {
+    "en": "Drafters, engineering technicians, and mapping technicians",
+    "ko": "제도사·공학 기술자·지도 제작 기술자",
+    "net": 6,
+    "r": 13.5,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Life scientists",
+    "ko": "생명과학자",
+    "net": 14,
+    "r": 8.5,
+    "tier": "close"
+   },
+   {
+    "en": "Chemical engineers",
+    "ko": "화학 엔지니어",
+    "net": 13,
+    "r": 10,
+    "tier": "close"
+   },
+   {
+    "en": "Food processing workers",
+    "ko": "식품 가공 종사자",
+    "net": 10,
+    "r": 13,
+    "tier": "distant"
+   }
+  ],
+  "n_related": 9,
+  "n_near": 2,
+  "n_near_fast": 2
+ },
+ "University and higher education teachers": {
+  "en": "University and higher education teachers",
+  "ko": "대학 교수·강사",
+  "net": 12,
+  "picks": [
+   {
+    "en": "AI and machine learning specialists",
+    "ko": "AI·머신러닝 전문가",
+    "net": 38,
+    "r": 8,
+    "tier": "close"
+   },
+   {
+    "en": "Internet of things specialists",
+    "ko": "사물인터넷(IoT) 전문가",
+    "net": 35,
+    "r": 9,
+    "tier": "close"
+   },
+   {
+    "en": "Full stack engineers",
+    "ko": "풀스택 엔지니어",
+    "net": 32,
+    "r": 6,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Medical and health services manager",
+    "ko": "의료·보건 서비스 관리자",
+    "net": 11,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Secondary education teachers",
+    "ko": "중등 교사",
+    "net": 7,
+    "r": 12.3,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Economists",
+    "ko": "경제학자",
+    "net": 6,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Devops engineer",
+    "ko": "데브옵스 엔지니어",
+    "net": 18,
+    "r": 6,
+    "tier": "close"
+   },
+   {
+    "en": "Fintech engineers",
+    "ko": "핀테크 엔지니어",
+    "net": 24,
+    "r": 6,
+    "tier": "close"
+   }
+  ],
+  "n_related": 25,
+  "n_near": 9,
+  "n_near_fast": 6
+ },
+ "Arbitrators, mediators, and conciliators": {
+  "en": "Arbitrators, mediators, and conciliators",
+  "ko": "중재인·조정인",
+  "net": 11,
+  "picks": [
+   {
+    "en": "Social work and counselling professionals",
+    "ko": "사회복지사·상담 전문가",
+    "net": 20,
+    "r": 8,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Managing directors and chief executives",
+    "ko": "대표이사·최고경영자",
+    "net": 3,
+    "r": 13,
+    "tier": "distant"
+   },
+   {
+    "en": "Digital transformation specialists",
+    "ko": "디지털 전환 전문가",
+    "net": 25,
+    "r": 18,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Lawyers",
+    "ko": "변호사",
+    "net": 1,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Judicial law clerks",
+    "ko": "법원 재판 연구원",
+    "net": 4,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Claims adjusters, examiners, and investigators",
+    "ko": "손해사정사·보험 조사원",
+    "net": 3,
+    "r": 7,
+    "tier": "close"
+   }
+  ],
+  "n_related": 13,
+  "n_near": 4,
+  "n_near_fast": 1
+ },
+ "Medical and health services manager": {
+  "en": "Medical and health services manager",
+  "ko": "의료·보건 서비스 관리자",
+  "net": 11,
+  "picks": [
+   {
+    "en": "University and higher education teachers",
+    "ko": "대학 교수·강사",
+    "net": 12,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Digital transformation specialists",
+    "ko": "디지털 전환 전문가",
+    "net": 25,
+    "r": 6,
+    "tier": "close"
+   },
+   {
+    "en": "Organisational development specialists",
+    "ko": "조직개발 전문가",
+    "net": 14,
+    "r": 6,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Nurses",
+    "ko": "간호사",
+    "net": 33,
+    "r": 17,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "University and higher education teachers",
+    "ko": "대학 교수·강사",
+    "net": 12,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Digital transformation specialists",
+    "ko": "디지털 전환 전문가",
+    "net": 25,
+    "r": 6,
+    "tier": "close"
+   },
+   {
+    "en": "Management and organisation analysts",
+    "ko": "경영·조직 분석가",
+    "net": 4,
+    "r": 6,
+    "tier": "close"
+   }
+  ],
+  "n_related": 8,
+  "n_near": 6,
+  "n_near_fast": 5
+ },
+ "Biochemical and biomedical engineers": {
+  "en": "Biochemical and biomedical engineers",
+  "ko": "생화학·의공학 엔지니어",
+  "net": 11,
+  "picks": [
+   {
+    "en": "Life scientists",
+    "ko": "생명과학자",
+    "net": 14,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "AI and machine learning specialists",
+    "ko": "AI·머신러닝 전문가",
+    "net": 38,
+    "r": 7,
+    "tier": "close"
+   },
+   {
+    "en": "Big data specialists",
+    "ko": "빅데이터 전문가",
+    "net": 31,
+    "r": 7,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Health technologists and technicians",
+    "ko": "보건의료 기술직",
+    "net": 17,
+    "r": 11,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Life scientists",
+    "ko": "생명과학자",
+    "net": 14,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "AI and machine learning specialists",
+    "ko": "AI·머신러닝 전문가",
+    "net": 38,
+    "r": 7,
+    "tier": "close"
+   },
+   {
+    "en": "Big data specialists",
+    "ko": "빅데이터 전문가",
+    "net": 31,
+    "r": 7,
+    "tier": "close"
+   }
+  ],
+  "n_related": 7,
+  "n_near": 6,
+  "n_near_fast": 5
+ },
+ "Sales representatives, wholesale and manufacturing": {
+  "en": "Sales representatives, wholesale and manufacturing",
+  "ko": "도매·제조 영업 담당자",
+  "net": 11,
+  "picks": [
+   {
+    "en": "Sales, account, and relationship managers",
+    "ko": "영업·고객 관리 매니저",
+    "net": 14,
+    "r": 4.5,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Supply chain and logistics specialists",
+    "ko": "공급망·물류 전문가",
+    "net": 14,
+    "r": 15.5,
+    "tier": "distant"
+   },
+   {
+    "en": "Industrial engineers",
+    "ko": "산업공학 엔지니어",
+    "net": 18,
+    "r": 16,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Sales and purchasing agents and brokers",
+    "ko": "판매·구매 대리인·중개인",
+    "net": 5,
+    "r": 2.5,
+    "tier": "very close"
+   },
+   {
+    "en": "Manufacturing, mining, construction, and distribution managers",
+    "ko": "제조·광업·건설·유통 관리자",
+    "net": 7,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Product managers",
+    "ko": "프로덕트 매니저",
+    "net": 11,
+    "r": 4,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 12,
+  "n_near": 5,
+  "n_near_fast": 2
+ },
+ "Heavy truck and bus drivers": {
+  "en": "Heavy truck and bus drivers",
+  "ko": "대형 트럭·버스 운전기사",
+  "net": 11,
+  "picks": [
+   {
+    "en": "Mechanics",
+    "ko": "정비사",
+    "net": 11,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Car, van and motorcycle drivers",
+    "ko": "승용차·승합차·오토바이 운전기사",
+    "net": 5,
+    "r": 3.7,
+    "tier": "very close"
+   },
+   {
+    "en": "Light truck or delivery services drivers",
+    "ko": "소형 트럭·배송 기사",
+    "net": 11,
+    "r": 6,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Paramedical and emergency medical technicians",
+    "ko": "응급구조사",
+    "net": 13,
+    "r": 20,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Car, van and motorcycle drivers",
+    "ko": "승용차·승합차·오토바이 운전기사",
+    "net": 5,
+    "r": 3.7,
+    "tier": "very close"
+   },
+   {
+    "en": "Mechanics",
+    "ko": "정비사",
+    "net": 11,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Light truck or delivery services drivers",
+    "ko": "소형 트럭·배송 기사",
+    "net": 11,
+    "r": 6,
+    "tier": "close"
+   }
+  ],
+  "n_related": 5,
+  "n_near": 4,
+  "n_near_fast": 2
+ },
+ "Product managers": {
+  "en": "Product managers",
+  "ko": "프로덕트 매니저",
+  "net": 11,
+  "picks": [
+   {
+    "en": "Digital marketing and strategy specialists",
+    "ko": "디지털 마케팅·전략 전문가",
+    "net": 18,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Sales, account, and relationship managers",
+    "ko": "영업·고객 관리 매니저",
+    "net": 14,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Data analysts and scientists",
+    "ko": "데이터 분석가·데이터 과학자",
+    "net": 25,
+    "r": 6,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Industrial engineers",
+    "ko": "산업공학 엔지니어",
+    "net": 18,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Sales and purchasing agents and brokers",
+    "ko": "판매·구매 대리인·중개인",
+    "net": 5,
+    "r": 11,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Digital marketing and strategy specialists",
+    "ko": "디지털 마케팅·전략 전문가",
+    "net": 18,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Marketing professionals",
+    "ko": "마케팅 전문가",
+    "net": 0,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Sales, account, and relationship managers",
+    "ko": "영업·고객 관리 매니저",
+    "net": 14,
+    "r": 2,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 27,
+  "n_near": 11,
+  "n_near_fast": 6
+ },
+ "Mechanical engineers": {
+  "en": "Mechanical engineers",
+  "ko": "기계 엔지니어",
+  "net": 11,
+  "picks": [
+   {
+    "en": "Process automation specialists",
+    "ko": "공정 자동화 전문가",
+    "net": 43,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Autonomous and electric vehicle specialists",
+    "ko": "자율주행·전기차 전문가",
+    "net": 28,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Energy engineers",
+    "ko": "에너지 엔지니어",
+    "net": 22,
+    "r": 2,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Mechanics",
+    "ko": "정비사",
+    "net": 11,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Assembly and factory workers",
+    "ko": "조립·공장 노동자",
+    "net": 3,
+    "r": 12,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Electrical engineers",
+    "ko": "전기 엔지니어",
+    "net": 16,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Energy engineers",
+    "ko": "에너지 엔지니어",
+    "net": 22,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Drafters, engineering technicians, and mapping technicians",
+    "ko": "제도사·공학 기술자·지도 제작 기술자",
+    "net": 6,
+    "r": 3,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 9,
+  "n_near": 6,
+  "n_near_fast": 5
+ },
+ "Light truck or delivery services drivers": {
+  "en": "Light truck or delivery services drivers",
+  "ko": "소형 트럭·배송 기사",
+  "net": 11,
+  "picks": [
+   {
+    "en": "Heavy truck and bus drivers",
+    "ko": "대형 트럭·버스 운전기사",
+    "net": 11,
+    "r": 4.5,
+    "tier": "very close"
+   },
+   {
+    "en": "Car, van and motorcycle drivers",
+    "ko": "승용차·승합차·오토바이 운전기사",
+    "net": 5,
+    "r": 4,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Sales and purchasing agents and brokers",
+    "ko": "판매·구매 대리인·중개인",
+    "net": 5,
+    "r": 14,
+    "tier": "distant"
+   },
+   {
+    "en": "Transportation inspectors",
+    "ko": "운송 검사원",
+    "net": 4,
+    "r": 15,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Street and door-to-door sales workers",
+    "ko": "방문·노점 판매원",
+    "net": -14,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Car, van and motorcycle drivers",
+    "ko": "승용차·승합차·오토바이 운전기사",
+    "net": 5,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Heavy truck and bus drivers",
+    "ko": "대형 트럭·버스 운전기사",
+    "net": 11,
+    "r": 4.5,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 12,
+  "n_near": 6,
+  "n_near_fast": 1
+ },
+ "Mechanics": {
+  "en": "Mechanics",
+  "ko": "정비사",
+  "net": 11,
+  "picks": [
+   {
+    "en": "Assembly and factory workers",
+    "ko": "조립·공장 노동자",
+    "net": 3,
+    "r": 5.5,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Autonomous and electric vehicle specialists",
+    "ko": "자율주행·전기차 전문가",
+    "net": 28,
+    "r": 15,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Assembly and factory workers",
+    "ko": "조립·공장 노동자",
+    "net": 3,
+    "r": 5.5,
+    "tier": "close"
+   },
+   {
+    "en": "Autonomous and electric vehicle specialists",
+    "ko": "자율주행·전기차 전문가",
+    "net": 28,
+    "r": 15,
+    "tier": "distant"
+   }
+  ],
+  "n_related": 2,
+  "n_near": 1,
+  "n_near_fast": 0
+ },
+ "Primary school and early childhood teachers": {
+  "en": "Primary school and early childhood teachers",
+  "ko": "초등·유아 교사",
+  "net": 10,
+  "picks": [
+   {
+    "en": "Special education teachers",
+    "ko": "특수교육 교사",
+    "net": 22,
+    "r": 6.3,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "University and higher education teachers",
+    "ko": "대학 교수·강사",
+    "net": 12,
+    "r": 12.5,
+    "tier": "distant"
+   },
+   {
+    "en": "Online learning managers",
+    "ko": "온라인 교육 매니저",
+    "net": 8,
+    "r": 16,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Secondary education teachers",
+    "ko": "중등 교사",
+    "net": 7,
+    "r": 4.7,
+    "tier": "very close"
+   },
+   {
+    "en": "Special education teachers",
+    "ko": "특수교육 교사",
+    "net": 22,
+    "r": 6.3,
+    "tier": "close"
+   },
+   {
+    "en": "University and higher education teachers",
+    "ko": "대학 교수·강사",
+    "net": 12,
+    "r": 12.5,
+    "tier": "distant"
+   }
+  ],
+  "n_related": 5,
+  "n_near": 2,
+  "n_near_fast": 1
+ },
+ "Food processing workers": {
+  "en": "Food processing workers",
+  "ko": "식품 가공 종사자",
+  "net": 10,
+  "picks": [
+   {
+    "en": "Chefs and cooks",
+    "ko": "요리사·조리사",
+    "net": 17,
+    "r": 10,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Food and beverage serving workers",
+    "ko": "식음료 서빙 종사자",
+    "net": 7,
+    "r": 13,
+    "tier": "distant"
+   },
+   {
+    "en": "Hotel and restaurant managers",
+    "ko": "호텔·레스토랑 관리자",
+    "net": 13,
+    "r": 14,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Agricultural workers",
+    "ko": "농업 종사자",
+    "net": 8,
+    "r": 8.2,
+    "tier": "close"
+   },
+   {
+    "en": "Chefs and cooks",
+    "ko": "요리사·조리사",
+    "net": 17,
+    "r": 10,
+    "tier": "close"
+   },
+   {
+    "en": "Food and beverage serving workers",
+    "ko": "식음료 서빙 종사자",
+    "net": 7,
+    "r": 13,
+    "tier": "distant"
+   }
+  ],
+  "n_related": 6,
+  "n_near": 2,
+  "n_near_fast": 1
+ },
+ "Environmental protection professionals": {
+  "en": "Environmental protection professionals",
+  "ko": "환경보호 전문가",
+  "net": 10,
+  "picks": [
+   {
+    "en": "Environmental engineers",
+    "ko": "환경 엔지니어",
+    "net": 25,
+    "r": 5.7,
+    "tier": "close"
+   },
+   {
+    "en": "Sustainability specialists",
+    "ko": "지속가능성 전문가",
+    "net": 22,
+    "r": 9,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Occupational health and safety specialists",
+    "ko": "산업안전보건 전문가",
+    "net": 7,
+    "r": 13,
+    "tier": "distant"
+   },
+   {
+    "en": "Economists",
+    "ko": "경제학자",
+    "net": 6,
+    "r": 16,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Environmental engineers",
+    "ko": "환경 엔지니어",
+    "net": 25,
+    "r": 5.7,
+    "tier": "close"
+   },
+   {
+    "en": "Sustainability specialists",
+    "ko": "지속가능성 전문가",
+    "net": 22,
+    "r": 9,
+    "tier": "close"
+   },
+   {
+    "en": "Occupational health and safety specialists",
+    "ko": "산업안전보건 전문가",
+    "net": 7,
+    "r": 13,
+    "tier": "distant"
+   }
+  ],
+  "n_related": 6,
+  "n_near": 2,
+  "n_near_fast": 2
+ },
+ "Psychologists and psychiatrists": {
+  "en": "Psychologists and psychiatrists",
+  "ko": "심리학자·정신과 의사",
+  "net": 10,
+  "picks": [
+   {
+    "en": "Special education teachers",
+    "ko": "특수교육 교사",
+    "net": 22,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Social work and counselling professionals",
+    "ko": "사회복지사·상담 전문가",
+    "net": 20,
+    "r": 1.5,
+    "tier": "very close"
+   },
+   {
+    "en": "Specialist medical practitioners",
+    "ko": "전문의",
+    "net": 12,
+    "r": 5.3,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Generalist medical practitioners",
+    "ko": "일반의",
+    "net": 13,
+    "r": 12,
+    "tier": "distant"
+   },
+   {
+    "en": "Primary school and early childhood teachers",
+    "ko": "초등·유아 교사",
+    "net": 10,
+    "r": 13,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Social work and counselling professionals",
+    "ko": "사회복지사·상담 전문가",
+    "net": 20,
+    "r": 1.5,
+    "tier": "very close"
+   },
+   {
+    "en": "Special education teachers",
+    "ko": "특수교육 교사",
+    "net": 22,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Specialist medical practitioners",
+    "ko": "전문의",
+    "net": 12,
+    "r": 5.3,
+    "tier": "close"
+   }
+  ],
+  "n_related": 6,
+  "n_near": 3,
+  "n_near_fast": 3
+ },
+ "Petroleum and natural gas refining plant operators": {
+  "en": "Petroleum and natural gas refining plant operators",
+  "ko": "석유·가스 정제 설비 운전원",
+  "net": 10,
+  "picks": [
+   {
+    "en": "Power production plant operators",
+    "ko": "발전소 운전원",
+    "net": 19,
+    "r": 2.5,
+    "tier": "very close"
+   },
+   {
+    "en": "Chemical processing plant operators",
+    "ko": "화학 공정 설비 운전원",
+    "net": 12,
+    "r": 5.5,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Mining, petroleum and other extraction workers",
+    "ko": "광업·석유 채굴 종사자",
+    "net": 10,
+    "r": 14.5,
+    "tier": "distant"
+   },
+   {
+    "en": "Renewable energy technicians",
+    "ko": "재생에너지 기술자",
+    "net": 19,
+    "r": 20,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Power production plant operators",
+    "ko": "발전소 운전원",
+    "net": 19,
+    "r": 2.5,
+    "tier": "very close"
+   },
+   {
+    "en": "Chemical processing plant operators",
+    "ko": "화학 공정 설비 운전원",
+    "net": 12,
+    "r": 5.5,
+    "tier": "close"
+   },
+   {
+    "en": "Mining, petroleum and other extraction workers",
+    "ko": "광업·석유 채굴 종사자",
+    "net": 10,
+    "r": 14.5,
+    "tier": "distant"
+   }
+  ],
+  "n_related": 4,
+  "n_near": 2,
+  "n_near_fast": 2
+ },
+ "Gardeners, horticultural and nursery workers": {
+  "en": "Gardeners, horticultural and nursery workers",
+  "ko": "원예·조경 종사자",
+  "net": 10,
+  "picks": [
+   {
+    "en": "Construction laborers",
+    "ko": "건설 단순노무자",
+    "net": 15,
+    "r": 10,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Mining, petroleum and other extraction workers",
+    "ko": "광업·석유 채굴 종사자",
+    "net": 10,
+    "r": 14.5,
+    "tier": "distant"
+   },
+   {
+    "en": "Food processing workers",
+    "ko": "식품 가공 종사자",
+    "net": 10,
+    "r": 15,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Agricultural workers",
+    "ko": "농업 종사자",
+    "net": 8,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Forestry workers",
+    "ko": "임업 종사자",
+    "net": 8,
+    "r": 6,
+    "tier": "close"
+   },
+   {
+    "en": "Construction laborers",
+    "ko": "건설 단순노무자",
+    "net": 15,
+    "r": 10,
+    "tier": "close"
+   }
+  ],
+  "n_related": 7,
+  "n_near": 3,
+  "n_near_fast": 1
+ },
+ "Electronics and telecommunications installers and repairers": {
+  "en": "Electronics and telecommunications installers and repairers",
+  "ko": "전자·통신 설치·수리원",
+  "net": 10,
+  "picks": [
+   {
+    "en": "Process automation specialists",
+    "ko": "공정 자동화 전문가",
+    "net": 43,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Security management specialists",
+    "ko": "보안 관리 전문가",
+    "net": 44,
+    "r": 10,
+    "tier": "close"
+   },
+   {
+    "en": "Construction trades workers",
+    "ko": "건설 기능공",
+    "net": 14,
+    "r": 6,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Drafters, engineering technicians, and mapping technicians",
+    "ko": "제도사·공학 기술자·지도 제작 기술자",
+    "net": 6,
+    "r": 10.2,
+    "tier": "distant"
+   },
+   {
+    "en": "ICT operations and user support technicians",
+    "ko": "IT 운영·사용자 지원 기술자",
+    "net": 8,
+    "r": 12,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Process automation specialists",
+    "ko": "공정 자동화 전문가",
+    "net": 43,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Construction trades workers",
+    "ko": "건설 기능공",
+    "net": 14,
+    "r": 6,
+    "tier": "close"
+   },
+   {
+    "en": "Security management specialists",
+    "ko": "보안 관리 전문가",
+    "net": 44,
+    "r": 10,
+    "tier": "close"
+   }
+  ],
+  "n_related": 14,
+  "n_near": 3,
+  "n_near_fast": 3
+ },
+ "Home appliance installers and repairers": {
+  "en": "Home appliance installers and repairers",
+  "ko": "가전제품 설치·수리원",
+  "net": 10,
+  "picks": [
+   {
+    "en": "Mechanics",
+    "ko": "정비사",
+    "net": 11,
+    "r": 6,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Construction trades workers",
+    "ko": "건설 기능공",
+    "net": 14,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Assembly and factory workers",
+    "ko": "조립·공장 노동자",
+    "net": 3,
+    "r": 12,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Mechanics",
+    "ko": "정비사",
+    "net": 11,
+    "r": 6,
+    "tier": "close"
+   },
+   {
+    "en": "Construction trades workers",
+    "ko": "건설 기능공",
+    "net": 14,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Assembly and factory workers",
+    "ko": "조립·공장 노동자",
+    "net": 3,
+    "r": 12,
+    "tier": "distant"
+   }
+  ],
+  "n_related": 6,
+  "n_near": 1,
+  "n_near_fast": 1
+ },
+ "Mining, petroleum and other extraction workers": {
+  "en": "Mining, petroleum and other extraction workers",
+  "ko": "광업·석유 채굴 종사자",
+  "net": 10,
+  "picks": [
+   {
+    "en": "Power production plant operators",
+    "ko": "발전소 운전원",
+    "net": 19,
+    "r": 10,
+    "tier": "close"
+   },
+   {
+    "en": "Mechanics",
+    "ko": "정비사",
+    "net": 11,
+    "r": 10,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Construction laborers",
+    "ko": "건설 단순노무자",
+    "net": 15,
+    "r": 12,
+    "tier": "distant"
+   },
+   {
+    "en": "Assembly and factory workers",
+    "ko": "조립·공장 노동자",
+    "net": 3,
+    "r": 13.3,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Petroleum and natural gas refining plant operators",
+    "ko": "석유·가스 정제 설비 운전원",
+    "net": 10,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Mechanics",
+    "ko": "정비사",
+    "net": 11,
+    "r": 10,
+    "tier": "close"
+   },
+   {
+    "en": "Power production plant operators",
+    "ko": "발전소 운전원",
+    "net": 19,
+    "r": 10,
+    "tier": "close"
+   }
+  ],
+  "n_related": 8,
+  "n_near": 3,
+  "n_near_fast": 3
+ },
+ "Online merchants": {
+  "en": "Online merchants",
+  "ko": "온라인 판매자",
+  "net": 10,
+  "picks": [
+   {
+    "en": "Digital marketing and strategy specialists",
+    "ko": "디지털 마케팅·전략 전문가",
+    "net": 18,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Sales, account, and relationship managers",
+    "ko": "영업·고객 관리 매니저",
+    "net": 14,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Product managers",
+    "ko": "프로덕트 매니저",
+    "net": 11,
+    "r": 1,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Sales representatives, wholesale and manufacturing",
+    "ko": "도매·제조 영업 담당자",
+    "net": 11,
+    "r": 13,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Marketing professionals",
+    "ko": "마케팅 전문가",
+    "net": 0,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Product managers",
+    "ko": "프로덕트 매니저",
+    "net": 11,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Sales, account, and relationship managers",
+    "ko": "영업·고객 관리 매니저",
+    "net": 14,
+    "r": 2,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 14,
+  "n_near": 10,
+  "n_near_fast": 5
+ },
+ "Securities and finance dealers and brokers": {
+  "en": "Securities and finance dealers and brokers",
+  "ko": "증권·금융 딜러·브로커",
+  "net": 9,
+  "picks": [
+   {
+    "en": "AI and machine learning specialists",
+    "ko": "AI·머신러닝 전문가",
+    "net": 38,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Mathematicians, actuaries and statisticians",
+    "ko": "수학자·보험계리사·통계학자",
+    "net": 33,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Big data specialists",
+    "ko": "빅데이터 전문가",
+    "net": 31,
+    "r": 1,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Data analysts and scientists",
+    "ko": "데이터 분석가·데이터 과학자",
+    "net": 25,
+    "r": 10.5,
+    "tier": "distant"
+   },
+   {
+    "en": "Economists",
+    "ko": "경제학자",
+    "net": 6,
+    "r": 11,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "AI and machine learning specialists",
+    "ko": "AI·머신러닝 전문가",
+    "net": 38,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Big data specialists",
+    "ko": "빅데이터 전문가",
+    "net": 31,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Financial analysts",
+    "ko": "재무 분석가",
+    "net": 0,
+    "r": 2,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 24,
+  "n_near": 14,
+  "n_near_fast": 8
+ },
+ "Financial and investment advisers": {
+  "en": "Financial and investment advisers",
+  "ko": "금융·투자 자문가",
+  "net": 9,
+  "picks": [
+   {
+    "en": "Fintech engineers",
+    "ko": "핀테크 엔지니어",
+    "net": 24,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Risk management specialists",
+    "ko": "리스크 관리 전문가",
+    "net": 17,
+    "r": 4.5,
+    "tier": "very close"
+   },
+   {
+    "en": "Investment fund managers",
+    "ko": "투자 펀드 매니저",
+    "net": 15,
+    "r": 3.5,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Digital marketing and strategy specialists",
+    "ko": "디지털 마케팅·전략 전문가",
+    "net": 18,
+    "r": 12,
+    "tier": "distant"
+   },
+   {
+    "en": "Economists",
+    "ko": "경제학자",
+    "net": 6,
+    "r": 15,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Financial analysts",
+    "ko": "재무 분석가",
+    "net": 0,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Securities and finance dealers and brokers",
+    "ko": "증권·금융 딜러·브로커",
+    "net": 9,
+    "r": 2.5,
+    "tier": "very close"
+   },
+   {
+    "en": "Investment fund managers",
+    "ko": "투자 펀드 매니저",
+    "net": 15,
+    "r": 3.5,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 21,
+  "n_near": 9,
+  "n_near_fast": 5
+ },
+ "Vocational education teachers": {
+  "en": "Vocational education teachers",
+  "ko": "직업교육 교사",
+  "net": 8,
+  "picks": [
+   {
+    "en": "Special education teachers",
+    "ko": "특수교육 교사",
+    "net": 22,
+    "r": 8.5,
+    "tier": "close"
+   },
+   {
+    "en": "University and higher education teachers",
+    "ko": "대학 교수·강사",
+    "net": 12,
+    "r": 6,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Organisational development specialists",
+    "ko": "조직개발 전문가",
+    "net": 14,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Training and development specialists",
+    "ko": "교육·인재개발 담당자",
+    "net": 3,
+    "r": 11,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Online learning managers",
+    "ko": "온라인 교육 매니저",
+    "net": 8,
+    "r": 3.5,
+    "tier": "very close"
+   },
+   {
+    "en": "Secondary education teachers",
+    "ko": "중등 교사",
+    "net": 7,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "University and higher education teachers",
+    "ko": "대학 교수·강사",
+    "net": 12,
+    "r": 6,
+    "tier": "close"
+   }
+  ],
+  "n_related": 11,
+  "n_near": 5,
+  "n_near_fast": 2
+ },
+ "Forestry workers": {
+  "en": "Forestry workers",
+  "ko": "임업 종사자",
+  "net": 8,
+  "picks": [
+   {
+    "en": "Gardeners, horticultural and nursery workers",
+    "ko": "원예·조경 종사자",
+    "net": 10,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Mining, petroleum and other extraction workers",
+    "ko": "광업·석유 채굴 종사자",
+    "net": 10,
+    "r": 9,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Mechanics",
+    "ko": "정비사",
+    "net": 11,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Construction trades workers",
+    "ko": "건설 기능공",
+    "net": 14,
+    "r": 15,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Gardeners, horticultural and nursery workers",
+    "ko": "원예·조경 종사자",
+    "net": 10,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Agricultural workers",
+    "ko": "농업 종사자",
+    "net": 8,
+    "r": 6.3,
+    "tier": "close"
+   },
+   {
+    "en": "Mining, petroleum and other extraction workers",
+    "ko": "광업·석유 채굴 종사자",
+    "net": 10,
+    "r": 9,
+    "tier": "close"
+   }
+  ],
+  "n_related": 7,
+  "n_near": 3,
+  "n_near_fast": 2
+ },
+ "Online learning managers": {
+  "en": "Online learning managers",
+  "ko": "온라인 교육 매니저",
+  "net": 8,
+  "picks": [
+   {
+    "en": "Organisational development specialists",
+    "ko": "조직개발 전문가",
+    "net": 14,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "University and higher education teachers",
+    "ko": "대학 교수·강사",
+    "net": 12,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Primary school and early childhood teachers",
+    "ko": "초등·유아 교사",
+    "net": 10,
+    "r": 5,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Vocational education teachers",
+    "ko": "직업교육 교사",
+    "net": 8,
+    "r": 16,
+    "tier": "distant"
+   },
+   {
+    "en": "Secondary education teachers",
+    "ko": "중등 교사",
+    "net": 7,
+    "r": 17,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Organisational development specialists",
+    "ko": "조직개발 전문가",
+    "net": 14,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Training and development specialists",
+    "ko": "교육·인재개발 담당자",
+    "net": 3,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "University and higher education teachers",
+    "ko": "대학 교수·강사",
+    "net": 12,
+    "r": 2,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 8,
+  "n_near": 6,
+  "n_near_fast": 5
+ },
+ "Agricultural workers": {
+  "en": "Agricultural workers",
+  "ko": "농업 종사자",
+  "net": 8,
+  "picks": [
+   {
+    "en": "Gardeners, horticultural and nursery workers",
+    "ko": "원예·조경 종사자",
+    "net": 10,
+    "r": 3.5,
+    "tier": "very close"
+   },
+   {
+    "en": "Food processing workers",
+    "ko": "식품 가공 종사자",
+    "net": 10,
+    "r": 7.3,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Mechanics",
+    "ko": "정비사",
+    "net": 11,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Fishing and hunting workers",
+    "ko": "어업·수렵 종사자",
+    "net": 7,
+    "r": 13,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Gardeners, horticultural and nursery workers",
+    "ko": "원예·조경 종사자",
+    "net": 10,
+    "r": 3.5,
+    "tier": "very close"
+   },
+   {
+    "en": "Forestry workers",
+    "ko": "임업 종사자",
+    "net": 8,
+    "r": 7,
+    "tier": "close"
+   },
+   {
+    "en": "Food processing workers",
+    "ko": "식품 가공 종사자",
+    "net": 10,
+    "r": 7.3,
+    "tier": "close"
+   }
+  ],
+  "n_related": 8,
+  "n_near": 4,
+  "n_near_fast": 2
+ },
+ "Social media strategist": {
+  "en": "Social media strategist",
+  "ko": "소셜미디어 전략가",
+  "net": 8,
+  "picks": [
+   {
+    "en": "Digital marketing and strategy specialists",
+    "ko": "디지털 마케팅·전략 전문가",
+    "net": 18,
+    "r": 2.5,
+    "tier": "very close"
+   },
+   {
+    "en": "Product managers",
+    "ko": "프로덕트 매니저",
+    "net": 11,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "AI and machine learning specialists",
+    "ko": "AI·머신러닝 전문가",
+    "net": 38,
+    "r": 9,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Public relations professionals",
+    "ko": "홍보(PR) 전문가",
+    "net": 19,
+    "r": 12,
+    "tier": "distant"
+   },
+   {
+    "en": "Managing directors and chief executives",
+    "ko": "대표이사·최고경영자",
+    "net": 3,
+    "r": 13,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "UI and UX designers",
+    "ko": "UI·UX 디자이너",
+    "net": 3,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Digital marketing and strategy specialists",
+    "ko": "디지털 마케팅·전략 전문가",
+    "net": 18,
+    "r": 2.5,
+    "tier": "very close"
+   },
+   {
+    "en": "Marketing professionals",
+    "ko": "마케팅 전문가",
+    "net": 0,
+    "r": 2.5,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 28,
+  "n_near": 15,
+  "n_near_fast": 9
+ },
+ "ICT operations and user support technicians": {
+  "en": "ICT operations and user support technicians",
+  "ko": "IT 운영·사용자 지원 기술자",
+  "net": 8,
+  "picks": [
+   {
+    "en": "Internet of things specialists",
+    "ko": "사물인터넷(IoT) 전문가",
+    "net": 35,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Full stack engineers",
+    "ko": "풀스택 엔지니어",
+    "net": 32,
+    "r": 3.5,
+    "tier": "very close"
+   },
+   {
+    "en": "Database and network professionals",
+    "ko": "데이터베이스·네트워크 전문가",
+    "net": 19,
+    "r": 1.5,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Electronics and telecommunications installers and repairers",
+    "ko": "전자·통신 설치·수리원",
+    "net": 10,
+    "r": 12.5,
+    "tier": "distant"
+   },
+   {
+    "en": "Big data specialists",
+    "ko": "빅데이터 전문가",
+    "net": 31,
+    "r": 15,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Database and network professionals",
+    "ko": "데이터베이스·네트워크 전문가",
+    "net": 19,
+    "r": 1.5,
+    "tier": "very close"
+   },
+   {
+    "en": "Devops engineer",
+    "ko": "데브옵스 엔지니어",
+    "net": 18,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Internet of things specialists",
+    "ko": "사물인터넷(IoT) 전문가",
+    "net": 35,
+    "r": 2,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 18,
+  "n_near": 11,
+  "n_near_fast": 9
+ },
+ "Software and applications developers": {
+  "en": "Software and applications developers",
+  "ko": "소프트웨어·앱 개발자",
+  "net": 7,
+  "picks": [
+   {
+    "en": "Internet of things specialists",
+    "ko": "사물인터넷(IoT) 전문가",
+    "net": 35,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Full stack engineers",
+    "ko": "풀스택 엔지니어",
+    "net": 32,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Digital transformation specialists",
+    "ko": "디지털 전환 전문가",
+    "net": 25,
+    "r": 3,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Data warehousing specialists",
+    "ko": "데이터 웨어하우스 전문가",
+    "net": 35,
+    "r": 14.5,
+    "tier": "distant"
+   },
+   {
+    "en": "Project managers",
+    "ko": "프로젝트 매니저",
+    "net": 14,
+    "r": 15,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Devops engineer",
+    "ko": "데브옵스 엔지니어",
+    "net": 18,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Full stack engineers",
+    "ko": "풀스택 엔지니어",
+    "net": 32,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Internet of things specialists",
+    "ko": "사물인터넷(IoT) 전문가",
+    "net": 35,
+    "r": 2,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 22,
+  "n_near": 15,
+  "n_near_fast": 11
+ },
+ "Food and beverage serving workers": {
+  "en": "Food and beverage serving workers",
+  "ko": "식음료 서빙 종사자",
+  "net": 7,
+  "picks": [
+   {
+    "en": "Chefs and cooks",
+    "ko": "요리사·조리사",
+    "net": 17,
+    "r": 9.5,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Hotel and restaurant managers",
+    "ko": "호텔·레스토랑 관리자",
+    "net": 13,
+    "r": 10.8,
+    "tier": "distant"
+   },
+   {
+    "en": "Janitors and other building cleaners",
+    "ko": "건물 청소원",
+    "net": 6,
+    "r": 12,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Baristas",
+    "ko": "바리스타",
+    "net": 7,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Chefs and cooks",
+    "ko": "요리사·조리사",
+    "net": 17,
+    "r": 9.5,
+    "tier": "close"
+   },
+   {
+    "en": "Hotel and restaurant managers",
+    "ko": "호텔·레스토랑 관리자",
+    "net": 13,
+    "r": 10.8,
+    "tier": "distant"
+   }
+  ],
+  "n_related": 8,
+  "n_near": 2,
+  "n_near_fast": 1
+ },
+ "Occupational health and safety specialists": {
+  "en": "Occupational health and safety specialists",
+  "ko": "산업안전보건 전문가",
+  "net": 7,
+  "picks": [
+   {
+    "en": "Security management specialists",
+    "ko": "보안 관리 전문가",
+    "net": 44,
+    "r": 9,
+    "tier": "close"
+   },
+   {
+    "en": "Environmental engineers",
+    "ko": "환경 엔지니어",
+    "net": 25,
+    "r": 7,
+    "tier": "close"
+   },
+   {
+    "en": "Environmental protection professionals",
+    "ko": "환경보호 전문가",
+    "net": 10,
+    "r": 6,
+    "tier": "close"
+   }
+  ],
+  "far": [],
+  "nearest": [
+   {
+    "en": "Environmental protection professionals",
+    "ko": "환경보호 전문가",
+    "net": 10,
+    "r": 6,
+    "tier": "close"
+   },
+   {
+    "en": "Environmental engineers",
+    "ko": "환경 엔지니어",
+    "net": 25,
+    "r": 7,
+    "tier": "close"
+   },
+   {
+    "en": "Security management specialists",
+    "ko": "보안 관리 전문가",
+    "net": 44,
+    "r": 9,
+    "tier": "close"
+   }
+  ],
+  "n_related": 3,
+  "n_near": 3,
+  "n_near_fast": 3
+ },
+ "Fashion designers": {
+  "en": "Fashion designers",
+  "ko": "패션 디자이너",
+  "net": 7,
+  "picks": [
+   {
+    "en": "Commercial and industrial designers",
+    "ko": "제품·산업 디자이너",
+    "net": 2,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Garment and related trades workers",
+    "ko": "의류 제조 기능공",
+    "net": 1,
+    "r": 5,
+    "tier": "very close"
+   }
+  ],
+  "far": [],
+  "nearest": [
+   {
+    "en": "Commercial and industrial designers",
+    "ko": "제품·산업 디자이너",
+    "net": 2,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Handicraft workers",
+    "ko": "수공예 종사자",
+    "net": -15,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Graphic designers",
+    "ko": "그래픽 디자이너",
+    "net": -11,
+    "r": 4,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 5,
+  "n_near": 4,
+  "n_near_fast": 0
+ },
+ "Manufacturing, mining, construction, and distribution managers": {
+  "en": "Manufacturing, mining, construction, and distribution managers",
+  "ko": "제조·광업·건설·유통 관리자",
+  "net": 7,
+  "picks": [
+   {
+    "en": "Solar energy installation and system engineers",
+    "ko": "태양광 설치·시스템 엔지니어",
+    "net": 26,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Civil engineers",
+    "ko": "토목 엔지니어",
+    "net": 18,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Industrial engineers",
+    "ko": "산업공학 엔지니어",
+    "net": 18,
+    "r": 9,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Assembly and factory workers",
+    "ko": "조립·공장 노동자",
+    "net": 3,
+    "r": 16,
+    "tier": "distant"
+   },
+   {
+    "en": "Digital transformation specialists",
+    "ko": "디지털 전환 전문가",
+    "net": 25,
+    "r": 19,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Civil engineers",
+    "ko": "토목 엔지니어",
+    "net": 18,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Solar energy installation and system engineers",
+    "ko": "태양광 설치·시스템 엔지니어",
+    "net": 26,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Architects and surveyors",
+    "ko": "건축가·측량사",
+    "net": 14,
+    "r": 6,
+    "tier": "close"
+   }
+  ],
+  "n_related": 17,
+  "n_near": 10,
+  "n_near_fast": 7
+ },
+ "Secondary education teachers": {
+  "en": "Secondary education teachers",
+  "ko": "중등 교사",
+  "net": 7,
+  "picks": [
+   {
+    "en": "Primary school and early childhood teachers",
+    "ko": "초등·유아 교사",
+    "net": 10,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Special education teachers",
+    "ko": "특수교육 교사",
+    "net": 22,
+    "r": 5.5,
+    "tier": "close"
+   },
+   {
+    "en": "Vocational education teachers",
+    "ko": "직업교육 교사",
+    "net": 8,
+    "r": 10,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "University and higher education teachers",
+    "ko": "대학 교수·강사",
+    "net": 12,
+    "r": 14,
+    "tier": "distant"
+   },
+   {
+    "en": "Online learning managers",
+    "ko": "온라인 교육 매니저",
+    "net": 8,
+    "r": 17.5,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Primary school and early childhood teachers",
+    "ko": "초등·유아 교사",
+    "net": 10,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Special education teachers",
+    "ko": "특수교육 교사",
+    "net": 22,
+    "r": 5.5,
+    "tier": "close"
+   },
+   {
+    "en": "Vocational education teachers",
+    "ko": "직업교육 교사",
+    "net": 8,
+    "r": 10,
+    "tier": "close"
+   }
+  ],
+  "n_related": 5,
+  "n_near": 3,
+  "n_near_fast": 2
+ },
+ "Baristas": {
+  "en": "Baristas",
+  "ko": "바리스타",
+  "net": 7,
+  "picks": [
+   {
+    "en": "Chefs and cooks",
+    "ko": "요리사·조리사",
+    "net": 17,
+    "r": 8,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Food processing workers",
+    "ko": "식품 가공 종사자",
+    "net": 10,
+    "r": 12,
+    "tier": "distant"
+   },
+   {
+    "en": "Hotel and restaurant managers",
+    "ko": "호텔·레스토랑 관리자",
+    "net": 13,
+    "r": 16,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Food and beverage serving workers",
+    "ko": "식음료 서빙 종사자",
+    "net": 7,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Chefs and cooks",
+    "ko": "요리사·조리사",
+    "net": 17,
+    "r": 8,
+    "tier": "close"
+   },
+   {
+    "en": "Food processing workers",
+    "ko": "식품 가공 종사자",
+    "net": 10,
+    "r": 12,
+    "tier": "distant"
+   }
+  ],
+  "n_related": 5,
+  "n_near": 2,
+  "n_near_fast": 1
+ },
+ "Fishing and hunting workers": {
+  "en": "Fishing and hunting workers",
+  "ko": "어업·수렵 종사자",
+  "net": 7,
+  "picks": [
+   {
+    "en": "Gardeners, horticultural and nursery workers",
+    "ko": "원예·조경 종사자",
+    "net": 10,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Agricultural workers",
+    "ko": "농업 종사자",
+    "net": 8,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Food processing workers",
+    "ko": "식품 가공 종사자",
+    "net": 10,
+    "r": 7,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Mining, petroleum and other extraction workers",
+    "ko": "광업·석유 채굴 종사자",
+    "net": 10,
+    "r": 15,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Water transportation workers",
+    "ko": "선박 운항 종사자",
+    "net": 2,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Agricultural workers",
+    "ko": "농업 종사자",
+    "net": 8,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Gardeners, horticultural and nursery workers",
+    "ko": "원예·조경 종사자",
+    "net": 10,
+    "r": 5,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 6,
+  "n_near": 5,
+  "n_near_fast": 2
+ },
+ "Firefighters": {
+  "en": "Firefighters",
+  "ko": "소방관",
+  "net": 6,
+  "picks": [
+   {
+    "en": "Paramedical and emergency medical technicians",
+    "ko": "응급구조사",
+    "net": 13,
+    "r": 6,
+    "tier": "close"
+   },
+   {
+    "en": "Forestry workers",
+    "ko": "임업 종사자",
+    "net": 8,
+    "r": 9,
+    "tier": "close"
+   },
+   {
+    "en": "Occupational health and safety specialists",
+    "ko": "산업안전보건 전문가",
+    "net": 7,
+    "r": 8,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Security guards",
+    "ko": "경비원",
+    "net": 5,
+    "r": 13,
+    "tier": "distant"
+   },
+   {
+    "en": "Water transportation workers",
+    "ko": "선박 운항 종사자",
+    "net": 2,
+    "r": 19,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Paramedical and emergency medical technicians",
+    "ko": "응급구조사",
+    "net": 13,
+    "r": 6,
+    "tier": "close"
+   },
+   {
+    "en": "Occupational health and safety specialists",
+    "ko": "산업안전보건 전문가",
+    "net": 7,
+    "r": 8,
+    "tier": "close"
+   },
+   {
+    "en": "Forestry workers",
+    "ko": "임업 종사자",
+    "net": 8,
+    "r": 9,
+    "tier": "close"
+   }
+  ],
+  "n_related": 5,
+  "n_near": 3,
+  "n_near_fast": 1
+ },
+ "Economists": {
+  "en": "Economists",
+  "ko": "경제학자",
+  "net": 6,
+  "picks": [
+   {
+    "en": "University and higher education teachers",
+    "ko": "대학 교수·강사",
+    "net": 12,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Financial and investment advisers",
+    "ko": "금융·투자 자문가",
+    "net": 9,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "AI and machine learning specialists",
+    "ko": "AI·머신러닝 전문가",
+    "net": 38,
+    "r": 9,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Business intelligence analysts",
+    "ko": "비즈니스 인텔리전스(BI) 분석가",
+    "net": 19,
+    "r": 12,
+    "tier": "distant"
+   },
+   {
+    "en": "Environmental protection professionals",
+    "ko": "환경보호 전문가",
+    "net": 10,
+    "r": 13,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "University and higher education teachers",
+    "ko": "대학 교수·강사",
+    "net": 12,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Financial analysts",
+    "ko": "재무 분석가",
+    "net": 0,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Financial and investment advisers",
+    "ko": "금융·투자 자문가",
+    "net": 9,
+    "r": 3,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 16,
+  "n_near": 12,
+  "n_near_fast": 8
+ },
+ "Janitors and other building cleaners": {
+  "en": "Janitors and other building cleaners",
+  "ko": "건물 청소원",
+  "net": 6,
+  "picks": [
+   {
+    "en": "Food and beverage serving workers",
+    "ko": "식음료 서빙 종사자",
+    "net": 7,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Gardeners, horticultural and nursery workers",
+    "ko": "원예·조경 종사자",
+    "net": 10,
+    "r": 10,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Mining, petroleum and other extraction workers",
+    "ko": "광업·석유 채굴 종사자",
+    "net": 10,
+    "r": 16,
+    "tier": "distant"
+   },
+   {
+    "en": "Construction laborers",
+    "ko": "건설 단순노무자",
+    "net": 15,
+    "r": 17,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Food and beverage serving workers",
+    "ko": "식음료 서빙 종사자",
+    "net": 7,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Gardeners, horticultural and nursery workers",
+    "ko": "원예·조경 종사자",
+    "net": 10,
+    "r": 10,
+    "tier": "close"
+   },
+   {
+    "en": "Mining, petroleum and other extraction workers",
+    "ko": "광업·석유 채굴 종사자",
+    "net": 10,
+    "r": 16,
+    "tier": "distant"
+   }
+  ],
+  "n_related": 5,
+  "n_near": 2,
+  "n_near_fast": 1
+ },
+ "Drafters, engineering technicians, and mapping technicians": {
+  "en": "Drafters, engineering technicians, and mapping technicians",
+  "ko": "제도사·공학 기술자·지도 제작 기술자",
+  "net": 6,
+  "picks": [
+   {
+    "en": "Process automation specialists",
+    "ko": "공정 자동화 전문가",
+    "net": 43,
+    "r": 8,
+    "tier": "close"
+   },
+   {
+    "en": "Industrial engineers",
+    "ko": "산업공학 엔지니어",
+    "net": 18,
+    "r": 9.5,
+    "tier": "close"
+   },
+   {
+    "en": "Architects and surveyors",
+    "ko": "건축가·측량사",
+    "net": 14,
+    "r": 9.7,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Civil engineers",
+    "ko": "토목 엔지니어",
+    "net": 18,
+    "r": 10.7,
+    "tier": "distant"
+   },
+   {
+    "en": "Electronics and telecommunications installers and repairers",
+    "ko": "전자·통신 설치·수리원",
+    "net": 10,
+    "r": 11,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Process automation specialists",
+    "ko": "공정 자동화 전문가",
+    "net": 43,
+    "r": 8,
+    "tier": "close"
+   },
+   {
+    "en": "Commercial and industrial designers",
+    "ko": "제품·산업 디자이너",
+    "net": 2,
+    "r": 9,
+    "tier": "close"
+   },
+   {
+    "en": "Industrial engineers",
+    "ko": "산업공학 엔지니어",
+    "net": 18,
+    "r": 9.5,
+    "tier": "close"
+   }
+  ],
+  "n_related": 23,
+  "n_near": 4,
+  "n_near_fast": 3
+ },
+ "Advertising professionals": {
+  "en": "Advertising professionals",
+  "ko": "광고 전문가",
+  "net": 6,
+  "picks": [
+   {
+    "en": "Digital marketing and strategy specialists",
+    "ko": "디지털 마케팅·전략 전문가",
+    "net": 18,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Product managers",
+    "ko": "프로덕트 매니저",
+    "net": 11,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Social media strategist",
+    "ko": "소셜미디어 전략가",
+    "net": 8,
+    "r": 4,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Sales and purchasing agents and brokers",
+    "ko": "판매·구매 대리인·중개인",
+    "net": 5,
+    "r": 11.5,
+    "tier": "distant"
+   },
+   {
+    "en": "Writers and authors",
+    "ko": "작가",
+    "net": 3,
+    "r": 11.5,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Marketing professionals",
+    "ko": "마케팅 전문가",
+    "net": 0,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Product managers",
+    "ko": "프로덕트 매니저",
+    "net": 11,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Digital marketing and strategy specialists",
+    "ko": "디지털 마케팅·전략 전문가",
+    "net": 18,
+    "r": 3,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 19,
+  "n_near": 7,
+  "n_near_fast": 5
+ },
+ "Sales and purchasing agents and brokers": {
+  "en": "Sales and purchasing agents and brokers",
+  "ko": "판매·구매 대리인·중개인",
+  "net": 5,
+  "picks": [
+   {
+    "en": "Supply chain and logistics specialists",
+    "ko": "공급망·물류 전문가",
+    "net": 14,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Sales, account, and relationship managers",
+    "ko": "영업·고객 관리 매니저",
+    "net": 14,
+    "r": 6.3,
+    "tier": "close"
+   },
+   {
+    "en": "Sales representatives, wholesale and manufacturing",
+    "ko": "도매·제조 영업 담당자",
+    "net": 11,
+    "r": 5.5,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Advertising professionals",
+    "ko": "광고 전문가",
+    "net": 6,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Manufacturing, mining, construction, and distribution managers",
+    "ko": "제조·광업·건설·유통 관리자",
+    "net": 7,
+    "r": 12,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Telemarketers",
+    "ko": "텔레마케터",
+    "net": -14,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Supply chain and logistics specialists",
+    "ko": "공급망·물류 전문가",
+    "net": 14,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Sales representatives, wholesale and manufacturing",
+    "ko": "도매·제조 영업 담당자",
+    "net": 11,
+    "r": 5.5,
+    "tier": "close"
+   }
+  ],
+  "n_related": 23,
+  "n_near": 9,
+  "n_near_fast": 4
+ },
+ "Security guards": {
+  "en": "Security guards",
+  "ko": "경비원",
+  "net": 5,
+  "picks": [
+   {
+    "en": "Law enforcement workers",
+    "ko": "경찰 등 법 집행 종사자",
+    "net": 3,
+    "r": 4,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Security management specialists",
+    "ko": "보안 관리 전문가",
+    "net": 44,
+    "r": 12,
+    "tier": "distant"
+   },
+   {
+    "en": "Firefighters",
+    "ko": "소방관",
+    "net": 6,
+    "r": 17,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Law enforcement workers",
+    "ko": "경찰 등 법 집행 종사자",
+    "net": 3,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Security management specialists",
+    "ko": "보안 관리 전문가",
+    "net": 44,
+    "r": 12,
+    "tier": "distant"
+   },
+   {
+    "en": "Firefighters",
+    "ko": "소방관",
+    "net": 6,
+    "r": 17,
+    "tier": "distant"
+   }
+  ],
+  "n_related": 3,
+  "n_near": 1,
+  "n_near_fast": 0
+ },
+ "Social scientists and related workers": {
+  "en": "Social scientists and related workers",
+  "ko": "사회과학 연구자",
+  "net": 5,
+  "picks": [
+   {
+    "en": "AI and machine learning specialists",
+    "ko": "AI·머신러닝 전문가",
+    "net": 38,
+    "r": 8,
+    "tier": "close"
+   },
+   {
+    "en": "Big data specialists",
+    "ko": "빅데이터 전문가",
+    "net": 31,
+    "r": 8,
+    "tier": "close"
+   },
+   {
+    "en": "Data analysts and scientists",
+    "ko": "데이터 분석가·데이터 과학자",
+    "net": 25,
+    "r": 8,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "University and higher education teachers",
+    "ko": "대학 교수·강사",
+    "net": 12,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Digital transformation specialists",
+    "ko": "디지털 전환 전문가",
+    "net": 25,
+    "r": 13,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Environmental protection professionals",
+    "ko": "환경보호 전문가",
+    "net": 10,
+    "r": 7,
+    "tier": "close"
+   },
+   {
+    "en": "Economists",
+    "ko": "경제학자",
+    "net": 6,
+    "r": 7.5,
+    "tier": "close"
+   },
+   {
+    "en": "Survey researchers",
+    "ko": "설문조사 연구원",
+    "net": -8,
+    "r": 7.5,
+    "tier": "close"
+   }
+  ],
+  "n_related": 14,
+  "n_near": 7,
+  "n_near_fast": 5
+ },
+ "Database administrators": {
+  "en": "Database administrators",
+  "ko": "데이터베이스 관리자",
+  "net": 5,
+  "picks": [
+   {
+    "en": "Internet of things specialists",
+    "ko": "사물인터넷(IoT) 전문가",
+    "net": 35,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Full stack engineers",
+    "ko": "풀스택 엔지니어",
+    "net": 32,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Big data specialists",
+    "ko": "빅데이터 전문가",
+    "net": 31,
+    "r": 1,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Blockchain developers",
+    "ko": "블록체인 개발자",
+    "net": 21,
+    "r": 12,
+    "tier": "distant"
+   },
+   {
+    "en": "ICT operations and user support technicians",
+    "ko": "IT 운영·사용자 지원 기술자",
+    "net": 8,
+    "r": 14,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Big data specialists",
+    "ko": "빅데이터 전문가",
+    "net": 31,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Data engineers",
+    "ko": "데이터 엔지니어",
+    "net": 23,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Database and network professionals",
+    "ko": "데이터베이스·네트워크 전문가",
+    "net": 19,
+    "r": 1,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 17,
+  "n_near": 12,
+  "n_near_fast": 11
+ },
+ "Car, van and motorcycle drivers": {
+  "en": "Car, van and motorcycle drivers",
+  "ko": "승용차·승합차·오토바이 운전기사",
+  "net": 5,
+  "picks": [
+   {
+    "en": "Heavy truck and bus drivers",
+    "ko": "대형 트럭·버스 운전기사",
+    "net": 11,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Light truck or delivery services drivers",
+    "ko": "소형 트럭·배송 기사",
+    "net": 11,
+    "r": 3,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Mechanics",
+    "ko": "정비사",
+    "net": 11,
+    "r": 17.5,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Heavy truck and bus drivers",
+    "ko": "대형 트럭·버스 운전기사",
+    "net": 11,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Light truck or delivery services drivers",
+    "ko": "소형 트럭·배송 기사",
+    "net": 11,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Transportation attendants and conductors",
+    "ko": "운송 승무원·검표원",
+    "net": 0,
+    "r": 7,
+    "tier": "close"
+   }
+  ],
+  "n_related": 4,
+  "n_near": 3,
+  "n_near_fast": 2
+ },
+ "Regulatory and government associate professionals": {
+  "en": "Regulatory and government associate professionals",
+  "ko": "정부 규제·행정 실무자",
+  "net": 4,
+  "picks": [
+   {
+    "en": "Compliance officers",
+    "ko": "준법감시 담당자",
+    "net": 3,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Claims adjusters, examiners, and investigators",
+    "ko": "손해사정사·보험 조사원",
+    "net": 3,
+    "r": 7,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Digital transformation specialists",
+    "ko": "디지털 전환 전문가",
+    "net": 25,
+    "r": 13,
+    "tier": "distant"
+   },
+   {
+    "en": "Management and organisation analysts",
+    "ko": "경영·조직 분석가",
+    "net": 4,
+    "r": 13,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Compliance officers",
+    "ko": "준법감시 담당자",
+    "net": 3,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Paralegals and legal assistants",
+    "ko": "법률 사무원",
+    "net": -7,
+    "r": 6,
+    "tier": "close"
+   },
+   {
+    "en": "Claims adjusters, examiners, and investigators",
+    "ko": "손해사정사·보험 조사원",
+    "net": 3,
+    "r": 7,
+    "tier": "close"
+   }
+  ],
+  "n_related": 16,
+  "n_near": 3,
+  "n_near_fast": 0
+ },
+ "Management and organisation analysts": {
+  "en": "Management and organisation analysts",
+  "ko": "경영·조직 분석가",
+  "net": 4,
+  "picks": [
+   {
+    "en": "AI and machine learning specialists",
+    "ko": "AI·머신러닝 전문가",
+    "net": 38,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Big data specialists",
+    "ko": "빅데이터 전문가",
+    "net": 31,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Data analysts and scientists",
+    "ko": "데이터 분석가·데이터 과학자",
+    "net": 25,
+    "r": 3,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Risk management specialists",
+    "ko": "리스크 관리 전문가",
+    "net": 17,
+    "r": 17,
+    "tier": "distant"
+   },
+   {
+    "en": "Digital marketing and strategy specialists",
+    "ko": "디지털 마케팅·전략 전문가",
+    "net": 18,
+    "r": 20,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Project managers",
+    "ko": "프로젝트 매니저",
+    "net": 14,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "AI and machine learning specialists",
+    "ko": "AI·머신러닝 전문가",
+    "net": 38,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Big data specialists",
+    "ko": "빅데이터 전문가",
+    "net": 31,
+    "r": 3,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 12,
+  "n_near": 8,
+  "n_near_fast": 7
+ },
+ "Event managers": {
+  "en": "Event managers",
+  "ko": "행사 기획자",
+  "net": 4,
+  "picks": [
+   {
+    "en": "Public relations professionals",
+    "ko": "홍보(PR) 전문가",
+    "net": 19,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Project managers",
+    "ko": "프로젝트 매니저",
+    "net": 14,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Social media strategist",
+    "ko": "소셜미디어 전략가",
+    "net": 8,
+    "r": 2,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Digital transformation specialists",
+    "ko": "디지털 전환 전문가",
+    "net": 25,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Management and organisation analysts",
+    "ko": "경영·조직 분석가",
+    "net": 4,
+    "r": 11,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Public relations professionals",
+    "ko": "홍보(PR) 전문가",
+    "net": 19,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Social media strategist",
+    "ko": "소셜미디어 전략가",
+    "net": 8,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Executive assistants",
+    "ko": "임원 비서",
+    "net": -13,
+    "r": 3,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 12,
+  "n_near": 4,
+  "n_near_fast": 2
+ },
+ "Judicial law clerks": {
+  "en": "Judicial law clerks",
+  "ko": "법원 재판 연구원",
+  "net": 4,
+  "picks": [
+   {
+    "en": "Arbitrators, mediators, and conciliators",
+    "ko": "중재인·조정인",
+    "net": 11,
+    "r": 7,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Compliance officers",
+    "ko": "준법감시 담당자",
+    "net": 3,
+    "r": 14,
+    "tier": "distant"
+   },
+   {
+    "en": "Regulatory and government associate professionals",
+    "ko": "정부 규제·행정 실무자",
+    "net": 4,
+    "r": 14,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Lawyers",
+    "ko": "변호사",
+    "net": 1,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Paralegals and legal assistants",
+    "ko": "법률 사무원",
+    "net": -7,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Legal secretaries",
+    "ko": "법률 비서",
+    "net": -17,
+    "r": 5,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 9,
+  "n_near": 4,
+  "n_near_fast": 1
+ },
+ "Transportation inspectors": {
+  "en": "Transportation inspectors",
+  "ko": "운송 검사원",
+  "net": 4,
+  "picks": [],
+  "far": [
+   {
+    "en": "Manufacturing, mining, construction, and distribution managers",
+    "ko": "제조·광업·건설·유통 관리자",
+    "net": 7,
+    "r": 14,
+    "tier": "distant"
+   },
+   {
+    "en": "Occupational health and safety specialists",
+    "ko": "산업안전보건 전문가",
+    "net": 7,
+    "r": 19,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Transportation attendants and conductors",
+    "ko": "운송 승무원·검표원",
+    "net": 0,
+    "r": 8,
+    "tier": "close"
+   },
+   {
+    "en": "Manufacturing, mining, construction, and distribution managers",
+    "ko": "제조·광업·건설·유통 관리자",
+    "net": 7,
+    "r": 14,
+    "tier": "distant"
+   },
+   {
+    "en": "Material-recording and stock-keeping clerks",
+    "ko": "자재·재고 기록 사무원",
+    "net": -25,
+    "r": 17,
+    "tier": "distant"
+   }
+  ],
+  "n_related": 4,
+  "n_near": 1,
+  "n_near_fast": 0
+ },
+ "Training and development specialists": {
+  "en": "Training and development specialists",
+  "ko": "교육·인재개발 담당자",
+  "net": 3,
+  "picks": [
+   {
+    "en": "Digital transformation specialists",
+    "ko": "디지털 전환 전문가",
+    "net": 25,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Social work and counselling professionals",
+    "ko": "사회복지사·상담 전문가",
+    "net": 20,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Organisational development specialists",
+    "ko": "조직개발 전문가",
+    "net": 14,
+    "r": 3,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Project managers",
+    "ko": "프로젝트 매니저",
+    "net": 14,
+    "r": 18,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Online learning managers",
+    "ko": "온라인 교육 매니저",
+    "net": 8,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Digital transformation specialists",
+    "ko": "디지털 전환 전문가",
+    "net": 25,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Management and organisation analysts",
+    "ko": "경영·조직 분석가",
+    "net": 4,
+    "r": 3,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 11,
+  "n_near": 10,
+  "n_near_fast": 5
+ },
+ "Compliance officers": {
+  "en": "Compliance officers",
+  "ko": "준법감시 담당자",
+  "net": 3,
+  "picks": [
+   {
+    "en": "Regulatory and government associate professionals",
+    "ko": "정부 규제·행정 실무자",
+    "net": 4,
+    "r": 5,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Digital transformation specialists",
+    "ko": "디지털 전환 전문가",
+    "net": 25,
+    "r": 13,
+    "tier": "distant"
+   },
+   {
+    "en": "Management and organisation analysts",
+    "ko": "경영·조직 분석가",
+    "net": 4,
+    "r": 13,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Regulatory and government associate professionals",
+    "ko": "정부 규제·행정 실무자",
+    "net": 4,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Paralegals and legal assistants",
+    "ko": "법률 사무원",
+    "net": -7,
+    "r": 6,
+    "tier": "close"
+   },
+   {
+    "en": "Claims adjusters, examiners, and investigators",
+    "ko": "손해사정사·보험 조사원",
+    "net": 3,
+    "r": 7,
+    "tier": "close"
+   }
+  ],
+  "n_related": 12,
+  "n_near": 3,
+  "n_near_fast": 0
+ },
+ "Writers and authors": {
+  "en": "Writers and authors",
+  "ko": "작가",
+  "net": 3,
+  "picks": [
+   {
+    "en": "Public relations professionals",
+    "ko": "홍보(PR) 전문가",
+    "net": 19,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Digital marketing and strategy specialists",
+    "ko": "디지털 마케팅·전략 전문가",
+    "net": 18,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Media and communication workers",
+    "ko": "미디어·커뮤니케이션 종사자",
+    "net": 18,
+    "r": 5,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Product managers",
+    "ko": "프로덕트 매니저",
+    "net": 11,
+    "r": 13,
+    "tier": "distant"
+   },
+   {
+    "en": "UI and UX designers",
+    "ko": "UI·UX 디자이너",
+    "net": 3,
+    "r": 15,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Public relations professionals",
+    "ko": "홍보(PR) 전문가",
+    "net": 19,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Social media strategist",
+    "ko": "소셜미디어 전략가",
+    "net": 8,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Advertising professionals",
+    "ko": "광고 전문가",
+    "net": 6,
+    "r": 3,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 9,
+  "n_near": 5,
+  "n_near_fast": 3
+ },
+ "General and operations managers": {
+  "en": "General and operations managers",
+  "ko": "총괄·운영 관리자",
+  "net": 3,
+  "picks": [
+   {
+    "en": "Product managers",
+    "ko": "프로덕트 매니저",
+    "net": 11,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Manufacturing, mining, construction, and distribution managers",
+    "ko": "제조·광업·건설·유통 관리자",
+    "net": 7,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Project managers",
+    "ko": "프로젝트 매니저",
+    "net": 14,
+    "r": 7,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Digital transformation specialists",
+    "ko": "디지털 전환 전문가",
+    "net": 25,
+    "r": 17,
+    "tier": "distant"
+   },
+   {
+    "en": "Management and organisation analysts",
+    "ko": "경영·조직 분석가",
+    "net": 4,
+    "r": 17,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Managing directors and chief executives",
+    "ko": "대표이사·최고경영자",
+    "net": 3,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Business services and administration managers",
+    "ko": "경영지원·행정 관리자",
+    "net": -4,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Manufacturing, mining, construction, and distribution managers",
+    "ko": "제조·광업·건설·유통 관리자",
+    "net": 7,
+    "r": 3,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 11,
+  "n_near": 6,
+  "n_near_fast": 3
+ },
+ "Claims adjusters, examiners, and investigators": {
+  "en": "Claims adjusters, examiners, and investigators",
+  "ko": "손해사정사·보험 조사원",
+  "net": 3,
+  "picks": [
+   {
+    "en": "Regulatory and government associate professionals",
+    "ko": "정부 규제·행정 실무자",
+    "net": 4,
+    "r": 6,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Lawyers",
+    "ko": "변호사",
+    "net": 1,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Arbitrators, mediators, and conciliators",
+    "ko": "중재인·조정인",
+    "net": 11,
+    "r": 18,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Finance and insurance clerks",
+    "ko": "금융·보험 사무원",
+    "net": 0,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Customer service workers",
+    "ko": "고객 상담원",
+    "net": -16,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Insurance underwriters",
+    "ko": "보험 심사역",
+    "net": -12,
+    "r": 4,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 11,
+  "n_near": 5,
+  "n_near_fast": 0
+ },
+ "Managing directors and chief executives": {
+  "en": "Managing directors and chief executives",
+  "ko": "대표이사·최고경영자",
+  "net": 3,
+  "picks": [
+   {
+    "en": "Digital transformation specialists",
+    "ko": "디지털 전환 전문가",
+    "net": 25,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Organisational development specialists",
+    "ko": "조직개발 전문가",
+    "net": 14,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Strategic advisors",
+    "ko": "전략 자문가",
+    "net": 14,
+    "r": 2,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Public relations professionals",
+    "ko": "홍보(PR) 전문가",
+    "net": 19,
+    "r": 16,
+    "tier": "distant"
+   },
+   {
+    "en": "Social media strategist",
+    "ko": "소셜미디어 전략가",
+    "net": 8,
+    "r": 16,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "General and operations managers",
+    "ko": "총괄·운영 관리자",
+    "net": 3,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Digital transformation specialists",
+    "ko": "디지털 전환 전문가",
+    "net": 25,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Management and organisation analysts",
+    "ko": "경영·조직 분석가",
+    "net": 4,
+    "r": 2,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 11,
+  "n_near": 5,
+  "n_near_fast": 3
+ },
+ "UI and UX designers": {
+  "en": "UI and UX designers",
+  "ko": "UI·UX 디자이너",
+  "net": 3,
+  "picks": [
+   {
+    "en": "Internet of things specialists",
+    "ko": "사물인터넷(IoT) 전문가",
+    "net": 35,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Full stack engineers",
+    "ko": "풀스택 엔지니어",
+    "net": 32,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Fintech engineers",
+    "ko": "핀테크 엔지니어",
+    "net": 24,
+    "r": 3,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Digital marketing and strategy specialists",
+    "ko": "디지털 마케팅·전략 전문가",
+    "net": 18,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Social media strategist",
+    "ko": "소셜미디어 전략가",
+    "net": 8,
+    "r": 11,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Full stack engineers",
+    "ko": "풀스택 엔지니어",
+    "net": 32,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Web developers",
+    "ko": "웹 개발자",
+    "net": -22,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Devops engineer",
+    "ko": "데브옵스 엔지니어",
+    "net": 18,
+    "r": 3,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 19,
+  "n_near": 13,
+  "n_near_fast": 9
+ },
+ "Law enforcement workers": {
+  "en": "Law enforcement workers",
+  "ko": "경찰 등 법 집행 종사자",
+  "net": 3,
+  "picks": [],
+  "far": [
+   {
+    "en": "Social work and counselling professionals",
+    "ko": "사회복지사·상담 전문가",
+    "net": 20,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Security guards",
+    "ko": "경비원",
+    "net": 5,
+    "r": 12.7,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Social work and counselling professionals",
+    "ko": "사회복지사·상담 전문가",
+    "net": 20,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Security guards",
+    "ko": "경비원",
+    "net": 5,
+    "r": 12.7,
+    "tier": "distant"
+   },
+   {
+    "en": "Compliance officers",
+    "ko": "준법감시 담당자",
+    "net": 3,
+    "r": 16,
+    "tier": "distant"
+   }
+  ],
+  "n_related": 7,
+  "n_near": 0,
+  "n_near_fast": 0
+ },
+ "Assembly and factory workers": {
+  "en": "Assembly and factory workers",
+  "ko": "조립·공장 노동자",
+  "net": 3,
+  "picks": [
+   {
+    "en": "Mining, petroleum and other extraction workers",
+    "ko": "광업·석유 채굴 종사자",
+    "net": 10,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Drafters, engineering technicians, and mapping technicians",
+    "ko": "제도사·공학 기술자·지도 제작 기술자",
+    "net": 6,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Mechanics",
+    "ko": "정비사",
+    "net": 11,
+    "r": 6,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Industrial engineers",
+    "ko": "산업공학 엔지니어",
+    "net": 18,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Mechanical engineers",
+    "ko": "기계 엔지니어",
+    "net": 11,
+    "r": 15,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Mining, petroleum and other extraction workers",
+    "ko": "광업·석유 채굴 종사자",
+    "net": 10,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Drafters, engineering technicians, and mapping technicians",
+    "ko": "제도사·공학 기술자·지도 제작 기술자",
+    "net": 6,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Mechanics",
+    "ko": "정비사",
+    "net": 11,
+    "r": 6,
+    "tier": "close"
+   }
+  ],
+  "n_related": 10,
+  "n_near": 3,
+  "n_near_fast": 2
+ },
+ "Water transportation workers": {
+  "en": "Water transportation workers",
+  "ko": "선박 운항 종사자",
+  "net": 2,
+  "picks": [
+   {
+    "en": "Heavy truck and bus drivers",
+    "ko": "대형 트럭·버스 운전기사",
+    "net": 11,
+    "r": 9,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Fishing and hunting workers",
+    "ko": "어업·수렵 종사자",
+    "net": 7,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Mining, petroleum and other extraction workers",
+    "ko": "광업·석유 채굴 종사자",
+    "net": 10,
+    "r": 13,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Heavy truck and bus drivers",
+    "ko": "대형 트럭·버스 운전기사",
+    "net": 11,
+    "r": 9,
+    "tier": "close"
+   },
+   {
+    "en": "Fishing and hunting workers",
+    "ko": "어업·수렵 종사자",
+    "net": 7,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Mining, petroleum and other extraction workers",
+    "ko": "광업·석유 채굴 종사자",
+    "net": 10,
+    "r": 13,
+    "tier": "distant"
+   }
+  ],
+  "n_related": 6,
+  "n_near": 1,
+  "n_near_fast": 1
+ },
+ "Human resources professionals": {
+  "en": "Human resources professionals",
+  "ko": "인사(HR) 담당자",
+  "net": 2,
+  "picks": [
+   {
+    "en": "Organisational development specialists",
+    "ko": "조직개발 전문가",
+    "net": 14,
+    "r": 10,
+    "tier": "close"
+   },
+   {
+    "en": "Training and development specialists",
+    "ko": "교육·인재개발 담당자",
+    "net": 3,
+    "r": 10,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Digital transformation specialists",
+    "ko": "디지털 전환 전문가",
+    "net": 25,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Management and organisation analysts",
+    "ko": "경영·조직 분석가",
+    "net": 4,
+    "r": 11,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Business services and administration managers",
+    "ko": "경영지원·행정 관리자",
+    "net": -4,
+    "r": 9,
+    "tier": "close"
+   },
+   {
+    "en": "Organisational development specialists",
+    "ko": "조직개발 전문가",
+    "net": 14,
+    "r": 10,
+    "tier": "close"
+   },
+   {
+    "en": "Training and development specialists",
+    "ko": "교육·인재개발 담당자",
+    "net": 3,
+    "r": 10,
+    "tier": "close"
+   }
+  ],
+  "n_related": 9,
+  "n_near": 3,
+  "n_near_fast": 1
+ },
+ "Commercial and industrial designers": {
+  "en": "Commercial and industrial designers",
+  "ko": "제품·산업 디자이너",
+  "net": 2,
+  "picks": [
+   {
+    "en": "Fashion designers",
+    "ko": "패션 디자이너",
+    "net": 7,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Drafters, engineering technicians, and mapping technicians",
+    "ko": "제도사·공학 기술자·지도 제작 기술자",
+    "net": 6,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Industrial engineers",
+    "ko": "산업공학 엔지니어",
+    "net": 18,
+    "r": 6,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Mechanical engineers",
+    "ko": "기계 엔지니어",
+    "net": 11,
+    "r": 11,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Drafters, engineering technicians, and mapping technicians",
+    "ko": "제도사·공학 기술자·지도 제작 기술자",
+    "net": 6,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Fashion designers",
+    "ko": "패션 디자이너",
+    "net": 7,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Industrial engineers",
+    "ko": "산업공학 엔지니어",
+    "net": 18,
+    "r": 6,
+    "tier": "close"
+   }
+  ],
+  "n_related": 5,
+  "n_near": 3,
+  "n_near_fast": 1
+ },
+ "Concierges": {
+  "en": "Concierges",
+  "ko": "컨시어지",
+  "net": 2,
+  "picks": [
+   {
+    "en": "Hotel and restaurant managers",
+    "ko": "호텔·레스토랑 관리자",
+    "net": 13,
+    "r": 8,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Food and beverage serving workers",
+    "ko": "식음료 서빙 종사자",
+    "net": 7,
+    "r": 13,
+    "tier": "distant"
+   },
+   {
+    "en": "Event managers",
+    "ko": "행사 기획자",
+    "net": 4,
+    "r": 16,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Transportation attendants and conductors",
+    "ko": "운송 승무원·검표원",
+    "net": 0,
+    "r": 6,
+    "tier": "close"
+   },
+   {
+    "en": "Hotel and restaurant managers",
+    "ko": "호텔·레스토랑 관리자",
+    "net": 13,
+    "r": 8,
+    "tier": "close"
+   },
+   {
+    "en": "Food and beverage serving workers",
+    "ko": "식음료 서빙 종사자",
+    "net": 7,
+    "r": 13,
+    "tier": "distant"
+   }
+  ],
+  "n_related": 6,
+  "n_near": 2,
+  "n_near_fast": 1
+ },
+ "Printing and related trades workers": {
+  "en": "Printing and related trades workers",
+  "ko": "인쇄 관련 기능공",
+  "net": 2,
+  "picks": [
+   {
+    "en": "Garment and related trades workers",
+    "ko": "의류 제조 기능공",
+    "net": 1,
+    "r": 8,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Mechanics",
+    "ko": "정비사",
+    "net": 11,
+    "r": 19,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Garment and related trades workers",
+    "ko": "의류 제조 기능공",
+    "net": 1,
+    "r": 8,
+    "tier": "close"
+   },
+   {
+    "en": "Mechanics",
+    "ko": "정비사",
+    "net": 11,
+    "r": 19,
+    "tier": "distant"
+   }
+  ],
+  "n_related": 2,
+  "n_near": 1,
+  "n_near_fast": 0
+ },
+ "Garment and related trades workers": {
+  "en": "Garment and related trades workers",
+  "ko": "의류 제조 기능공",
+  "net": 1,
+  "picks": [
+   {
+    "en": "Fashion designers",
+    "ko": "패션 디자이너",
+    "net": 7,
+    "r": 9,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Printing and related trades workers",
+    "ko": "인쇄 관련 기능공",
+    "net": 2,
+    "r": 13,
+    "tier": "distant"
+   },
+   {
+    "en": "Mechanics",
+    "ko": "정비사",
+    "net": 11,
+    "r": 16.5,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Fashion designers",
+    "ko": "패션 디자이너",
+    "net": 7,
+    "r": 9,
+    "tier": "close"
+   },
+   {
+    "en": "Printing and related trades workers",
+    "ko": "인쇄 관련 기능공",
+    "net": 2,
+    "r": 13,
+    "tier": "distant"
+   },
+   {
+    "en": "Handicraft workers",
+    "ko": "수공예 종사자",
+    "net": -15,
+    "r": 14,
+    "tier": "distant"
+   }
+  ],
+  "n_related": 4,
+  "n_near": 1,
+  "n_near_fast": 0
+ },
+ "Religious professionals": {
+  "en": "Religious professionals",
+  "ko": "성직자",
+  "net": 1,
+  "picks": [
+   {
+    "en": "Social work and counselling professionals",
+    "ko": "사회복지사·상담 전문가",
+    "net": 20,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "University and higher education teachers",
+    "ko": "대학 교수·강사",
+    "net": 12,
+    "r": 10,
+    "tier": "close"
+   },
+   {
+    "en": "Online learning managers",
+    "ko": "온라인 교육 매니저",
+    "net": 8,
+    "r": 9,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Psychologists and psychiatrists",
+    "ko": "심리학자·정신과 의사",
+    "net": 10,
+    "r": 20,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Social work and counselling professionals",
+    "ko": "사회복지사·상담 전문가",
+    "net": 20,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Online learning managers",
+    "ko": "온라인 교육 매니저",
+    "net": 8,
+    "r": 9,
+    "tier": "close"
+   },
+   {
+    "en": "University and higher education teachers",
+    "ko": "대학 교수·강사",
+    "net": 12,
+    "r": 10,
+    "tier": "close"
+   }
+  ],
+  "n_related": 4,
+  "n_near": 3,
+  "n_near_fast": 2
+ },
+ "Lawyers": {
+  "en": "Lawyers",
+  "ko": "변호사",
+  "net": 1,
+  "picks": [
+   {
+    "en": "Arbitrators, mediators, and conciliators",
+    "ko": "중재인·조정인",
+    "net": 11,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Judicial law clerks",
+    "ko": "법원 재판 연구원",
+    "net": 4,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Claims adjusters, examiners, and investigators",
+    "ko": "손해사정사·보험 조사원",
+    "net": 3,
+    "r": 6,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Compliance officers",
+    "ko": "준법감시 담당자",
+    "net": 3,
+    "r": 15,
+    "tier": "distant"
+   },
+   {
+    "en": "Regulatory and government associate professionals",
+    "ko": "정부 규제·행정 실무자",
+    "net": 4,
+    "r": 15,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Judicial law clerks",
+    "ko": "법원 재판 연구원",
+    "net": 4,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Arbitrators, mediators, and conciliators",
+    "ko": "중재인·조정인",
+    "net": 11,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Claims adjusters, examiners, and investigators",
+    "ko": "손해사정사·보험 조사원",
+    "net": 3,
+    "r": 6,
+    "tier": "close"
+   }
+  ],
+  "n_related": 10,
+  "n_near": 4,
+  "n_near_fast": 1
+ },
+ "Marketing professionals": {
+  "en": "Marketing professionals",
+  "ko": "마케팅 전문가",
+  "net": 0,
+  "picks": [
+   {
+    "en": "Data analysts and scientists",
+    "ko": "데이터 분석가·데이터 과학자",
+    "net": 25,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Business intelligence analysts",
+    "ko": "비즈니스 인텔리전스(BI) 분석가",
+    "net": 19,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Digital marketing and strategy specialists",
+    "ko": "디지털 마케팅·전략 전문가",
+    "net": 18,
+    "r": 2,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Sales and purchasing agents and brokers",
+    "ko": "판매·구매 대리인·중개인",
+    "net": 5,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Financial and investment advisers",
+    "ko": "금융·투자 자문가",
+    "net": 9,
+    "r": 12.5,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Product managers",
+    "ko": "프로덕트 매니저",
+    "net": 11,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Digital marketing and strategy specialists",
+    "ko": "디지털 마케팅·전략 전문가",
+    "net": 18,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Advertising professionals",
+    "ko": "광고 전문가",
+    "net": 6,
+    "r": 2.5,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 25,
+  "n_near": 14,
+  "n_near_fast": 11
+ },
+ "Transportation attendants and conductors": {
+  "en": "Transportation attendants and conductors",
+  "ko": "운송 승무원·검표원",
+  "net": 0,
+  "picks": [
+   {
+    "en": "Car, van and motorcycle drivers",
+    "ko": "승용차·승합차·오토바이 운전기사",
+    "net": 5,
+    "r": 10,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Heavy truck and bus drivers",
+    "ko": "대형 트럭·버스 운전기사",
+    "net": 11,
+    "r": 10.7,
+    "tier": "distant"
+   },
+   {
+    "en": "Concierges",
+    "ko": "컨시어지",
+    "net": 2,
+    "r": 11,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Car, van and motorcycle drivers",
+    "ko": "승용차·승합차·오토바이 운전기사",
+    "net": 5,
+    "r": 10,
+    "tier": "close"
+   },
+   {
+    "en": "Heavy truck and bus drivers",
+    "ko": "대형 트럭·버스 운전기사",
+    "net": 11,
+    "r": 10.7,
+    "tier": "distant"
+   },
+   {
+    "en": "Concierges",
+    "ko": "컨시어지",
+    "net": 2,
+    "r": 11,
+    "tier": "distant"
+   }
+  ],
+  "n_related": 6,
+  "n_near": 1,
+  "n_near_fast": 0
+ },
+ "Financial analysts": {
+  "en": "Financial analysts",
+  "ko": "재무 분석가",
+  "net": 0,
+  "picks": [
+   {
+    "en": "Fintech engineers",
+    "ko": "핀테크 엔지니어",
+    "net": 24,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Risk management specialists",
+    "ko": "리스크 관리 전문가",
+    "net": 17,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Investment fund managers",
+    "ko": "투자 펀드 매니저",
+    "net": 15,
+    "r": 3,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Digital marketing and strategy specialists",
+    "ko": "디지털 마케팅·전략 전문가",
+    "net": 18,
+    "r": 12,
+    "tier": "distant"
+   },
+   {
+    "en": "Economists",
+    "ko": "경제학자",
+    "net": 6,
+    "r": 15,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Financial and investment advisers",
+    "ko": "금융·투자 자문가",
+    "net": 9,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Securities and finance dealers and brokers",
+    "ko": "증권·금융 딜러·브로커",
+    "net": 9,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Investment fund managers",
+    "ko": "투자 펀드 매니저",
+    "net": 15,
+    "r": 3,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 19,
+  "n_near": 8,
+  "n_near_fast": 5
+ },
+ "Finance and insurance clerks": {
+  "en": "Finance and insurance clerks",
+  "ko": "금융·보험 사무원",
+  "net": 0,
+  "picks": [],
+  "far": [
+   {
+    "en": "Claims adjusters, examiners, and investigators",
+    "ko": "손해사정사·보험 조사원",
+    "net": 3,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Securities and finance dealers and brokers",
+    "ko": "증권·금융 딜러·브로커",
+    "net": 9,
+    "r": 13,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Customer service workers",
+    "ko": "고객 상담원",
+    "net": -16,
+    "r": 3.3,
+    "tier": "very close"
+   },
+   {
+    "en": "Credit and loans officers",
+    "ko": "대출 심사역",
+    "net": -2,
+    "r": 4.7,
+    "tier": "very close"
+   },
+   {
+    "en": "Accounting, bookkeeping and payroll clerks",
+    "ko": "회계·경리·급여 사무원",
+    "net": -21,
+    "r": 5.5,
+    "tier": "close"
+   }
+  ],
+  "n_related": 13,
+  "n_near": 5,
+  "n_near_fast": 0
+ },
+ "Sheet and structural metal workers": {
+  "en": "Sheet and structural metal workers",
+  "ko": "판금·철골 기능공",
+  "net": -1,
+  "picks": [
+   {
+    "en": "Construction laborers",
+    "ko": "건설 단순노무자",
+    "net": 15,
+    "r": 10,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Construction trades workers",
+    "ko": "건설 기능공",
+    "net": 14,
+    "r": 10.7,
+    "tier": "distant"
+   },
+   {
+    "en": "Mechanics",
+    "ko": "정비사",
+    "net": 11,
+    "r": 11,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Construction laborers",
+    "ko": "건설 단순노무자",
+    "net": 15,
+    "r": 10,
+    "tier": "close"
+   },
+   {
+    "en": "Construction trades workers",
+    "ko": "건설 기능공",
+    "net": 14,
+    "r": 10.7,
+    "tier": "distant"
+   },
+   {
+    "en": "Mechanics",
+    "ko": "정비사",
+    "net": 11,
+    "r": 11,
+    "tier": "distant"
+   }
+  ],
+  "n_related": 4,
+  "n_near": 1,
+  "n_near_fast": 1
+ },
+ "Credit and loans officers": {
+  "en": "Credit and loans officers",
+  "ko": "대출 심사역",
+  "net": -2,
+  "picks": [
+   {
+    "en": "Financial and investment advisers",
+    "ko": "금융·투자 자문가",
+    "net": 9,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Risk management specialists",
+    "ko": "리스크 관리 전문가",
+    "net": 17,
+    "r": 7,
+    "tier": "close"
+   },
+   {
+    "en": "Securities and finance dealers and brokers",
+    "ko": "증권·금융 딜러·브로커",
+    "net": 9,
+    "r": 8,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Investment fund managers",
+    "ko": "투자 펀드 매니저",
+    "net": 15,
+    "r": 14,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Finance and insurance clerks",
+    "ko": "금융·보험 사무원",
+    "net": 0,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Financial and investment advisers",
+    "ko": "금융·투자 자문가",
+    "net": 9,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Financial analysts",
+    "ko": "재무 분석가",
+    "net": 0,
+    "r": 6.5,
+    "tier": "close"
+   }
+  ],
+  "n_related": 10,
+  "n_near": 5,
+  "n_near_fast": 1
+ },
+ "Shop salespersons": {
+  "en": "Shop salespersons",
+  "ko": "매장 판매원",
+  "net": -2,
+  "picks": [
+   {
+    "en": "Assembly and factory workers",
+    "ko": "조립·공장 노동자",
+    "net": 3,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Home appliance installers and repairers",
+    "ko": "가전제품 설치·수리원",
+    "net": 10,
+    "r": 6,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Sales representatives, wholesale and manufacturing",
+    "ko": "도매·제조 영업 담당자",
+    "net": 11,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Sales and purchasing agents and brokers",
+    "ko": "판매·구매 대리인·중개인",
+    "net": 5,
+    "r": 12,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Assembly and factory workers",
+    "ko": "조립·공장 노동자",
+    "net": 3,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Street and door-to-door sales workers",
+    "ko": "방문·노점 판매원",
+    "net": -14,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Cashiers",
+    "ko": "계산원",
+    "net": -16,
+    "r": 6,
+    "tier": "close"
+   }
+  ],
+  "n_related": 12,
+  "n_near": 7,
+  "n_near_fast": 1
+ },
+ "Business services and administration managers": {
+  "en": "Business services and administration managers",
+  "ko": "경영지원·행정 관리자",
+  "net": -4,
+  "picks": [
+   {
+    "en": "Manufacturing, mining, construction, and distribution managers",
+    "ko": "제조·광업·건설·유통 관리자",
+    "net": 7,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "General and operations managers",
+    "ko": "총괄·운영 관리자",
+    "net": 3,
+    "r": 1.5,
+    "tier": "very close"
+   },
+   {
+    "en": "Project managers",
+    "ko": "프로젝트 매니저",
+    "net": 14,
+    "r": 8.5,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Industrial engineers",
+    "ko": "산업공학 엔지니어",
+    "net": 18,
+    "r": 12,
+    "tier": "distant"
+   },
+   {
+    "en": "Managing directors and chief executives",
+    "ko": "대표이사·최고경영자",
+    "net": 3,
+    "r": 13,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "General and operations managers",
+    "ko": "총괄·운영 관리자",
+    "net": 3,
+    "r": 1.5,
+    "tier": "very close"
+   },
+   {
+    "en": "Executive assistants",
+    "ko": "임원 비서",
+    "net": -13,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Manufacturing, mining, construction, and distribution managers",
+    "ko": "제조·광업·건설·유통 관리자",
+    "net": 7,
+    "r": 3,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 16,
+  "n_near": 7,
+  "n_near_fast": 2
+ },
+ "Title examiners, abstractors, and searchers": {
+  "en": "Title examiners, abstractors, and searchers",
+  "ko": "부동산 권리 조사원",
+  "net": -6,
+  "picks": [],
+  "far": [
+   {
+    "en": "Judicial law clerks",
+    "ko": "법원 재판 연구원",
+    "net": 4,
+    "r": 13,
+    "tier": "distant"
+   },
+   {
+    "en": "Compliance officers",
+    "ko": "준법감시 담당자",
+    "net": 3,
+    "r": 14,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Paralegals and legal assistants",
+    "ko": "법률 사무원",
+    "net": -7,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Finance and insurance clerks",
+    "ko": "금융·보험 사무원",
+    "net": 0,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Legal secretaries",
+    "ko": "법률 비서",
+    "net": -17,
+    "r": 8,
+    "tier": "close"
+   }
+  ],
+  "n_related": 8,
+  "n_near": 3,
+  "n_near_fast": 0
+ },
+ "Paralegals and legal assistants": {
+  "en": "Paralegals and legal assistants",
+  "ko": "법률 사무원",
+  "net": -7,
+  "picks": [],
+  "far": [
+   {
+    "en": "Lawyers",
+    "ko": "변호사",
+    "net": 1,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Judicial law clerks",
+    "ko": "법원 재판 연구원",
+    "net": 4,
+    "r": 12,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Legal secretaries",
+    "ko": "법률 비서",
+    "net": -17,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Title examiners, abstractors, and searchers",
+    "ko": "부동산 권리 조사원",
+    "net": -6,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Administrative assistants",
+    "ko": "행정 보조원",
+    "net": -22,
+    "r": 5,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 11,
+  "n_near": 4,
+  "n_near_fast": 0
+ },
+ "Survey researchers": {
+  "en": "Survey researchers",
+  "ko": "설문조사 연구원",
+  "net": -8,
+  "picks": [
+   {
+    "en": "AI and machine learning specialists",
+    "ko": "AI·머신러닝 전문가",
+    "net": 38,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Mathematicians, actuaries and statisticians",
+    "ko": "수학자·보험계리사·통계학자",
+    "net": 33,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Big data specialists",
+    "ko": "빅데이터 전문가",
+    "net": 31,
+    "r": 1,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Online learning managers",
+    "ko": "온라인 교육 매니저",
+    "net": 8,
+    "r": 17,
+    "tier": "distant"
+   },
+   {
+    "en": "Fintech engineers",
+    "ko": "핀테크 엔지니어",
+    "net": 24,
+    "r": 19,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "AI and machine learning specialists",
+    "ko": "AI·머신러닝 전문가",
+    "net": 38,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Big data specialists",
+    "ko": "빅데이터 전문가",
+    "net": 31,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Data analysts and scientists",
+    "ko": "데이터 분석가·데이터 과학자",
+    "net": 25,
+    "r": 1,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 15,
+  "n_near": 12,
+  "n_near_fast": 9
+ },
+ "Recruiters": {
+  "en": "Recruiters",
+  "ko": "채용 담당자",
+  "net": -10,
+  "picks": [
+   {
+    "en": "Organisational development specialists",
+    "ko": "조직개발 전문가",
+    "net": 14,
+    "r": 10,
+    "tier": "close"
+   },
+   {
+    "en": "Training and development specialists",
+    "ko": "교육·인재개발 담당자",
+    "net": 3,
+    "r": 10,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Digital transformation specialists",
+    "ko": "디지털 전환 전문가",
+    "net": 25,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Management and organisation analysts",
+    "ko": "경영·조직 분석가",
+    "net": 4,
+    "r": 11,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Business services and administration managers",
+    "ko": "경영지원·행정 관리자",
+    "net": -4,
+    "r": 9,
+    "tier": "close"
+   },
+   {
+    "en": "Organisational development specialists",
+    "ko": "조직개발 전문가",
+    "net": 14,
+    "r": 10,
+    "tier": "close"
+   },
+   {
+    "en": "Training and development specialists",
+    "ko": "교육·인재개발 담당자",
+    "net": 3,
+    "r": 10,
+    "tier": "close"
+   }
+  ],
+  "n_related": 9,
+  "n_near": 3,
+  "n_near_fast": 1
+ },
+ "Accountants and auditors": {
+  "en": "Accountants and auditors",
+  "ko": "회계사·감사인",
+  "net": -10,
+  "picks": [
+   {
+    "en": "Financial and investment advisers",
+    "ko": "금융·투자 자문가",
+    "net": 9,
+    "r": 8,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Digital transformation specialists",
+    "ko": "디지털 전환 전문가",
+    "net": 25,
+    "r": 12,
+    "tier": "distant"
+   },
+   {
+    "en": "Management and organisation analysts",
+    "ko": "경영·조직 분석가",
+    "net": 4,
+    "r": 12,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Accounting, bookkeeping and payroll clerks",
+    "ko": "회계·경리·급여 사무원",
+    "net": -21,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Credit and loans officers",
+    "ko": "대출 심사역",
+    "net": -2,
+    "r": 7,
+    "tier": "close"
+   },
+   {
+    "en": "Financial and investment advisers",
+    "ko": "금융·투자 자문가",
+    "net": 9,
+    "r": 8,
+    "tier": "close"
+   }
+  ],
+  "n_related": 11,
+  "n_near": 4,
+  "n_near_fast": 0
+ },
+ "Graphic designers": {
+  "en": "Graphic designers",
+  "ko": "그래픽 디자이너",
+  "net": -11,
+  "picks": [
+   {
+    "en": "UI and UX designers",
+    "ko": "UI·UX 디자이너",
+    "net": 3,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Full stack engineers",
+    "ko": "풀스택 엔지니어",
+    "net": 32,
+    "r": 10,
+    "tier": "close"
+   },
+   {
+    "en": "Fintech engineers",
+    "ko": "핀테크 엔지니어",
+    "net": 24,
+    "r": 10,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Fashion designers",
+    "ko": "패션 디자이너",
+    "net": 7,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Printing and related trades workers",
+    "ko": "인쇄 관련 기능공",
+    "net": 2,
+    "r": 13,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "UI and UX designers",
+    "ko": "UI·UX 디자이너",
+    "net": 3,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Commercial and industrial designers",
+    "ko": "제품·산업 디자이너",
+    "net": 2,
+    "r": 8,
+    "tier": "close"
+   },
+   {
+    "en": "Devops engineer",
+    "ko": "데브옵스 엔지니어",
+    "net": 18,
+    "r": 10,
+    "tier": "close"
+   }
+  ],
+  "n_related": 11,
+  "n_near": 6,
+  "n_near_fast": 3
+ },
+ "Insurance underwriters": {
+  "en": "Insurance underwriters",
+  "ko": "보험 심사역",
+  "net": -12,
+  "picks": [
+   {
+    "en": "Risk management specialists",
+    "ko": "리스크 관리 전문가",
+    "net": 17,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Claims adjusters, examiners, and investigators",
+    "ko": "손해사정사·보험 조사원",
+    "net": 3,
+    "r": 5,
+    "tier": "very close"
+   },
+   {
+    "en": "Financial and investment advisers",
+    "ko": "금융·투자 자문가",
+    "net": 9,
+    "r": 6,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Mathematicians, actuaries and statisticians",
+    "ko": "수학자·보험계리사·통계학자",
+    "net": 33,
+    "r": 14,
+    "tier": "distant"
+   },
+   {
+    "en": "Investment fund managers",
+    "ko": "투자 펀드 매니저",
+    "net": 15,
+    "r": 16,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Risk management specialists",
+    "ko": "리스크 관리 전문가",
+    "net": 17,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Credit and loans officers",
+    "ko": "대출 심사역",
+    "net": -2,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Claims adjusters, examiners, and investigators",
+    "ko": "손해사정사·보험 조사원",
+    "net": 3,
+    "r": 5,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 11,
+  "n_near": 7,
+  "n_near_fast": 1
+ },
+ "Executive assistants": {
+  "en": "Executive assistants",
+  "ko": "임원 비서",
+  "net": -13,
+  "picks": [],
+  "far": [
+   {
+    "en": "Managing directors and chief executives",
+    "ko": "대표이사·최고경영자",
+    "net": 3,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Human resources professionals",
+    "ko": "인사(HR) 담당자",
+    "net": 2,
+    "r": 12,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Administrative assistants",
+    "ko": "행정 보조원",
+    "net": -22,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Business services and administration managers",
+    "ko": "경영지원·행정 관리자",
+    "net": -4,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Legal secretaries",
+    "ko": "법률 비서",
+    "net": -17,
+    "r": 3,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 14,
+  "n_near": 4,
+  "n_near_fast": 0
+ },
+ "Street and door-to-door sales workers": {
+  "en": "Street and door-to-door sales workers",
+  "ko": "방문·노점 판매원",
+  "net": -14,
+  "picks": [
+   {
+    "en": "Sales representatives, wholesale and manufacturing",
+    "ko": "도매·제조 영업 담당자",
+    "net": 11,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Light truck or delivery services drivers",
+    "ko": "소형 트럭·배송 기사",
+    "net": 11,
+    "r": 8,
+    "tier": "close"
+   },
+   {
+    "en": "Sales and purchasing agents and brokers",
+    "ko": "판매·구매 대리인·중개인",
+    "net": 5,
+    "r": 6,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Advertising professionals",
+    "ko": "광고 전문가",
+    "net": 6,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Sales, account, and relationship managers",
+    "ko": "영업·고객 관리 매니저",
+    "net": 14,
+    "r": 13,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Shop salespersons",
+    "ko": "매장 판매원",
+    "net": -2,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Sales representatives, wholesale and manufacturing",
+    "ko": "도매·제조 영업 담당자",
+    "net": 11,
+    "r": 4,
+    "tier": "very close"
+   },
+   {
+    "en": "Cashiers",
+    "ko": "계산원",
+    "net": -16,
+    "r": 5,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 11,
+  "n_near": 6,
+  "n_near_fast": 2
+ },
+ "Telemarketers": {
+  "en": "Telemarketers",
+  "ko": "텔레마케터",
+  "net": -14,
+  "picks": [
+   {
+    "en": "Advertising professionals",
+    "ko": "광고 전문가",
+    "net": 6,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Sales and purchasing agents and brokers",
+    "ko": "판매·구매 대리인·중개인",
+    "net": 5,
+    "r": 1,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Public relations professionals",
+    "ko": "홍보(PR) 전문가",
+    "net": 19,
+    "r": 15,
+    "tier": "distant"
+   },
+   {
+    "en": "Social media strategist",
+    "ko": "소셜미디어 전략가",
+    "net": 8,
+    "r": 15,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Sales and purchasing agents and brokers",
+    "ko": "판매·구매 대리인·중개인",
+    "net": 5,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Customer service workers",
+    "ko": "고객 상담원",
+    "net": -16,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Advertising professionals",
+    "ko": "광고 전문가",
+    "net": 6,
+    "r": 3,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 14,
+  "n_near": 5,
+  "n_near_fast": 0
+ },
+ "Handicraft workers": {
+  "en": "Handicraft workers",
+  "ko": "수공예 종사자",
+  "net": -15,
+  "picks": [],
+  "far": [
+   {
+    "en": "Commercial and industrial designers",
+    "ko": "제품·산업 디자이너",
+    "net": 2,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Fashion designers",
+    "ko": "패션 디자이너",
+    "net": 7,
+    "r": 12,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Commercial and industrial designers",
+    "ko": "제품·산업 디자이너",
+    "net": 2,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Fashion designers",
+    "ko": "패션 디자이너",
+    "net": 7,
+    "r": 12,
+    "tier": "distant"
+   },
+   {
+    "en": "Sheet and structural metal workers",
+    "ko": "판금·철골 기능공",
+    "net": -1,
+    "r": 13,
+    "tier": "distant"
+   }
+  ],
+  "n_related": 4,
+  "n_near": 0,
+  "n_near_fast": 0
+ },
+ "Cashiers": {
+  "en": "Cashiers",
+  "ko": "계산원",
+  "net": -16,
+  "picks": [],
+  "far": [],
+  "nearest": [
+   {
+    "en": "Bank tellers and related clerks",
+    "ko": "은행 창구 직원",
+    "net": -20,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Customer service workers",
+    "ko": "고객 상담원",
+    "net": -16,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Shop salespersons",
+    "ko": "매장 판매원",
+    "net": -2,
+    "r": 4,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 9,
+  "n_near": 4,
+  "n_near_fast": 0
+ },
+ "Customer service workers": {
+  "en": "Customer service workers",
+  "ko": "고객 상담원",
+  "net": -16,
+  "picks": [
+   {
+    "en": "Sales and purchasing agents and brokers",
+    "ko": "판매·구매 대리인·중개인",
+    "net": 5,
+    "r": 1,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Digital transformation specialists",
+    "ko": "디지털 전환 전문가",
+    "net": 25,
+    "r": 18,
+    "tier": "distant"
+   },
+   {
+    "en": "Management and organisation analysts",
+    "ko": "경영·조직 분석가",
+    "net": 4,
+    "r": 18,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Sales and purchasing agents and brokers",
+    "ko": "판매·구매 대리인·중개인",
+    "net": 5,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Telemarketers",
+    "ko": "텔레마케터",
+    "net": -14,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Finance and insurance clerks",
+    "ko": "금융·보험 사무원",
+    "net": 0,
+    "r": 3,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 11,
+  "n_near": 5,
+  "n_near_fast": 0
+ },
+ "Software testers": {
+  "en": "Software testers",
+  "ko": "소프트웨어 테스터",
+  "net": -16,
+  "picks": [
+   {
+    "en": "Internet of things specialists",
+    "ko": "사물인터넷(IoT) 전문가",
+    "net": 35,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Full stack engineers",
+    "ko": "풀스택 엔지니어",
+    "net": 32,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Digital transformation specialists",
+    "ko": "디지털 전환 전문가",
+    "net": 25,
+    "r": 5,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Database administrators",
+    "ko": "데이터베이스 관리자",
+    "net": 5,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Data warehousing specialists",
+    "ko": "데이터 웨어하우스 전문가",
+    "net": 35,
+    "r": 12,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Devops engineer",
+    "ko": "데브옵스 엔지니어",
+    "net": 18,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Fintech engineers",
+    "ko": "핀테크 엔지니어",
+    "net": 24,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Full stack engineers",
+    "ko": "풀스택 엔지니어",
+    "net": 32,
+    "r": 1,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 18,
+  "n_near": 12,
+  "n_near_fast": 11
+ },
+ "Legal secretaries": {
+  "en": "Legal secretaries",
+  "ko": "법률 비서",
+  "net": -17,
+  "picks": [],
+  "far": [
+   {
+    "en": "Lawyers",
+    "ko": "변호사",
+    "net": 1,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Judicial law clerks",
+    "ko": "법원 재판 연구원",
+    "net": 4,
+    "r": 12,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Paralegals and legal assistants",
+    "ko": "법률 사무원",
+    "net": -7,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Administrative assistants",
+    "ko": "행정 보조원",
+    "net": -22,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Executive assistants",
+    "ko": "임원 비서",
+    "net": -13,
+    "r": 4,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 9,
+  "n_near": 3,
+  "n_near_fast": 0
+ },
+ "Bank tellers and related clerks": {
+  "en": "Bank tellers and related clerks",
+  "ko": "은행 창구 직원",
+  "net": -20,
+  "picks": [
+   {
+    "en": "Securities and finance dealers and brokers",
+    "ko": "증권·금융 딜러·브로커",
+    "net": 9,
+    "r": 5.5,
+    "tier": "close"
+   },
+   {
+    "en": "Financial and investment advisers",
+    "ko": "금융·투자 자문가",
+    "net": 9,
+    "r": 10,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Sales and purchasing agents and brokers",
+    "ko": "판매·구매 대리인·중개인",
+    "net": 5,
+    "r": 11.5,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Cashiers",
+    "ko": "계산원",
+    "net": -16,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Finance and insurance clerks",
+    "ko": "금융·보험 사무원",
+    "net": 0,
+    "r": 4.5,
+    "tier": "very close"
+   },
+   {
+    "en": "Securities and finance dealers and brokers",
+    "ko": "증권·금융 딜러·브로커",
+    "net": 9,
+    "r": 5.5,
+    "tier": "close"
+   }
+  ],
+  "n_related": 12,
+  "n_near": 7,
+  "n_near_fast": 0
+ },
+ "Accounting, bookkeeping and payroll clerks": {
+  "en": "Accounting, bookkeeping and payroll clerks",
+  "ko": "회계·경리·급여 사무원",
+  "net": -21,
+  "picks": [],
+  "far": [
+   {
+    "en": "Human resources professionals",
+    "ko": "인사(HR) 담당자",
+    "net": 2,
+    "r": 14,
+    "tier": "distant"
+   },
+   {
+    "en": "Securities and finance dealers and brokers",
+    "ko": "증권·금융 딜러·브로커",
+    "net": 9,
+    "r": 19,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Customer service workers",
+    "ko": "고객 상담원",
+    "net": -16,
+    "r": 2,
+    "tier": "very close"
+   },
+   {
+    "en": "Administrative assistants",
+    "ko": "행정 보조원",
+    "net": -22,
+    "r": 4.7,
+    "tier": "very close"
+   },
+   {
+    "en": "Finance and insurance clerks",
+    "ko": "금융·보험 사무원",
+    "net": 0,
+    "r": 5.3,
+    "tier": "close"
+   }
+  ],
+  "n_related": 14,
+  "n_near": 5,
+  "n_near_fast": 0
+ },
+ "Administrative assistants": {
+  "en": "Administrative assistants",
+  "ko": "행정 보조원",
+  "net": -22,
+  "picks": [],
+  "far": [
+   {
+    "en": "Digital transformation specialists",
+    "ko": "디지털 전환 전문가",
+    "net": 25,
+    "r": 11.5,
+    "tier": "distant"
+   },
+   {
+    "en": "Management and organisation analysts",
+    "ko": "경영·조직 분석가",
+    "net": 4,
+    "r": 11.5,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Business services and administration managers",
+    "ko": "경영지원·행정 관리자",
+    "net": -4,
+    "r": 3.5,
+    "tier": "very close"
+   },
+   {
+    "en": "Executive assistants",
+    "ko": "임원 비서",
+    "net": -13,
+    "r": 4.5,
+    "tier": "very close"
+   },
+   {
+    "en": "Legal secretaries",
+    "ko": "법률 비서",
+    "net": -17,
+    "r": 9.5,
+    "tier": "close"
+   }
+  ],
+  "n_related": 13,
+  "n_near": 4,
+  "n_near_fast": 0
+ },
+ "Web developers": {
+  "en": "Web developers",
+  "ko": "웹 개발자",
+  "net": -22,
+  "picks": [
+   {
+    "en": "Full stack engineers",
+    "ko": "풀스택 엔지니어",
+    "net": 32,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Fintech engineers",
+    "ko": "핀테크 엔지니어",
+    "net": 24,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Data engineers",
+    "ko": "데이터 엔지니어",
+    "net": 23,
+    "r": 5,
+    "tier": "very close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Data warehousing specialists",
+    "ko": "데이터 웨어하우스 전문가",
+    "net": 35,
+    "r": 13,
+    "tier": "distant"
+   },
+   {
+    "en": "ICT operations and user support technicians",
+    "ko": "IT 운영·사용자 지원 기술자",
+    "net": 8,
+    "r": 16,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "UI and UX designers",
+    "ko": "UI·UX 디자이너",
+    "net": 3,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Devops engineer",
+    "ko": "데브옵스 엔지니어",
+    "net": 18,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Fintech engineers",
+    "ko": "핀테크 엔지니어",
+    "net": 24,
+    "r": 3,
+    "tier": "very close"
+   }
+  ],
+  "n_related": 19,
+  "n_near": 15,
+  "n_near_fast": 11
+ },
+ "Material-recording and stock-keeping clerks": {
+  "en": "Material-recording and stock-keeping clerks",
+  "ko": "자재·재고 기록 사무원",
+  "net": -25,
+  "picks": [
+   {
+    "en": "Project managers",
+    "ko": "프로젝트 매니저",
+    "net": 14,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Agricultural workers",
+    "ko": "농업 종사자",
+    "net": 8,
+    "r": 7,
+    "tier": "close"
+   },
+   {
+    "en": "Drafters, engineering technicians, and mapping technicians",
+    "ko": "제도사·공학 기술자·지도 제작 기술자",
+    "net": 6,
+    "r": 9,
+    "tier": "close"
+   }
+  ],
+  "far": [
+   {
+    "en": "Product managers",
+    "ko": "프로덕트 매니저",
+    "net": 11,
+    "r": 11,
+    "tier": "distant"
+   },
+   {
+    "en": "Industrial engineers",
+    "ko": "산업공학 엔지니어",
+    "net": 18,
+    "r": 12,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Project managers",
+    "ko": "프로젝트 매니저",
+    "net": 14,
+    "r": 1,
+    "tier": "very close"
+   },
+   {
+    "en": "Agricultural workers",
+    "ko": "농업 종사자",
+    "net": 8,
+    "r": 7,
+    "tier": "close"
+   },
+   {
+    "en": "Postal workers",
+    "ko": "우편 업무 종사자",
+    "net": -30,
+    "r": 8.5,
+    "tier": "close"
+   }
+  ],
+  "n_related": 9,
+  "n_near": 4,
+  "n_near_fast": 1
+ },
+ "Data entry clerks": {
+  "en": "Data entry clerks",
+  "ko": "데이터 입력 사무원",
+  "net": -26,
+  "picks": [],
+  "far": [],
+  "nearest": [
+   {
+    "en": "Administrative assistants",
+    "ko": "행정 보조원",
+    "net": -22,
+    "r": 4.5,
+    "tier": "very close"
+   },
+   {
+    "en": "Postal workers",
+    "ko": "우편 업무 종사자",
+    "net": -30,
+    "r": 6,
+    "tier": "close"
+   },
+   {
+    "en": "Material-recording and stock-keeping clerks",
+    "ko": "자재·재고 기록 사무원",
+    "net": -25,
+    "r": 7,
+    "tier": "close"
+   }
+  ],
+  "n_related": 7,
+  "n_near": 4,
+  "n_near_fast": 0
+ },
+ "Postal workers": {
+  "en": "Postal workers",
+  "ko": "우편 업무 종사자",
+  "net": -30,
+  "picks": [],
+  "far": [
+   {
+    "en": "Light truck or delivery services drivers",
+    "ko": "소형 트럭·배송 기사",
+    "net": 11,
+    "r": 11.5,
+    "tier": "distant"
+   },
+   {
+    "en": "Manufacturing, mining, construction, and distribution managers",
+    "ko": "제조·광업·건설·유통 관리자",
+    "net": 7,
+    "r": 18,
+    "tier": "distant"
+   }
+  ],
+  "nearest": [
+   {
+    "en": "Material-recording and stock-keeping clerks",
+    "ko": "자재·재고 기록 사무원",
+    "net": -25,
+    "r": 3,
+    "tier": "very close"
+   },
+   {
+    "en": "Data entry clerks",
+    "ko": "데이터 입력 사무원",
+    "net": -26,
+    "r": 7,
+    "tier": "close"
+   },
+   {
+    "en": "Light truck or delivery services drivers",
+    "ko": "소형 트럭·배송 기사",
+    "net": 11,
+    "r": 11.5,
+    "tier": "distant"
+   }
+  ],
+  "n_related": 9,
+  "n_near": 2,
+  "n_near_fast": 0
+ }
+}

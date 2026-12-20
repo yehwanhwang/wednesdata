@@ -32,7 +32,7 @@ ONET = "https://www.onetcenter.org/database.html"
 WHY = {"war": "채용 시장으로 치면 '인재 쟁탈전'입니다. 158개 직업 가운데 30% 넘게 늘어날 것으로 본 직업은 {n_war}개뿐이라, 회사들이 사람을 두고 다툴 가능성이 큽니다.",
        "hot": "채용 시장으로 치면 '대규모 채용 중'입니다. 158개 직업 가운데 20% 이상 늘어날 것으로 본 직업은 {n_hot}개뿐입니다.",
        "up": "채용 시장으로 치면 '꾸준히 채용 중'입니다. 크게 불어나지는 않아도 자리는 계속 늘어난다는 뜻입니다.",
-       "flat": "채용 시장으로 치면 '채용 동결'입니다. 새로 생기는 자리와 사라지는 자리가 거의 같아 전체 인원은 그대로입니다.",
+       "flat": "채용 시장으로 치면 '채용 동결'입니다. 새로 생기는 자리와 사라지는 자리가 거의 같아 전체 인원은 거의 그대로입니다.",
        "down_near": "채용 시장으로 치면 '채용 한파'입니다. 다만 하는 일이 비슷하면서 빨리 늘어나는 직업이 가까이에 있어, 지금 경력을 살려서 옮겨 갈 길이 있습니다.",
        "down_far": "채용 시장으로 치면 '채용 한파'입니다. 가장 비슷한 직업들은 함께 줄어들지만, 조금 먼 곳에는 늘어나는 직업이 여럿 있어 직무를 바꿔서 옮겨 갈 수 있습니다.",
        "down_none": "채용 시장으로 치면 '채용 빙하기'입니다. 자리가 줄어드는 데다, 하는 일이 비슷한 직업 가운데 늘어나는 곳이 거의 없습니다."}
@@ -50,11 +50,12 @@ def moves(tr):
     """판정에 맞춰 '어디로 옮길까' 섹션(제목, 문단, 목록)을 만든다."""
     k = tr["verdict"]["key"]; picks, far, nearest = tr["picks"], tr["far"], tr["nearest"]
     if k == "down_near":
-        rows = picks or far
-        return "경력을 살려서 옮길 만한 직업", "하는 일과 필요한 지식·기술이 비슷한 직업 가운데 2032년까지 늘어날 것으로 본 곳입니다.", dest_items(rows)
+        if picks:
+            return "경력을 살려서 옮길 만한 직업", "하는 일과 필요한 지식·기술이 비슷한 직업 가운데 2032년까지 늘어날 것으로 본 곳입니다.", dest_items(picks)
+        return "경력을 살려서 옮길 만한 직업", "2032년까지 늘어날 것으로 본 직업을 하는 일이 비슷한 순서로 골랐습니다.", dest_items(far, tier=False)
     if k == "down_far":
         rows = (picks + far)[:3]
-        return "직무를 바꿔서 옮길 만한 직업", "늘어날 것으로 본 직업을 하는 일이 비슷한 순서로 골랐습니다. 지금 하는 일과는 거리가 있어 새로 익혀야 할 것이 많습니다.", dest_items(rows)
+        return "직무를 바꿔서 옮길 만한 직업", "2032년까지 늘어날 것으로 본 직업을 하는 일이 비슷한 순서로 골랐습니다. 지금 하는 일과는 거리가 있어 새로 익혀야 할 것이 많습니다.", dest_items(rows, tier=all(x["tier"] == "distant" for x in rows))
     if k == "down_none":
         return "가장 비슷한 직업도 사정이 비슷합니다", "하는 일이 가장 비슷한 직업 세 곳의 전망입니다.", dest_items(nearest)
     if picks and all(x["net"] > tr["net"] for x in picks):
@@ -74,7 +75,8 @@ def build(rank, image):
     n_war = sum(1 for x in T.values() if x["verdict"]["key"] == "war")
     kids = [
         p(f"세계경제포럼(WEF)의 미래 일자리 보고서 2027에서 세계 고용주 1,500여 곳은 {name} 인원이 2027년보다 2032년에 {verb} 것으로 내다봤습니다. 새로 생길 자리는 지금 인원의 약 {r['cre']}%, 사라질 자리는 약 {r['dis']}%입니다."),
-        p(WHY[vd["key"]].format(n_hot=n_hot, n_war=n_war)),
+        p("채용 시장으로 치면 '채용 한파'입니다. 다만 보고서는 이 직업을, 하는 일이 비슷하면서 빨리 늘어나는 직업으로 옮겨 갈 길이 뚜렷한 직업으로 분류했습니다."
+          if vd["key"] == "down_near" and not tr["picks"] else WHY[vd["key"]].format(n_hot=n_hot, n_war=n_war)),
     ]
     if rank in NOTES: kids.append(p(NOTES[rank]))
     head, lead, items = moves(tr)

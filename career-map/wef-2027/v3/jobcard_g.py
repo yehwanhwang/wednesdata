@@ -38,5 +38,5 @@ if __name__ == "__main__":
         fn = os.path.join(out, en.lower().replace(",", "").replace(" ", "-")[:40] + ".html")
         open(fn, "w").write(card(T[en])); files.append(fn)
     hub = os.path.join(out, "hub.html")
-    open(hub, "w").write(card({"ko": "", "verdict": {"l1": "늘까, 줄까?", "l2": ""}}, top="2032년, 내 직업은", cta="158개 직업에서 찾기 →"))
+    open(hub, "w").write(card({"ko": "", "verdict": {"l1": "쟁탈전? 빙하기?", "l2": ""}}, top="2032년, 내 직업은", cta="158개 직업에서 찾기 →"))
     print(" ".join(files + [hub]))

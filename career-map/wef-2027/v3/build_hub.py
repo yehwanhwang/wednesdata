@@ -62,7 +62,7 @@ def build(image):
     desc = f"인재 쟁탈전은 {n['war']}개, 채용 빙하기는 {n['down_none']}개. 158개 직업에서 내 직업을 찾아보세요."
     return {"title": title, "slug": "wef-2027", "lexical": json.dumps(doc, ensure_ascii=False),
             "custom_excerpt": f"인재 쟁탈전은 {n['war']}개, 채용 빙하기는 {n['down_none']}개. 세계 고용주 1,500여 곳이 내다본 158개 직업의 2032년입니다.",
-            "feature_image": image, "feature_image_alt": "2032년, 내 직업은 늘까, 줄까? 158개 직업에서 찾기", "feature_image_caption": None,
+            "feature_image": image, "feature_image_alt": "2032년, 내 직업은 쟁탈전? 빙하기? 158개 직업에서 찾기", "feature_image_caption": None,
             "og_image": image, "twitter_image": image, "og_title": title, "twitter_title": title,
             "og_description": desc, "twitter_description": desc,
             "meta_title": "내 직업 전망 찾기: WEF 미래 일자리 보고서 2027 158개 직업",

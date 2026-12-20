@@ -101,7 +101,9 @@ def build(rank, image):
              h("숫자의 출처"), ul(src)]
     doc = {"root": {"children": kids, "direction": "ltr", "format": "", "indent": 0, "type": "root", "version": 1}}
     og = f"2032 {name}: {line}"
-    desc = f"2032년까지 일자리 {pct(v)} 전망. 내 직업은 2032년에도 채용 중일까요?"
+    if v < 0:   desc = f"2032년까지 일자리 {-v}% 감소 전망. 옮겨 갈 만한 직업은?"
+    elif v > 0: desc = f"2032년까지 일자리 {v}% 증가 전망. 비슷한 직업은?"
+    else:       desc = "2032년까지 일자리 제자리 전망. 비슷한 직업은?"
     return {"title": title, "slug": slug(r), "custom_excerpt": excerpt, "lexical": json.dumps(doc, ensure_ascii=False),
             "feature_image": image, "feature_image_alt": f"2032 {name}: {line}. WEF 미래 일자리 보고서 2027의 전망을 채용 공고 말투로 옮긴 카드",
             "og_image": image, "tags": [{"slug": "career-map"}, {"slug": "hash"}], "twitter_image": image,

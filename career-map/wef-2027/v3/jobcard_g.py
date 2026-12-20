@@ -9,8 +9,9 @@ def josa(w):
     c = w.rstrip(")）")[-1]
     return "은" if "가" <= c <= "힣" and (ord(c) - 0xAC00) % 28 else "는"
 
-def card(p):
+def card(p, top=None, cta="내 직업은 어떨까? →"):
     v = p["verdict"]; name = p["ko"]; RULE = 630 - 52 - 26 - 46 - 4
+    top = top or f"2032년, {name}{josa(name)}"
     two = False  # 이직 줄은 카드에 넣지 않고 미리보기 제목으로 보낸다(12-20)
     sub = f'<div class="l2">{v["l2"]}</div>' if two else ""
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>
@@ -22,10 +23,10 @@ def card(p):
 .l1{{font-size:{150 if two else 176}px;font-weight:700;letter-spacing:-.05em;line-height:1.08;white-space:nowrap;margin-top:10px;margin-left:-6px}}
 .l2{{font-size:74px;font-weight:700;letter-spacing:-.035em;line-height:1.1;white-space:nowrap;margin-top:12px}}
 .ft{{position:absolute;left:72px;right:72px;bottom:52px;display:flex;align-items:center;justify-content:space-between;border-top:4px solid {INK};padding-top:26px}}
-.ft img{{height:30px;filter:brightness(0);transform:translateY(-2px)}}
+.ft b{{font-size:34px;font-weight:700;letter-spacing:-.02em}}
 .ft span{{font-size:34px;font-weight:700;letter-spacing:-.02em}}
-</style></head><body><div id="c"><div class="main" style="transform:translateY({10 if two else 15}px)"><div class="top">2032년, {name}{josa(name)}</div><div class="l1">{v["l1"]}</div>{sub}</div>
-<div class="ft"><img src="{F}/wednesdata_logo_b_crop.png"><span>내 직업은 어떨까? →</span></div></div><script>
+</style></head><body><div id="c"><div class="main" style="transform:translateY({10 if two else 15}px)"><div class="top">{top}</div><div class="l1">{v["l1"]}</div>{sub}</div>
+<div class="ft"><b>웬즈데이터</b><span>{cta}</span></div></div><script>
 document.querySelectorAll('.top').forEach(e=>{{let s=84;while(e.scrollWidth>1056&&s>40){{s-=2;e.style.fontSize=s+'px'}}}})
 document.querySelectorAll('.l1').forEach(e=>{{let s=parseFloat(getComputedStyle(e).fontSize);while(e.scrollWidth>1062&&s>80){{s-=4;e.style.fontSize=s+'px'}}}})
 </script></body></html>"""
@@ -36,4 +37,6 @@ if __name__ == "__main__":
     for en in sys.argv[1:] or list(T):
         fn = os.path.join(out, en.lower().replace(",", "").replace(" ", "-")[:40] + ".html")
         open(fn, "w").write(card(T[en])); files.append(fn)
-    print(" ".join(files))
+    hub = os.path.join(out, "hub.html")
+    open(hub, "w").write(card({"ko": "", "verdict": {"l1": "늘까, 줄까?", "l2": ""}}, top="2032년, 내 직업은", cta="158개 직업에서 찾기 →"))
+    print(" ".join(files + [hub]))

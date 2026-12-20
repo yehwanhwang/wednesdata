@@ -10,12 +10,12 @@ WAR = 30
 def verdict(a):
     """(key, 판정, 이직 줄). 감소 직업의 이직 줄은 WEF 분류(Clear/Stretch/Limited)를 따른다."""
     n = NET[a]
-    if a in W or n < 0:
+    if abs(n) <= 2: return ('flat', "채용 동결", "")  # ±2% 안은 늘었다 줄었다 하기 어려움(WEF 감소 분류여도)
+    if n < 0:
         k = W.get(a) or klass(a)
         if k == 'Clear': return ('down_near', "채용 한파", "경력 살려서 이직 가능")
         if k == 'Stretch': return ('down_far', "채용 한파", "직무 바꿔서 이직 가능")
         return ('down_none', "채용 빙하기", "")
-    if n <= 2: return ('flat', "채용 동결", "")
     if n >= WAR: return ('war', "인재 쟁탈전", "")
     if n >= HOT: return ('hot', "대규모 채용 중", "")
     return ('up', "꾸준히 채용 중", "")

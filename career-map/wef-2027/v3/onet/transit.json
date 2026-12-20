@@ -9697,9 +9697,9 @@
   "n_near": 8,
   "n_near_fast": 5,
   "verdict": {
-   "key": "down_near",
-   "l1": "채용 한파",
-   "l2": "경력 살려서 이직 가능",
+   "key": "flat",
+   "l1": "채용 동결",
+   "l2": "",
    "wef": "Clear"
   }
  },
@@ -9758,9 +9758,9 @@
   "n_near": 5,
   "n_near_fast": 0,
   "verdict": {
-   "key": "down_far",
-   "l1": "채용 한파",
-   "l2": "직무 바꿔서 이직 가능",
+   "key": "flat",
+   "l1": "채용 동결",
+   "l2": "",
    "wef": "Stretch"
   }
  },
@@ -9827,8 +9827,8 @@
   "n_near": 1,
   "n_near_fast": 1,
   "verdict": {
-   "key": "down_none",
-   "l1": "채용 빙하기",
+   "key": "flat",
+   "l1": "채용 동결",
    "l2": "",
    "wef": "Limited"
   }
@@ -9896,9 +9896,9 @@
   "n_near": 5,
   "n_near_fast": 1,
   "verdict": {
-   "key": "down_near",
-   "l1": "채용 한파",
-   "l2": "경력 살려서 이직 가능",
+   "key": "flat",
+   "l1": "채용 동결",
+   "l2": "",
    "wef": "Clear"
   }
  },
@@ -9972,9 +9972,9 @@
   "n_near": 7,
   "n_near_fast": 1,
   "verdict": {
-   "key": "down_far",
-   "l1": "채용 한파",
-   "l2": "직무 바꿔서 이직 가능",
+   "key": "flat",
+   "l1": "채용 동결",
+   "l2": "",
    "wef": "Stretch"
   }
  },

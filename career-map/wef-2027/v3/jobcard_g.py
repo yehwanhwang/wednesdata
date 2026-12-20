@@ -1,4 +1,4 @@
-"""직업 지도 카드: 노란 바탕에 "2032년, {직업}은/는" + 채용 공고 말투 판정, 아래에 로고와 '내 직업은 어떨까? →'."""
+"""직업 지도 카드: 노란 바탕에 "2032년, {직업}은/는" + 판정 두 줄, 아래에 로고와 '내 직업은 어떨까? →'."""
 import json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 T = json.load(open(os.path.join(HERE, "onet", "transit.json")))
@@ -10,7 +10,8 @@ def josa(w):
     return "은" if "가" <= c <= "힣" and (ord(c) - 0xAC00) % 28 else "는"
 
 def card(p):
-    v = p["verdict"]; name = p["ko"]; two = bool(v["l2"]); RULE = 630 - 52 - 26 - 46 - 4
+    v = p["verdict"]; name = p["ko"]; RULE = 630 - 52 - 26 - 46 - 4
+    two = False  # 이직 줄은 카드에 넣지 않고 미리보기 제목으로 보낸다(12-20)
     sub = f'<div class="l2">{v["l2"]}</div>' if two else ""
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{{font-family:Spoqa;src:url('{F}/SpoqaHanSansNeo-Bold.otf');font-weight:700}}

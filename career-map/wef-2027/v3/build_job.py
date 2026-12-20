@@ -29,12 +29,13 @@ T = json.load(open(os.path.join(HERE, "onet", "transit.json")))
 BY_EN = {r["en"]: r for r in D}
 TIER = {"very close": "아주 가까운 직업", "close": "가까운 직업", "distant": "먼 직업"}
 ONET = "https://www.onetcenter.org/database.html"
-WHY = {"hot": "채용 공고로 치면 '대규모 채용 중'입니다. 158개 직업 가운데 20% 이상 늘어날 것으로 본 직업은 {n_hot}개뿐입니다.",
-       "up": "채용 공고로 치면 '꾸준히 채용 중'입니다. 크게 불어나지는 않아도 자리는 계속 늘어난다는 뜻입니다.",
-       "flat": "채용 공고로 치면 '채용 동결'입니다. 새로 생기는 자리와 사라지는 자리가 거의 같아 전체 인원은 그대로입니다.",
-       "down_near": "채용 공고로 치면 '채용 한파'입니다. 다만 하는 일이 비슷하면서 빨리 늘어나는 직업이 가까이에 있어, 지금 경력을 살려서 옮겨 갈 길이 있습니다.",
-       "down_far": "채용 공고로 치면 '채용 한파'입니다. 가장 비슷한 직업들은 함께 줄어들지만, 조금 먼 곳에는 늘어나는 직업이 여럿 있어 직무를 바꿔서 옮겨 갈 수 있습니다.",
-       "down_none": "채용 공고로 치면 '채용 계획 없음'에 가깝습니다. 자리가 줄어드는 데다, 하는 일이 비슷한 직업 가운데 늘어나는 곳이 거의 없습니다."}
+WHY = {"war": "채용 시장으로 치면 '인재 쟁탈전'입니다. 158개 직업 가운데 30% 넘게 늘어날 것으로 본 직업은 {n_war}개뿐이라, 회사들이 사람을 두고 다툴 가능성이 큽니다.",
+       "hot": "채용 시장으로 치면 '대규모 채용 중'입니다. 158개 직업 가운데 20% 이상 늘어날 것으로 본 직업은 {n_hot}개뿐입니다.",
+       "up": "채용 시장으로 치면 '꾸준히 채용 중'입니다. 크게 불어나지는 않아도 자리는 계속 늘어난다는 뜻입니다.",
+       "flat": "채용 시장으로 치면 '채용 동결'입니다. 새로 생기는 자리와 사라지는 자리가 거의 같아 전체 인원은 그대로입니다.",
+       "down_near": "채용 시장으로 치면 '채용 한파'입니다. 다만 하는 일이 비슷하면서 빨리 늘어나는 직업이 가까이에 있어, 지금 경력을 살려서 옮겨 갈 길이 있습니다.",
+       "down_far": "채용 시장으로 치면 '채용 한파'입니다. 가장 비슷한 직업들은 함께 줄어들지만, 조금 먼 곳에는 늘어나는 직업이 여럿 있어 직무를 바꿔서 옮겨 갈 수 있습니다.",
+       "down_none": "채용 시장으로 치면 '채용 빙하기'입니다. 자리가 줄어드는 데다, 하는 일이 비슷한 직업 가운데 늘어나는 곳이 거의 없습니다."}
 WEFK = {"Clear": "옮겨 갈 길이 뚜렷한 직업(clear pathways)", "Stretch": "돌아서 가야 하는 직업(stretch pathways)", "Limited": "옮겨 갈 길이 좁은 직업(limited pathways)"}
 
 def dest_items(rows, tier=True):
@@ -68,11 +69,12 @@ def build(rank, image):
     elif v < 0: title = f"{name}, 2032년까지 {-v}% 감소 전망"; verb = f"{-v}% 줄어들"
     else:       title = f"{name}, 2032년까지 제자리 전망"; verb = "거의 그대로일"
     line = vd["l1"] + (", " + vd["l2"] if vd["l2"] else "")
-    excerpt = f"2032년 {name}의 채용 전망은 '{line}'. 세계 고용주 1,500여 곳의 전망을 채용 공고 말투로 옮겼습니다."
-    n_hot = sum(1 for x in T.values() if x["verdict"]["key"] == "hot")
+    excerpt = f"2032년 {name}의 채용 전망은 '{line}'. 세계 고용주 1,500여 곳의 전망을 채용 시장 말로 옮겼습니다."
+    n_hot = sum(1 for x in T.values() if x["verdict"]["key"] in ("hot", "war"))
+    n_war = sum(1 for x in T.values() if x["verdict"]["key"] == "war")
     kids = [
         p(f"세계경제포럼(WEF)의 미래 일자리 보고서 2027에서 세계 고용주 1,500여 곳은 {name} 인원이 2027년보다 2032년에 {verb} 것으로 내다봤습니다. 새로 생길 자리는 지금 인원의 약 {r['cre']}%, 사라질 자리는 약 {r['dis']}%입니다."),
-        p(WHY[vd["key"]].format(n_hot=n_hot)),
+        p(WHY[vd["key"]].format(n_hot=n_hot, n_war=n_war)),
     ]
     if rank in NOTES: kids.append(p(NOTES[rank]))
     head, lead, items = moves(tr)
@@ -87,7 +89,7 @@ def build(rank, image):
         items.append([t(f"{ko(o)} {pct(o['net'])}", 1)] if k == rank else [link(ko(o), BASE + slug(o) + "/"), f" {pct(o['net'])}"])
     src = [["원문: 세계경제포럼(WEF), ", link("<The Future of Jobs Report 2027>", PDF), ", 2026년 12월 3일 발표. 직원 500명 이상 고용주 1,500여 곳, 28개 업종·55개 경제권 조사"],
            ["증감률: 보고서 Figure 2.2(24쪽)의 직업별 2027~2032년 순증감률. 새로 생길 자리에서 사라질 자리를 뺀 값을 2027년 인원에 견준 것입니다. 그림에서 읽은 값이라 0.5%p 안팎 차이가 날 수 있습니다"],
-           ["채용 공고 말투: 증감률을 웬즈데이터가 옮긴 표현입니다. 20% 이상 증가는 '대규모 채용 중', 3~19% 증가는 '꾸준히 채용 중', 0~2% 증가는 '채용 동결', 감소는 '채용 한파'나 '채용 계획 없음'입니다. 실제 채용 공고 수를 센 것이 아닙니다"]]
+           ["채용 시장 표현: 증감률을 웬즈데이터가 옮긴 말입니다. 30% 이상 증가는 '인재 쟁탈전', 20~29% 증가는 '대규모 채용 중', 3~19% 증가는 '꾸준히 채용 중', 0~2% 증가는 '채용 동결', 감소는 '채용 한파'나 '채용 빙하기'입니다. 실제 채용 공고 수를 센 것이 아닙니다"]]
     if v < 0 or vd.get("wef"):
         src.append([f"이직 가능성: 보고서 4장(그림 4.7)은 줄어드는 직업을 옮겨 갈 길에 따라 셋으로 나눕니다. {name}은(는) {WEFK[vd['wef']]}으로 분류됐습니다"] if vd.get("wef")
                    else ["이직 가능성: 보고서 4장(표 4.2)의 기준을 웬즈데이터가 그대로 적용해 계산했습니다. 보고서가 직접 분류한 직업은 아닙니다"])
@@ -108,7 +110,7 @@ def build(rank, image):
     elif v > 0: desc = f"2032년까지 일자리 {v}% 증가 전망. 비슷한 직업은?"
     else:       desc = "2032년까지 일자리 제자리 전망. 비슷한 직업은?"
     return {"title": title, "slug": slug(r), "custom_excerpt": excerpt, "lexical": json.dumps(doc, ensure_ascii=False),
-            "feature_image": image, "feature_image_alt": f"2032년, {name}{josa(name)} {line}. WEF 미래 일자리 보고서 2027의 전망을 채용 공고 말투로 옮긴 카드",
+            "feature_image": image, "feature_image_alt": f"2032년, {name}{josa(name)} {line}. WEF 미래 일자리 보고서 2027의 전망을 채용 시장 말로 옮긴 카드",
             "og_image": image, "tags": [{"slug": "career-map"}, {"slug": "hash"}], "twitter_image": image,
             "og_title": og, "twitter_title": og, "og_description": desc, "twitter_description": desc,
             "meta_title": f"{name} 전망: 2032년까지 {pct(v)} | WEF 미래 일자리 보고서 2027",

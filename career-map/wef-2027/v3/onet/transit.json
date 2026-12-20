@@ -76,8 +76,8 @@
   "n_near": 5,
   "n_near_fast": 4,
   "verdict": {
-   "key": "hot",
-   "l1": "대규모 채용 중",
+   "key": "war",
+   "l1": "인재 쟁탈전",
    "l2": "",
    "wef": null
   }
@@ -159,8 +159,8 @@
   "n_near": 8,
   "n_near_fast": 6,
   "verdict": {
-   "key": "hot",
-   "l1": "대규모 채용 중",
+   "key": "war",
+   "l1": "인재 쟁탈전",
    "l2": "",
    "wef": null
   }
@@ -242,8 +242,8 @@
   "n_near": 11,
   "n_near_fast": 9,
   "verdict": {
-   "key": "hot",
-   "l1": "대규모 채용 중",
+   "key": "war",
+   "l1": "인재 쟁탈전",
    "l2": "",
    "wef": null
   }
@@ -325,8 +325,8 @@
   "n_near": 13,
   "n_near_fast": 9,
   "verdict": {
-   "key": "hot",
-   "l1": "대규모 채용 중",
+   "key": "war",
+   "l1": "인재 쟁탈전",
    "l2": "",
    "wef": null
   }
@@ -387,8 +387,8 @@
   "n_near": 16,
   "n_near_fast": 13,
   "verdict": {
-   "key": "hot",
-   "l1": "대규모 채용 중",
+   "key": "war",
+   "l1": "인재 쟁탈전",
    "l2": "",
    "wef": null
   }
@@ -463,8 +463,8 @@
   "n_near": 10,
   "n_near_fast": 8,
   "verdict": {
-   "key": "hot",
-   "l1": "대규모 채용 중",
+   "key": "war",
+   "l1": "인재 쟁탈전",
    "l2": "",
    "wef": null
   }
@@ -532,8 +532,8 @@
   "n_near": 11,
   "n_near_fast": 5,
   "verdict": {
-   "key": "hot",
-   "l1": "대규모 채용 중",
+   "key": "war",
+   "l1": "인재 쟁탈전",
    "l2": "",
    "wef": null
   }
@@ -601,8 +601,8 @@
   "n_near": 2,
   "n_near_fast": 2,
   "verdict": {
-   "key": "hot",
-   "l1": "대규모 채용 중",
+   "key": "war",
+   "l1": "인재 쟁탈전",
    "l2": "",
    "wef": null
   }
@@ -670,8 +670,8 @@
   "n_near": 16,
   "n_near_fast": 10,
   "verdict": {
-   "key": "hot",
-   "l1": "대규모 채용 중",
+   "key": "war",
+   "l1": "인재 쟁탈전",
    "l2": "",
    "wef": null
   }
@@ -753,8 +753,8 @@
   "n_near": 16,
   "n_near_fast": 12,
   "verdict": {
-   "key": "hot",
-   "l1": "대규모 채용 중",
+   "key": "war",
+   "l1": "인재 쟁탈전",
    "l2": "",
    "wef": null
   }
@@ -9828,7 +9828,7 @@
   "n_near_fast": 1,
   "verdict": {
    "key": "down_none",
-   "l1": "채용 계획 없음",
+   "l1": "채용 빙하기",
    "l2": "",
    "wef": "Limited"
   }
@@ -10839,7 +10839,7 @@
   "n_near_fast": 0,
   "verdict": {
    "key": "down_none",
-   "l1": "채용 계획 없음",
+   "l1": "채용 빙하기",
    "l2": "",
    "wef": "Limited"
   }
@@ -10878,7 +10878,7 @@
   "n_near_fast": 0,
   "verdict": {
    "key": "down_none",
-   "l1": "채용 계획 없음",
+   "l1": "채용 빙하기",
    "l2": "",
    "wef": "Limited"
   }
@@ -11214,7 +11214,7 @@
   "n_near_fast": 0,
   "verdict": {
    "key": "down_none",
-   "l1": "채용 계획 없음",
+   "l1": "채용 빙하기",
    "l2": "",
    "wef": "Limited"
   }
@@ -11480,7 +11480,7 @@
   "n_near_fast": 0,
   "verdict": {
    "key": "down_none",
-   "l1": "채용 계획 없음",
+   "l1": "채용 빙하기",
    "l2": "",
    "wef": "Limited"
   }
@@ -11534,7 +11534,7 @@
   "n_near_fast": 0,
   "verdict": {
    "key": "down_none",
-   "l1": "채용 계획 없음",
+   "l1": "채용 빙하기",
    "l2": "",
    "wef": "Limited"
   }

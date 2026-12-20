@@ -6,6 +6,7 @@ WEF = {'Clear': ["Material-recording and stock-keeping clerks","Web developers",
 'Limited': ["Postal workers","Data entry clerks","Accounting, bookkeeping and payroll clerks","Cashiers","Handicraft workers","Sheet and structural metal workers"]}
 W = {a: k for k, v in WEF.items() for a in v}
 HOT = 20
+WAR = 30
 def verdict(a):
     """(key, 판정, 이직 줄). 감소 직업의 이직 줄은 WEF 분류(Clear/Stretch/Limited)를 따른다."""
     n = NET[a]
@@ -13,8 +14,9 @@ def verdict(a):
         k = W.get(a) or klass(a)
         if k == 'Clear': return ('down_near', "채용 한파", "경력 살려서 이직 가능")
         if k == 'Stretch': return ('down_far', "채용 한파", "직무 바꿔서 이직 가능")
-        return ('down_none', "채용 계획 없음", "")
+        return ('down_none', "채용 빙하기", "")
     if n <= 2: return ('flat', "채용 동결", "")
+    if n >= WAR: return ('war', "인재 쟁탈전", "")
     if n >= HOT: return ('hot', "대규모 채용 중", "")
     return ('up', "꾸준히 채용 중", "")
 if __name__ == '__main__':

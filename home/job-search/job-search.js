@@ -30,12 +30,13 @@
     '.wdjs-all{color:#1b1b1b;font-weight:700;text-decoration:underline}' +
     '.gh-content>.wdjs-share{margin:44px 0 0;padding:26px 24px 24px;background:#ffcc00;color:#1b1b1b;font-size:16px;line-height:1.6;word-break:keep-all}' +
     '.wdjs-share strong{display:block;font-size:22px;line-height:1.4}' +
+    '.wdjs-share strong span{white-space:nowrap}' +
     '.wdjs-share p{margin:6px 0 18px}' +
     '.wdjs-share div{display:flex;flex-wrap:wrap;gap:10px}' +
     '.wdjs-share button{height:48px;margin:0;padding:0 20px;border:2px solid #1b1b1b;border-radius:6px;background:transparent;color:#1b1b1b;font:inherit;font-weight:700;line-height:1;cursor:pointer}' +
     '.wdjs-share button:first-child{background:#1b1b1b;color:#fff}' +
     '.wdjs-share button:focus-visible{outline:3px solid #fff;outline-offset:2px}' +
-    '@media(max-width:480px){.wdjs-share button{flex:1 1 40%;padding:0 10px}}';
+    '@media(max-width:480px){.wdjs-share strong{font-size:20px}.wdjs-share button{flex:1 1 40%;padding:0 10px}}';
 
   var S = 0xAC00, L = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ', V = 'ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ',
     T = ['', 'ㄱ', 'ㄲ', 'ㄱㅅ', 'ㄴ', 'ㄴㅈ', 'ㄴㅎ', 'ㄷ', 'ㄹ', 'ㄹㄱ', 'ㄹㅁ', 'ㄹㅂ', 'ㄹㅅ', 'ㄹㅌ', 'ㄹㅍ', 'ㄹㅎ', 'ㅁ', 'ㅂ', 'ㅂㅅ', 'ㅅ', 'ㅆ', 'ㅇ', 'ㅈ', 'ㅊ', 'ㅋ', 'ㅌ', 'ㅍ', 'ㅎ'];
@@ -138,7 +139,8 @@
     var last = (job[3].charCodeAt(job[3].length - 1) - 0xAC00) % 28;
 
     var box = el('aside', 'wdjs-share'), row = el('div');
-    box.appendChild(el('strong', '', '“내 직업은 ' + job[3] + (last ? '이래요' : '래요') + '”'));
+    var head = el('strong', '', '“내 직업은 '), verdict = el('span', '', job[3] + (last ? '이래요' : '래요') + '”');
+    head.appendChild(verdict); box.appendChild(head);
     box.appendChild(el('p', '', '친구의 직업은 어떨까요? 내 결과를 보내고 물어보세요.'));
     function button(label, method, run) {
       var b = el('button', '', label);

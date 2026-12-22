@@ -1,0 +1,214 @@
+/* 일자리 전망(/job-outlook/wef-2027…) 글에 '내 직업 찾기' 검색창을 넣는다.
+   Ghost 코드 주입(footer)에서 불러온다. 대표 이미지 바로 아래에 들어가고, 검색 사전은 같은 폴더의 jobs.json이다.
+   jobs.json을 읽지 못하면 아무것도 넣지 않는다(글에 있던 검색 링크와 목록은 그대로 작동). */
+(function () {
+  if (!/^\/job-outlook\/wef-2027/.test(location.pathname) || !window.fetch) return;
+  var me = document.currentScript;
+  var base = me && me.src ? me.src.replace(/[^\/]*$/, '') : 'https://yehwanhwang.github.io/wednesdata/home/job-search/';
+  var HUB = '/job-outlook/wef-2027/';
+  var MAX = 5;
+  var VAGUE = ['매니저', '관리자', '팀장', '부장', '과장', '이사', '기획', '기획자', '엔지니어', '사무직', '알바', '아르바이트', '담당자', '운영', '강사', '연구원', '디자인', '컨설팅', '스타트업',
+    '회사', '회사원', '직원', '기술자', '프로', '딜러', '교육', '서비스', '공무원', '행정'];
+
+  var css =
+    '.wdjs{margin:28px 0 8px;padding:0;color:#1b1b1b;font-size:16px;line-height:1.6;word-break:keep-all}' +
+    '.wdjs *{box-sizing:border-box}' +
+    '.wdjs label{display:block;margin:0 0 10px;font-size:20px;font-weight:700;line-height:1.4}' +
+    '.wdjs input{display:block;width:100%;height:54px;margin:0;padding:0 16px;border:2px solid #1b1b1b;border-radius:8px;background:#fff;color:#1b1b1b;font:inherit;font-size:17px;-webkit-appearance:none;appearance:none}' +
+    '.wdjs input::placeholder{color:#767676;opacity:1}' +
+    '.wdjs input:focus{outline:3px solid #ffcc00;outline-offset:0}' +
+    '.wdjs-note{margin:14px 0 0;color:#5c5c5c;font-size:15px}' +
+    '.wdjs ul{list-style:none;margin:6px 0 0;padding:0}' +
+    '.wdjs li{margin:0;padding:0;border-bottom:1px solid #e3e3e3}' +
+    '.wdjs li a{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:13px 2px;color:#1b1b1b;text-decoration:none}' +
+    '.wdjs li a:hover b,.wdjs li a:focus-visible b{text-decoration:underline}' +
+    '.wdjs li b{font-weight:700}' +
+    '.wdjs li span{flex:none;color:#5c5c5c;font-size:15px}' +
+    '.wdjs-all{color:#1b1b1b;font-weight:700;text-decoration:underline}';
+
+  var S = 0xAC00, L = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ', V = 'ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ',
+    T = ['', 'ㄱ', 'ㄲ', 'ㄱㅅ', 'ㄴ', 'ㄴㅈ', 'ㄴㅎ', 'ㄷ', 'ㄹ', 'ㄹㄱ', 'ㄹㅁ', 'ㄹㅂ', 'ㄹㅅ', 'ㄹㅌ', 'ㄹㅍ', 'ㄹㅎ', 'ㅁ', 'ㅂ', 'ㅂㅅ', 'ㅅ', 'ㅆ', 'ㅇ', 'ㅈ', 'ㅊ', 'ㅋ', 'ㅌ', 'ㅍ', 'ㅎ'];
+  function norm(s) { return s.normalize('NFC').toLowerCase().replace(/[\s·,.\/()&\-]+/g, ''); }
+  // 한글을 자모로 풀어, 글자를 다 치기 전('개바')에도 '개발자'가 걸리게 한다
+  function jamo(s) {
+    return s.replace(/[가-힣]/g, function (c) {
+      var n = c.charCodeAt(0) - S;
+      return L[Math.floor(n / 588)] + V[Math.floor(n % 588 / 28)] + T[n % 28];
+    });
+  }
+  function pairs(s) { var o = []; for (var i = 0; i < s.length - 1; i++) o.push(s.slice(i, i + 2)); return o; }
+  function alike(a, b) {
+    var x = pairs(a), y = pairs(b), n = x.length + y.length, hit = 0;
+    x.forEach(function (p) { var i = y.indexOf(p); if (i > -1) { hit++; y.splice(i, 1); } });
+    return n ? 2 * hit / n : 0;
+  }
+
+  function index(data) {
+    var list = data.terms.map(function (t) { return { k: norm(t[0]), jobs: t[1], same: t[2] }; });
+    data.jobs.forEach(function (j, i) {
+      var names = j[0].split('·');
+      if (names.length > 1) names.push(j[0]);
+      names.forEach(function (n) { list.push({ k: norm(n), jobs: [i], same: 1 }); });
+      var inside = j[0].match(/^(.*)\((.*)\)(.*)$/); // 인사(HR) 담당자 → 인사 담당자
+      if (inside) list.push({ k: norm(inside[1] + inside[3]), jobs: [i], same: 1 });
+    });
+    list.forEach(function (t) { t.j = jamo(t.k); });
+    return list;
+  }
+
+  /* kind: same(같은 일), near(보고서에 없어 가까운 직업), maybe(비슷한 이름), none(가까운 직업도 없음), miss(못 찾음) */
+  function search(list, text) {
+    var q = norm(text), qj = jamo(q), out = [], kind = 'miss';
+    if (!q) return { kind: 'empty', jobs: [] };
+    function push(ts) { ts.forEach(function (t) { t.jobs.forEach(function (i) { if (out.indexOf(i) < 0) out.push(i); }); }); }
+    var exact = list.filter(function (t) { return t.k === q; });
+    if (exact.length) {
+      if (!exact[0].jobs.length) return { kind: 'none', jobs: [] };
+      push(exact);
+      return { kind: exact[0].same ? 'same' : 'near', jobs: out.slice(0, MAX) };
+    }
+    var starts = list.filter(function (t) { return t.jobs.length && t.j.indexOf(qj) === 0; })
+      .sort(function (a, b) { return a.k.length - b.k.length; });
+    if (starts.length) { push(starts); return { kind: 'typing', jobs: out.slice(0, MAX) }; }
+    // '3년차 백엔드 개발자'처럼 아는 이름이 안에 들어 있으면 그 이름을 쓴다. '매니저'처럼 어디에나 붙는 말은 맨 나중이다
+    var words = text.trim().split(/[\s·,.\/()&\-]+/).map(function (w) {
+      var k = norm(w), cut = k.replace(/(팀장|팀원|팀|부서|담당자|담당|업무|회사|사원|직원)$/, '');
+      return cut.length > 1 ? cut : k;
+    }).filter(function (w) { return w.length > 1; });
+    var inside = list.filter(function (t) {
+      if (words.indexOf(t.k) > -1) return true;
+      var at = q.lastIndexOf(t.k), min = /^[a-z0-9]+$/.test(t.k) ? 4 : 3;
+      return t.k.length > 1 && at > -1 && (t.k.length >= min || (at + t.k.length === q.length && min === 3));
+    });
+    var strong = inside.filter(function (t) { return VAGUE.indexOf(t.k) < 0; });
+    if (!strong.length) {
+      strong = list.filter(function (t) {
+        return t.jobs.length && words.some(function (w) { return VAGUE.indexOf(w) < 0 && t.k.indexOf(w) === 0; });
+      }).sort(function (a, b) { return a.k.length - b.k.length; }).slice(0, 1);
+    }
+    if (!strong.length) strong = inside;
+    strong.sort(function (a, b) { return b.k.length - a.k.length; });
+    if (strong.length) {
+      if (!strong[0].jobs.length) return { kind: 'none', jobs: [] };
+      push(strong.filter(function (t) { return t.k.length === strong[0].k.length; }));
+      return { kind: 'near', jobs: out.slice(0, MAX) };
+    }
+    if (q.length > 1) {
+      var has = list.filter(function (t) { return t.jobs.length && t.j.indexOf(qj) > -1; })
+        .sort(function (a, b) { return a.k.length - b.k.length; });
+      if (has.length) { push(has); return { kind: 'typing', jobs: out.slice(0, MAX) }; }
+      var close = list.map(function (t) { return { s: t.jobs.length ? alike(qj, t.j) : 0, t: t }; })
+        .filter(function (x) { return x.s >= 0.7; }).sort(function (a, b) { return b.s - a.s; }).slice(0, 3);
+      if (close.length) { push(close.map(function (x) { return x.t; })); kind = 'maybe'; }
+    }
+    return { kind: kind, jobs: out.slice(0, 3) };
+  }
+
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text) e.textContent = text;
+    return e;
+  }
+
+  function start(data) {
+    var article = document.querySelector('.gh-article');
+    var image = article && article.querySelector('.gh-article-image');
+    var header = article && article.querySelector('.gh-article-header');
+    if (!header || document.querySelector('.wdjs')) return;
+    var list = index(data);
+
+    var style = el('style'); style.textContent = css; document.head.appendChild(style);
+    var box = el('div', 'wdjs');
+    box.setAttribute('role', 'search');
+    var label = el('label', '', '내 직업은 어떨까?'); label.htmlFor = 'wdjs-q';
+    var input = el('input');
+    input.id = 'wdjs-q'; input.type = 'search'; input.autocomplete = 'off'; input.maxLength = 40;
+    input.placeholder = '예: 백엔드 개발자, 마케터, 간호사';
+    input.setAttribute('enterkeyhint', 'search');
+    var live = el('div'); live.setAttribute('aria-live', 'polite');
+    box.appendChild(label); box.appendChild(input); box.appendChild(live);
+    if (image) image.parentNode.insertBefore(box, image.nextSibling); else header.appendChild(box);
+
+    function render() {
+      var word = input.value.trim(), r = search(list, word);
+      live.textContent = '';
+      if (r.kind === 'empty') return r;
+      var note = '';
+      if (r.kind === 'near') note = '보고서에 ‘' + word + '’ 항목은 따로 없어, 하는 일이 가까운 직업을 보여 드립니다.';
+      if (r.kind === 'maybe') note = '혹시 이런 직업인가요?';
+      if (r.kind === 'none') note = '보고서가 다룬 158개 직업에는 ‘' + word + '’와 가까운 직업이 없습니다. ';
+      if (r.kind === 'miss') note = '‘' + word + '’와 맞는 직업을 찾지 못했습니다. 다른 이름으로 적거나 ';
+      if (note) {
+        var p = el('p', 'wdjs-note', note);
+        if (r.kind === 'none' || r.kind === 'miss') {
+          var all = el('a', 'wdjs-all', r.kind === 'none' ? '전체 목록 보기' : '전체 목록에서 찾아보세요');
+          all.href = HUB; p.appendChild(all);
+        }
+        live.appendChild(p);
+      }
+      if (r.jobs.length) {
+        var ul = el('ul');
+        r.jobs.forEach(function (i) {
+          var j = data.jobs[i], li = el('li'), a = el('a');
+          a.href = '/job-outlook/' + j[1] + '/';
+          a.appendChild(el('b', '', j[0]));
+          a.appendChild(el('span', '', j[3] + ' ' + (j[2] > 0 ? '+' : j[2] < 0 ? '−' : '') + Math.abs(j[2]) + '%'));
+          a.addEventListener('click', function () { log(word, r.kind, j[0]); });
+          li.appendChild(a); ul.appendChild(li);
+        });
+        live.appendChild(ul);
+        if (r.kind === 'near' || r.kind === 'maybe') {
+          var more = el('p', 'wdjs-note', '찾는 직업이 아닌가요? '), hub = el('a', 'wdjs-all', '전체 목록 보기');
+          hub.href = HUB; more.appendChild(hub); live.appendChild(more);
+        }
+      }
+      return r;
+    }
+    // 사전에 없는 이름을 나중에 채우려고, 입력이 1.5초 멈췄을 때 못 찾은 말만 GA4에 남긴다
+    var timer, sent = {};
+    function log(word, kind, job) {
+      if (typeof window.gtag !== 'function') return;
+      window.gtag('event', 'job_search', { search_term: word.slice(0, 40), match: kind, job: job || '' });
+    }
+    input.addEventListener('input', function () {
+      var r = render(), word = input.value.trim();
+      clearTimeout(timer);
+      if (r.kind === 'miss' || r.kind === 'none' || r.kind === 'maybe') timer = setTimeout(function () {
+        if (!sent[word]) { sent[word] = 1; log(word, r.kind); }
+      }, 1500);
+    });
+    input.addEventListener('keydown', function (e) {
+      if (e.key !== 'Enter' || e.isComposing) return;
+      var first = live.querySelector('ul a');
+      if (first) first.click();
+    });
+    function go(e) {
+      if (e) e.preventDefault();
+      input.focus({ preventScroll: true });
+      box.scrollIntoView({ block: 'start', behavior: 'smooth' });
+    }
+    box.style.scrollMarginTop = '16px';
+    // 휴대폰에서는 자판이 화면 절반을 덮으므로 검색창을 맨 위로 올려 결과가 보이게 한다
+    input.addEventListener('focus', function () {
+      if (window.innerWidth < 768) setTimeout(function () { box.scrollIntoView({ block: 'start', behavior: 'smooth' }); }, 250);
+    });
+    // 카드의 '내 직업은 어떨까? →'와 본문의 검색 링크를 누르면 이 검색창으로 온다
+    var pic = image && image.querySelector('img');
+    if (pic) {
+      pic.style.cursor = 'pointer';
+      // 테마의 이미지 확대보다 먼저 받는다
+      image.addEventListener('click', function (e) { e.stopPropagation(); go(e); }, true);
+    }
+    Array.prototype.forEach.call(article.querySelectorAll('a[href$="#/search"]'), function (a) {
+      a.addEventListener('click', function (e) { e.stopPropagation(); go(e); }, true);
+    });
+  }
+
+  function ready(data) {
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { start(data); });
+    else start(data);
+  }
+  if (window.__WDJS_TEST) { window.__WDJS_TEST({ index: index, search: search }); }
+  fetch(base + 'jobs.json').then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); }).then(ready).catch(function () {});
+})();

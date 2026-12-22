@@ -13,7 +13,7 @@ function reply(origin, status, body) {
 }
 
 // 프롬프트나 직업 목록을 크게 바꾸면 이 이름을 바꾼다. 저장해 둔 옛 답 대신 새로 묻게 된다
-const ANSWERS = "2026-12-22-b";
+const ANSWERS = "2026-12-22-c";
 
 export default {
   async fetch(request, env) {

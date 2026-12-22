@@ -36,7 +36,7 @@
     '.wdjs-share button{height:48px;margin:0;padding:0 20px;border:2px solid #1b1b1b;border-radius:6px;background:transparent;color:#1b1b1b;font:inherit;font-weight:700;line-height:1;cursor:pointer}' +
     '.wdjs-share button:first-child{background:#1b1b1b;color:#fff}' +
     '.wdjs-share button:focus-visible{outline:3px solid #fff;outline-offset:2px}' +
-    '@media(max-width:480px){.wdjs-share strong{font-size:20px}.wdjs-share button{flex:1 1 40%;padding:0 10px}}';
+    '@media(max-width:480px){.wdjs-share strong{font-size:20px}.wdjs-share button{flex:1 1 auto;padding:0 14px}}';
 
   var S = 0xAC00, L = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ', V = 'ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ',
     T = ['', 'ㄱ', 'ㄲ', 'ㄱㅅ', 'ㄴ', 'ㄴㅈ', 'ㄴㅎ', 'ㄷ', 'ㄹ', 'ㄹㄱ', 'ㄹㅁ', 'ㄹㅂ', 'ㄹㅅ', 'ㄹㅌ', 'ㄹㅍ', 'ㄹㅎ', 'ㅁ', 'ㅂ', 'ㅂㅅ', 'ㅅ', 'ㅆ', 'ㅇ', 'ㅈ', 'ㅊ', 'ㅋ', 'ㅌ', 'ㅍ', 'ㅎ'];
@@ -48,6 +48,17 @@
       return L[Math.floor(n / 588)] + V[Math.floor(n % 588 / 28)] + T[n % 28];
     });
   }
+  // 소리가 같아 자주 바꿔 적는 모음을 하나로 본다(게발자 = 개발자)
+  function sound(j) { return j.replace(/ㅔ/g, 'ㅐ').replace(/ㅖ/g, 'ㅒ').replace(/[ㅚㅞ]/g, 'ㅙ'); }
+  // 자모 하나를 잘못 치거나, 빠뜨리거나, 더 치거나, 앞뒤를 바꿔 친 정도인지 본다
+  function oneOff(a, b) {
+    if (a === b || Math.abs(a.length - b.length) > 1) return a === b;
+    var i = 0, x = a.length, y = b.length;
+    while (i < x && i < y && a[i] === b[i]) i++;
+    while (x > i && y > i && a[x - 1] === b[y - 1]) { x--; y--; }
+    if (x - i <= 1 && y - i <= 1) return true;
+    return x - i === 2 && y - i === 2 && a[i] === b[i + 1] && a[i + 1] === b[i];
+  }
   function pairs(s) { var o = []; for (var i = 0; i < s.length - 1; i++) o.push(s.slice(i, i + 2)); return o; }
   function alike(a, b) {
     var x = pairs(a), y = pairs(b), n = x.length + y.length, hit = 0;
@@ -56,36 +67,52 @@
   }
 
   function index(data) {
-    var list = data.terms.map(function (t) { return { k: norm(t[0]), jobs: t[1], same: t[2] }; });
+    var list = data.terms.map(function (t) { return { name: t[0], k: norm(t[0]), jobs: t[1], same: t[2] }; });
     data.jobs.forEach(function (j, i) {
       var names = j[0].split('·');
       if (names.length > 1) names.push(j[0]);
-      names.forEach(function (n) { list.push({ k: norm(n), jobs: [i], same: 1 }); });
+      names.forEach(function (n) { list.push({ name: n, k: norm(n), jobs: [i], same: 1 }); });
       var inside = j[0].match(/^(.*)\((.*)\)(.*)$/); // 인사(HR) 담당자 → 인사 담당자
-      if (inside) list.push({ k: norm(inside[1] + inside[3]), jobs: [i], same: 1 });
+      if (inside) list.push({ name: inside[1] + inside[3], k: norm(inside[1] + inside[3]), jobs: [i], same: 1 });
     });
-    list.forEach(function (t) { t.j = jamo(t.k); });
+    list.forEach(function (t) { t.j = jamo(t.k); t.s = sound(t.j); });
     return list;
   }
 
-  /* kind: asking(클로드에게 묻는 중), claude(클로드가 고름), same(같은 일), near(보고서에 없어 가까운 직업), maybe(비슷한 이름), none(가까운 직업도 없음), miss(못 찾음) */
+  /* kind: asking(클로드에게 묻는 중), claude(클로드가 고름), same(같은 일), typo(오타를 바로잡음), near(보고서에 없어 가까운 직업), maybe(비슷한 이름), none(가까운 직업도 없음), miss(못 찾음) */
   function search(list, text) {
-    var q = norm(text), qj = jamo(q), out = [], kind = 'miss';
+    var q = norm(text), qj = jamo(q), qs = sound(qj), out = [], kind = 'miss';
     if (!q) return { kind: 'empty', jobs: [] };
     function push(ts) { ts.forEach(function (t) { t.jobs.forEach(function (i) { if (out.indexOf(i) < 0) out.push(i); }); }); }
+    function typo(ts) {
+      push(ts);
+      return { kind: 'typo', jobs: out.slice(0, MAX), name: ts[0].name, same: ts[0].same };
+    }
     var exact = list.filter(function (t) { return t.k === q; });
     if (exact.length) {
       if (!exact[0].jobs.length) return { kind: 'none', jobs: [] };
       push(exact);
       return { kind: exact[0].same ? 'same' : 'near', jobs: out.slice(0, MAX) };
     }
-    var starts = list.filter(function (t) { return t.jobs.length && t.j.indexOf(qj) === 0; })
+    // 짧은 말은 한 글자만 달라도 다른 직업(목사, 목수)이라 소리가 같은 모음만 바로잡는다
+    var fixed = list.filter(function (t) { return t.jobs.length && t.s === qs; });
+    if (fixed.length) return typo(fixed);
+    var starts = list.filter(function (t) { return t.jobs.length && t.s.indexOf(qs) === 0; })
       .sort(function (a, b) { return a.k.length - b.k.length; });
     if (starts.length) { push(starts); return { kind: 'typing', jobs: out.slice(0, MAX) }; }
+    if (qs.length > 5) {
+      fixed = list.filter(function (t) { return t.jobs.length && t.s.length > 5 && oneOff(t.s, qs); });
+      // 후보가 여럿이면 길이가 같은 것(글자를 잘못 친 것)을 먼저 본다
+      var swapped = fixed.filter(function (t) { return t.s.length === qs.length; });
+      if (swapped.length) fixed = swapped;
+      if (fixed.length && fixed.every(function (t) { return t.k === fixed[0].k; })) return typo(fixed);
+    }
     // '3년차 백엔드 개발자'처럼 아는 이름이 안에 들어 있으면 그 이름을 쓴다. '매니저'처럼 어디에나 붙는 말은 맨 나중이다
     var words = text.trim().split(/[\s·,.\/()&\-]+/).map(function (w) {
       var k = norm(w), cut = k.replace(/(팀장|팀원|팀|부서|담당자|담당|업무|회사|사원|직원)$/, '');
-      return cut.length > 1 ? cut : k;
+      if (cut.length < 2) cut = k;
+      var cs = sound(jamo(cut)), known = list.filter(function (t) { return t.s === cs; });
+      return known.length && !known.some(function (t) { return t.k === cut; }) ? known[0].k : cut;
     }).filter(function (w) { return w.length > 1; });
     var inside = list.filter(function (t) {
       if (words.indexOf(t.k) > -1) return true;
@@ -134,12 +161,14 @@
     });
     if (!job || !before) return;
     var url = location.origin + '/job-outlook/' + slug + '/?ref=share';
-    var og = document.querySelector('meta[property="og:title"]');
-    var text = (og && og.content) || document.title;
-    var last = (job[3].charCodeAt(job[3].length - 1) - 0xAC00) % 28;
+    var last = (job[3].charCodeAt(job[3].length - 1) - 0xAC00) % 28, says = job[3] + (last ? '이래요' : '래요');
+    // 받은 사람이 그대로 올리거나 고쳐 쓸 글. 링크드인 글쓰기 창과 휴대폰 공유 창에 채워 넣는다
+    var text = '내 직업은 ' + says + '.\n세계경제포럼(WEF) 보고서를 보니 ' + job[0] + ' 일자리는 2032년까지 ' +
+      (job[2] ? Math.abs(job[2]) + '% ' + (job[2] > 0 ? '늘어날' : '줄어들') : '지금과 거의 같을') + ' 전망입니다.\n\n여러분의 직업은 어떨까요?';
+    var phone = window.matchMedia('(pointer: coarse)').matches;
 
     var box = el('aside', 'wdjs-share'), row = el('div');
-    var head = el('strong', '', '“내 직업은 '), verdict = el('span', '', job[3] + (last ? '이래요' : '래요') + '”');
+    var head = el('strong', '', '“내 직업은 '), verdict = el('span', '', says + '”');
     head.appendChild(verdict); box.appendChild(head);
     box.appendChild(el('p', '', '친구의 직업은 어떨까요? 내 결과를 보내고 물어보세요.'));
     function button(label, method, run) {
@@ -170,14 +199,18 @@
       if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { copied(b); }, old);
       else old();
     }
-    // 휴대폰에서는 카카오톡 등이 함께 뜨는 기본 공유 창을 연다
-    if (navigator.share && window.matchMedia('(pointer: coarse)').matches) {
-      button('공유하기', 'native', function () { navigator.share({ title: text, url: url }).catch(function () {}); });
+    // 휴대폰에서는 공유 창에서 고른 앱이 글과 링크를 받아 바로 열린다. 링크드인 웹 주소로는 앱이 열리지 않는다
+    if (navigator.share && phone) {
+      button('카카오톡·링크드인에 공유', 'native', function () { navigator.share({ text: text, url: url }).catch(function () {}); });
+      button('링크 복사', 'copy', copy);
+    } else {
+      button('링크 복사', 'copy', copy);
+      button('링크드인에 올리기', 'linkedin', function () {
+        // PC의 글쓰기 창만 글을 받는다. 공유 창이 없는 휴대폰(앱 안 브라우저)에서는 링크만 넘기는 공식 주소를 쓴다
+        window.open(phone ? 'https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(url)
+          : 'https://www.linkedin.com/feed/?shareActive=true&text=' + encodeURIComponent(text + '\n' + url), '_blank', 'noopener');
+      });
     }
-    button('링크 복사', 'copy', copy);
-    button('링크드인에 올리기', 'linkedin', function () {
-      window.open('https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(url), '_blank', 'noopener');
-    });
     box.appendChild(row);
     before.parentNode.insertBefore(box, before);
   }
@@ -207,13 +240,18 @@
       var c = word.charCodeAt(word.length - 1) - 0xAC00;
       return c >= 0 && c < 11172 && c % 28 ? '과' : '와';
     }
+    function ro(word) {
+      var c = word.charCodeAt(word.length - 1) - 0xAC00;
+      return c >= 0 && c < 11172 && c % 28 && c % 28 !== 8 ? '으로' : '로';
+    }
     function render(found) {
       var word = input.value.trim(), r = found || search(list, word);
       live.textContent = '';
       if (r.kind === 'empty') return r;
       var note = '';
       if (r.kind === 'near') note = '보고서에 ‘' + word + '’ 항목은 따로 없어, 하는 일이 가까운 직업을 보여 드립니다.';
-      if (r.kind === 'asking') note = '‘' + word + '’' + wa(word) + ' 가까운 직업을 찾고 있습니다…';
+      if (r.kind === 'typo') note = '‘' + word + '’ 대신 ‘' + r.name + '’' + ro(r.name) + ' 찾았습니다.' + (r.same ? '' : ' 보고서에 따로 없어, 하는 일이 가까운 직업을 보여 드립니다.');
+      if (r.kind === 'asking') note = '가까운 직업을 찾고 있습니다…';
       if (r.kind === 'claude') note = '보고서에 ‘' + word + '’ 항목은 따로 없어, 클로드(AI)가 고른 가까운 직업을 보여 드립니다.';
       if (r.kind === 'maybe') note = '혹시 이런 직업인가요?';
       if (r.kind === 'none') note = '보고서가 다룬 158개 직업에는 ‘' + word + '’' + wa(word) + ' 가까운 직업이 없습니다. ';
@@ -237,7 +275,7 @@
           li.appendChild(a); ul.appendChild(li);
         });
         live.appendChild(ul);
-        if (r.kind === 'near' || r.kind === 'maybe' || r.kind === 'claude') {
+        if (r.kind === 'near' || r.kind === 'maybe' || r.kind === 'typo' || r.kind === 'claude') {
           var more = el('p', 'wdjs-note', '찾는 직업이 아닌가요? '), hub = el('a', 'wdjs-all', '전체 목록 보기');
           hub.href = HUB; more.appendChild(hub); live.appendChild(more);
         }
@@ -274,21 +312,24 @@
         .then(function (r) { clearTimeout(limit); return r; }, function (e) { clearTimeout(limit); throw e; });
     }
     input.addEventListener('input', function () {
-      var r = render(), word = input.value.trim();
+      var word = input.value.trim(), r = search(list, word);
       clearTimeout(timer);
-      if (ASK && r.kind === 'miss' && word.length > 1 && word.length <= 40 && !/[ㄱ-ㅎㅏ-ㅣ]/.test(word)) {
-        // 다 적었다고 볼 만큼(0.8초) 멈췄을 때만 묻는다. 답이 오기 전에 글자를 바꾸면 그 답은 버린다
-        timer = setTimeout(function () {
-          render({ kind: 'asking', jobs: [] });
-          ask(word).catch(function () { return r; }).then(function (answer) {
-            if (input.value.trim() !== word) return;
-            render(answer);
-            searched(word, answer);
-          });
-        }, 800);
+      if (r.kind !== 'miss' && r.kind !== 'maybe') {
+        render(r);
+        timer = setTimeout(function () { searched(word, r); }, 1500);
         return;
       }
-      timer = setTimeout(function () { searched(word, r); }, 1500);
+      // 사전에 뚜렷한 답이 없으면 '없다'고 먼저 말하지 않는다. 다 적었다고 볼 만큼(0.8초) 멈추면 클로드에게 묻고,
+      // 그 답도 없을 때만 못 찾았다고 한다. 답이 오기 전에 글자를 바꾸면 그 답은 버린다
+      render({ kind: 'asking', jobs: [] });
+      timer = setTimeout(function () {
+        var can = ASK && word.length > 1 && word.length <= 40 && !/[ㄱ-ㅎㅏ-ㅣ]/.test(word);
+        (can ? ask(word) : Promise.resolve(r)).catch(function () { return r; }).then(function (answer) {
+          if (input.value.trim() !== word) return;
+          render(answer);
+          searched(word, answer);
+        });
+      }, 800);
     });
     input.addEventListener('keydown', function (e) {
       if (e.key !== 'Enter' || e.isComposing) return;

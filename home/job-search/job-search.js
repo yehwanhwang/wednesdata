@@ -1,5 +1,6 @@
 /* 일자리 전망(/job-outlook/wef-2027…) 글에 '내 직업 찾기' 검색창을 넣는다.
    Ghost 코드 주입(footer)에서 불러온다. 대표 이미지 바로 아래에 들어가고, 검색 사전은 같은 폴더의 jobs.json이다.
+   직업 쪽에는 '비슷한 직업' 목록 다음에 공유 칸도 넣는다.
    jobs.json을 읽지 못하면 아무것도 넣지 않는다(글에 있던 검색 링크와 목록은 그대로 작동). */
 (function () {
   if (!/^\/job-outlook\/wef-2027/.test(location.pathname) || !window.fetch) return;
@@ -26,7 +27,15 @@
     '.wdjs li a:hover b,.wdjs li a:focus-visible b{text-decoration:underline}' +
     '.wdjs li b{font-weight:700}' +
     '.wdjs li span{flex:none;color:#5c5c5c;font-size:15px}' +
-    '.wdjs-all{color:#1b1b1b;font-weight:700;text-decoration:underline}';
+    '.wdjs-all{color:#1b1b1b;font-weight:700;text-decoration:underline}' +
+    '.gh-content>.wdjs-share{margin:44px 0 0;padding:26px 24px 24px;background:#ffcc00;color:#1b1b1b;font-size:16px;line-height:1.6;word-break:keep-all}' +
+    '.wdjs-share strong{display:block;font-size:22px;line-height:1.4}' +
+    '.wdjs-share p{margin:6px 0 18px}' +
+    '.wdjs-share div{display:flex;flex-wrap:wrap;gap:10px}' +
+    '.wdjs-share button{height:48px;margin:0;padding:0 20px;border:2px solid #1b1b1b;border-radius:6px;background:transparent;color:#1b1b1b;font:inherit;font-weight:700;line-height:1;cursor:pointer}' +
+    '.wdjs-share button:first-child{background:#1b1b1b;color:#fff}' +
+    '.wdjs-share button:focus-visible{outline:3px solid #fff;outline-offset:2px}' +
+    '@media(max-width:480px){.wdjs-share button{flex:1 1 40%;padding:0 10px}}';
 
   var S = 0xAC00, L = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ', V = 'ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ',
     T = ['', 'ㄱ', 'ㄲ', 'ㄱㅅ', 'ㄴ', 'ㄴㅈ', 'ㄴㅎ', 'ㄷ', 'ㄹ', 'ㄹㄱ', 'ㄹㅁ', 'ㄹㅂ', 'ㄹㅅ', 'ㄹㅌ', 'ㄹㅍ', 'ㄹㅎ', 'ㅁ', 'ㅂ', 'ㅂㅅ', 'ㅅ', 'ㅆ', 'ㅇ', 'ㅈ', 'ㅊ', 'ㅋ', 'ㅌ', 'ㅍ', 'ㅎ'];
@@ -113,6 +122,64 @@
     return e;
   }
 
+  function track(name, data) { if (typeof window.gtag === 'function') window.gtag('event', name, data); }
+
+  // 막 읽은 직업의 판정을 '내 직업은 이렇대요'로 공유하게 한다. 직업군 목록 앞, 결과를 다 본 자리에 넣는다
+  function share(data, article) {
+    var slug = location.pathname.split('/')[2], job, before;
+    data.jobs.forEach(function (j) { if (j[1] === slug) job = j; });
+    Array.prototype.forEach.call(article.querySelectorAll('.gh-content > h3'), function (h) {
+      if (!before && /의 전망$/.test(h.textContent.trim())) before = h;
+    });
+    if (!job || !before) return;
+    var url = location.origin + '/job-outlook/' + slug + '/?ref=share';
+    var og = document.querySelector('meta[property="og:title"]');
+    var text = (og && og.content) || document.title;
+    var last = (job[3].charCodeAt(job[3].length - 1) - 0xAC00) % 28;
+
+    var box = el('aside', 'wdjs-share'), row = el('div');
+    box.appendChild(el('strong', '', '“내 직업은 ' + job[3] + (last ? '이래요' : '래요') + '”'));
+    box.appendChild(el('p', '', '친구의 직업은 어떨까요? 내 결과를 보내고 물어보세요.'));
+    function button(label, method, run) {
+      var b = el('button', '', label);
+      b.type = 'button';
+      b.addEventListener('click', function () {
+        track('share', { method: method, content_type: 'job', item_id: job[0] });
+        run(b);
+      });
+      row.appendChild(b);
+    }
+    function copied(b) {
+      b.textContent = '복사했습니다';
+      setTimeout(function () { b.textContent = '링크 복사'; }, 2000);
+    }
+    function copy(b) {
+      // 앱 안 브라우저에서는 clipboard가 막혀 있을 수 있다
+      function old() {
+        var t = el('textarea'); t.value = url; t.style.cssText = 'position:fixed;top:0;opacity:0';
+        document.body.appendChild(t); t.select();
+        var ok = false;
+        try { ok = document.execCommand('copy'); } catch (e) { /* 아래에서 주소를 보여 준다 */ }
+        t.remove();
+        if (ok) return copied(b);
+        var shown = box.querySelector('p');
+        shown.textContent = url; shown.style.userSelect = 'all'; shown.style.wordBreak = 'break-all';
+      }
+      if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { copied(b); }, old);
+      else old();
+    }
+    // 휴대폰에서는 카카오톡 등이 함께 뜨는 기본 공유 창을 연다
+    if (navigator.share && window.matchMedia('(pointer: coarse)').matches) {
+      button('공유하기', 'native', function () { navigator.share({ title: text, url: url }).catch(function () {}); });
+    }
+    button('링크 복사', 'copy', copy);
+    button('링크드인에 올리기', 'linkedin', function () {
+      window.open('https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(url), '_blank', 'noopener');
+    });
+    box.appendChild(row);
+    before.parentNode.insertBefore(box, before);
+  }
+
   function start(data) {
     var article = document.querySelector('.gh-article');
     var image = article && article.querySelector('.gh-article-image');
@@ -131,6 +198,7 @@
     var live = el('div'); live.setAttribute('aria-live', 'polite');
     box.appendChild(label); box.appendChild(input); box.appendChild(live);
     if (image) image.parentNode.insertBefore(box, image.nextSibling); else header.appendChild(box);
+    share(data, article);
 
     // 받침이 있으면 '과', 없거나 한글이 아니면 '와'
     function wa(word) {
@@ -177,10 +245,9 @@
     // 입력이 1.5초 멈추면 job_search, 결과를 누르면 job_search_click을 GA4에 남긴다. 둘의 차이가 찾고도 누르지 않은 검색이다
     var timer, sent = {};
     function log(name, word, kind, job) {
-      if (typeof window.gtag !== 'function') return;
       var data = { search_term: word.slice(0, 40), match: kind };
       if (job) data.job = job;
-      window.gtag('event', name, data);
+      track(name, data);
     }
     function searched(word, r) {
       clearTimeout(timer);

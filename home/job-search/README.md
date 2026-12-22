@@ -1,0 +1,23 @@
+# 일자리 전망 직업 검색창
+
+`/job-outlook/wef-2027…` 글(직업 158쪽과 전체 목록)의 대표 이미지 바로 아래에 '내 직업은 어떨까?' 검색창을 넣습니다. Ghost 검색은 글 제목과 발췌문에 있는 말만 찾아서, '마케터'나 '백엔드 개발자'처럼 보고서의 직업 이름과 다른 직함은 찾지 못합니다. 이 검색창은 실제로 쓰는 직함을 보고서의 직업에 이어 줍니다.
+
+| 파일 | 내용 |
+|---|---|
+| `job-search.js` | 검색창과 찾는 규칙. 스타일도 안에 있습니다 |
+| `terms.txt` | 직함 사전. 사람이 고치는 파일입니다 |
+| `jobs.json` | `build.py`가 만든 파일. 직접 고치지 않습니다 |
+| `build.py` | `terms.txt`와 직업 자료를 합쳐 `jobs.json`을 만듭니다 |
+
+Ghost 관리자 Settings → Code injection → Site footer 맨 끝에 한 줄을 넣어 켭니다. 이 줄을 지우면 꺼집니다.
+
+```html
+<script src="https://yehwanhwang.github.io/wednesdata/home/job-search/job-search.js" defer></script>
+```
+
+## 사전 고치기
+
+`직함, 직함 = 번호`는 보고서의 직업과 같은 일, `~`는 보고서에 따로 없어 가까운 직업으로 안내할 때, `!`는 가까운 직업도 없을 때 씁니다. 번호는 보고서 Figure 2.2의 순서(1~158)입니다. 고친 뒤 `build.py`를 돌립니다.
+
+찾지 못한 말은 GA4에 `job_search` 이벤트(`match`가 `miss`·`none`·`maybe`)로 남습니다. 이 목록을 보고 사전을 채웁니다. GA4 보고서에서 낱말별로 보려면 `search_term`과 `match`를 맞춤 측정기준으로 등록해야 합니다.
+직함을 직업에 이은 것은 웬즈데이터의 판단이고 보고서의 분류가 아닙니다.

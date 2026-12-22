@@ -195,7 +195,11 @@
     });
     // 카드의 '내 직업은 어떨까? →'와 본문의 검색 링크를 누르면 이 검색창으로 온다
     var pic = image && image.querySelector('img');
-    if (pic) { pic.style.cursor = 'pointer'; pic.addEventListener('click', go); }
+    if (pic) {
+      pic.style.cursor = 'pointer';
+      // 테마의 이미지 확대보다 먼저 받는다
+      image.addEventListener('click', function (e) { e.stopPropagation(); go(e); }, true);
+    }
     Array.prototype.forEach.call(article.querySelectorAll('a[href$="#/search"]'), function (a) {
       a.addEventListener('click', function (e) { e.stopPropagation(); go(e); }, true);
     });

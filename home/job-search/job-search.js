@@ -161,14 +161,19 @@
     });
     if (!job || !before) return;
     var url = location.origin + '/job-outlook/' + slug + '/?ref=share';
-    var last = (job[3].charCodeAt(job[3].length - 1) - 0xAC00) % 28, says = job[3] + (last ? '이래요' : '래요');
+    // 판정을 친구에게 말하듯 잇는다. '채용 중'과 '채용 동결'은 '이래요'로 자연스럽다
+    var says = {
+      '인재 쟁탈전': ['내 직업을 두고 ', '인재 쟁탈전이 벌어진대요'],
+      '채용 한파': ['내 직업에 ', '채용 한파가 온대요'],
+      '채용 빙하기': ['내 직업에 ', '채용 빙하기가 온대요']
+    }[job[3]] || ['내 직업은 ', job[3] + '이래요'];
     // 받은 사람이 그대로 올리거나 고쳐 쓸 글. 링크드인 글쓰기 창과 휴대폰 공유 창에 채워 넣는다
-    var text = '내 직업은 ' + says + '.\n세계경제포럼(WEF) 보고서를 보니 ' + job[0] + ' 일자리는 2032년까지 ' +
+    var text = says.join('') + '.\n세계경제포럼(WEF) 보고서를 보니 ' + job[0] + ' 일자리는 2032년까지 ' +
       (job[2] ? Math.abs(job[2]) + '% ' + (job[2] > 0 ? '늘어날' : '줄어들') : '지금과 거의 같을') + ' 전망입니다.\n\n여러분의 직업은 어떨까요?';
     var phone = window.matchMedia('(pointer: coarse)').matches;
 
     var box = el('aside', 'wdjs-share'), row = el('div');
-    var head = el('strong', '', '“내 직업은 '), verdict = el('span', '', says + '”');
+    var head = el('strong', '', '“' + says[0]), verdict = el('span', '', says[1] + '”');
     head.appendChild(verdict); box.appendChild(head);
     box.appendChild(el('p', '', '친구의 직업은 어떨까요? 내 결과를 보내고 물어보세요.'));
     function button(label, method, run) {
@@ -201,7 +206,7 @@
     }
     // 휴대폰에서는 공유 창에서 고른 앱이 글과 링크를 받아 바로 열린다. 링크드인 웹 주소로는 앱이 열리지 않는다
     if (navigator.share && phone) {
-      button('카카오톡·링크드인에 공유', 'native', function () { navigator.share({ text: text, url: url }).catch(function () {}); });
+      button('공유하기', 'native', function () { navigator.share({ text: text, url: url }).catch(function () {}); });
       button('링크 복사', 'copy', copy);
     } else {
       button('링크 복사', 'copy', copy);

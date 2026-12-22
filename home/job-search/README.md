@@ -19,5 +19,8 @@ Ghost 관리자 Settings → Code injection → Site footer 맨 끝에 한 줄�
 
 `직함, 직함 = 번호`는 보고서의 직업과 같은 일, `~`는 보고서에 따로 없어 가까운 직업으로 안내할 때, `!`는 가까운 직업도 없을 때 씁니다. 번호는 보고서 Figure 2.2의 순서(1~158)입니다. 고친 뒤 `build.py`를 돌립니다.
 
-찾지 못한 말은 GA4에 `job_search` 이벤트(`match`가 `miss`·`none`·`maybe`)로 남습니다. 이 목록을 보고 사전을 채웁니다. GA4 보고서에서 낱말별로 보려면 `search_term`과 `match`를 맞춤 측정기준으로 등록해야 합니다.
+## 로그
+
+GA4에 이벤트 두 가지가 남습니다. 입력이 1.5초 멈추면 `job_search`(`search_term`, `match`), 결과를 누르면 `job_search_click`(`job`까지)입니다. `match`는 `same`(같은 일), `typing`(이름 일부), `near`(가까운 직업), `maybe`(비슷한 이름), `none`(가까운 직업 없음), `miss`(못 찾음)입니다. `miss`와 `none`은 사전을 채울 목록이고, `job_search`는 있는데 `job_search_click`이 없으면 결과를 보고도 누르지 않은 검색입니다. 보고서에서 낱말별로 보려면 `search_term`과 `match`를 맞춤 측정기준으로 등록해야 합니다.
+
 직함을 직업에 이은 것은 웬즈데이터의 판단이고 보고서의 분류가 아닙니다.

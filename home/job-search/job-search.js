@@ -154,7 +154,7 @@
           a.href = '/job-outlook/' + j[1] + '/';
           a.appendChild(el('b', '', j[0]));
           a.appendChild(el('span', '', j[3] + ' ' + (j[2] > 0 ? '+' : j[2] < 0 ? '−' : '') + Math.abs(j[2]) + '%'));
-          a.addEventListener('click', function () { log(word, r.kind, j[0]); });
+          a.addEventListener('click', function () { searched(word, r); log('job_search_click', word, r.kind, j[0]); });
           li.appendChild(a); ul.appendChild(li);
         });
         live.appendChild(ul);
@@ -165,18 +165,24 @@
       }
       return r;
     }
-    // 사전에 없는 이름을 나중에 채우려고, 입력이 1.5초 멈췄을 때 못 찾은 말만 GA4에 남긴다
+    // 입력이 1.5초 멈추면 job_search, 결과를 누르면 job_search_click을 GA4에 남긴다. 둘의 차이가 찾고도 누르지 않은 검색이다
     var timer, sent = {};
-    function log(word, kind, job) {
+    function log(name, word, kind, job) {
       if (typeof window.gtag !== 'function') return;
-      window.gtag('event', 'job_search', { search_term: word.slice(0, 40), match: kind, job: job || '' });
+      var data = { search_term: word.slice(0, 40), match: kind };
+      if (job) data.job = job;
+      window.gtag('event', name, data);
+    }
+    function searched(word, r) {
+      clearTimeout(timer);
+      if (r.kind === 'empty' || sent[word]) return;
+      sent[word] = 1;
+      log('job_search', word, r.kind);
     }
     input.addEventListener('input', function () {
       var r = render(), word = input.value.trim();
       clearTimeout(timer);
-      if (r.kind === 'miss' || r.kind === 'none' || r.kind === 'maybe') timer = setTimeout(function () {
-        if (!sent[word]) { sent[word] = 1; log(word, r.kind); }
-      }, 1500);
+      timer = setTimeout(function () { searched(word, r); }, 1500);
     });
     input.addEventListener('keydown', function (e) {
       if (e.key !== 'Enter' || e.isComposing) return;

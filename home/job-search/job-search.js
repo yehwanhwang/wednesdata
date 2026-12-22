@@ -7,6 +7,8 @@
   var base = me && me.src ? me.src.replace(/[^\/]*$/, '') : 'https://yehwanhwang.github.io/wednesdata/home/job-search/';
   var HUB = '/job-outlook/wef-2027/';
   var MAX = 5;
+  // 사전에 없는 직함을 클로드에게 물어보는 중계 서버(worker/job-match). 비워 두면 묻지 않는다
+  var ASK = '';
   var VAGUE = ['매니저', '관리자', '팀장', '부장', '과장', '이사', '기획', '기획자', '엔지니어', '사무직', '알바', '아르바이트', '담당자', '운영', '강사', '연구원', '디자인', '컨설팅', '스타트업',
     '회사', '회사원', '직원', '기술자', '프로', '딜러', '교육', '서비스', '공무원', '행정'];
 
@@ -56,7 +58,7 @@
     return list;
   }
 
-  /* kind: same(같은 일), near(보고서에 없어 가까운 직업), maybe(비슷한 이름), none(가까운 직업도 없음), miss(못 찾음) */
+  /* kind: asking(클로드에게 묻는 중), claude(클로드가 고름), same(같은 일), near(보고서에 없어 가까운 직업), maybe(비슷한 이름), none(가까운 직업도 없음), miss(못 찾음) */
   function search(list, text) {
     var q = norm(text), qj = jamo(q), out = [], kind = 'miss';
     if (!q) return { kind: 'empty', jobs: [] };
@@ -130,15 +132,22 @@
     box.appendChild(label); box.appendChild(input); box.appendChild(live);
     if (image) image.parentNode.insertBefore(box, image.nextSibling); else header.appendChild(box);
 
-    function render() {
-      var word = input.value.trim(), r = search(list, word);
+    // 받침이 있으면 '과', 없거나 한글이 아니면 '와'
+    function wa(word) {
+      var c = word.charCodeAt(word.length - 1) - 0xAC00;
+      return c >= 0 && c < 11172 && c % 28 ? '과' : '와';
+    }
+    function render(found) {
+      var word = input.value.trim(), r = found || search(list, word);
       live.textContent = '';
       if (r.kind === 'empty') return r;
       var note = '';
       if (r.kind === 'near') note = '보고서에 ‘' + word + '’ 항목은 따로 없어, 하는 일이 가까운 직업을 보여 드립니다.';
+      if (r.kind === 'asking') note = '‘' + word + '’' + wa(word) + ' 가까운 직업을 찾고 있습니다…';
+      if (r.kind === 'claude') note = '보고서에 ‘' + word + '’ 항목은 따로 없어, 클로드(AI)가 고른 가까운 직업을 보여 드립니다.';
       if (r.kind === 'maybe') note = '혹시 이런 직업인가요?';
-      if (r.kind === 'none') note = '보고서가 다룬 158개 직업에는 ‘' + word + '’와 가까운 직업이 없습니다. ';
-      if (r.kind === 'miss') note = '‘' + word + '’와 맞는 직업을 찾지 못했습니다. 다른 이름으로 적거나 ';
+      if (r.kind === 'none') note = '보고서가 다룬 158개 직업에는 ‘' + word + '’' + wa(word) + ' 가까운 직업이 없습니다. ';
+      if (r.kind === 'miss') note = '‘' + word + '’' + wa(word) + ' 맞는 직업을 찾지 못했습니다. 다른 이름으로 적거나 ';
       if (note) {
         var p = el('p', 'wdjs-note', note);
         if (r.kind === 'none' || r.kind === 'miss') {
@@ -158,7 +167,7 @@
           li.appendChild(a); ul.appendChild(li);
         });
         live.appendChild(ul);
-        if (r.kind === 'near' || r.kind === 'maybe') {
+        if (r.kind === 'near' || r.kind === 'maybe' || r.kind === 'claude') {
           var more = el('p', 'wdjs-note', '찾는 직업이 아닌가요? '), hub = el('a', 'wdjs-all', '전체 목록 보기');
           hub.href = HUB; more.appendChild(hub); live.appendChild(more);
         }
@@ -179,9 +188,37 @@
       sent[word] = 1;
       log('job_search', word, r.kind);
     }
+    var answers = {};
+    function ask(word) {
+      if (answers[word]) return Promise.resolve(answers[word]);
+      var stop = window.AbortController ? new AbortController() : null;
+      var limit = setTimeout(function () { if (stop) stop.abort(); }, 10000);
+      return fetch(ASK, { method: 'POST', body: word, headers: { 'Content-Type': 'text/plain' }, signal: stop ? stop.signal : undefined })
+        .then(function (res) { return res.ok ? res.json() : Promise.reject(res.status); })
+        .then(function (body) {
+          var jobs = body.jobs.map(function (s) {
+            for (var i = 0; i < data.jobs.length; i++) if (data.jobs[i][1] === s) return i;
+            return -1;
+          }).filter(function (i) { return i > -1; });
+          return (answers[word] = jobs.length ? { kind: 'claude', jobs: jobs } : { kind: 'none', jobs: [] });
+        })
+        .then(function (r) { clearTimeout(limit); return r; }, function (e) { clearTimeout(limit); throw e; });
+    }
     input.addEventListener('input', function () {
       var r = render(), word = input.value.trim();
       clearTimeout(timer);
+      if (ASK && r.kind === 'miss' && word.length > 1 && word.length <= 40 && !/[ㄱ-ㅎㅏ-ㅣ]/.test(word)) {
+        // 다 적었다고 볼 만큼(0.8초) 멈췄을 때만 묻는다. 답이 오기 전에 글자를 바꾸면 그 답은 버린다
+        timer = setTimeout(function () {
+          render({ kind: 'asking', jobs: [] });
+          ask(word).catch(function () { return r; }).then(function (answer) {
+            if (input.value.trim() !== word) return;
+            render(answer);
+            searched(word, answer);
+          });
+        }, 800);
+        return;
+      }
       timer = setTimeout(function () { searched(word, r); }, 1500);
     });
     input.addEventListener('keydown', function (e) {

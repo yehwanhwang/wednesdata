@@ -1,0 +1,15 @@
+{
+  // 이름을 바꾸면 Cloudflare 대시보드의 Worker 이름도 같이 바꿔야 배포된다
+  "name": "wednesdata-job-match",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "vars": {
+    // 하루에 클로드를 부르는 최대 횟수. 저장해 둔 답은 세지 않는다
+    "DAILY_LIMIT": "1000"
+  },
+  "durable_objects": { "bindings": [{ "name": "LEDGER", "class_name": "Ledger" }] },
+  "exports": { "Ledger": { "type": "durable-object", "storage": "sqlite" } },
+  // 한 곳에서 1분에 20번까지
+  "ratelimits": [{ "name": "PER_VISITOR", "namespace_id": "1001", "simple": { "limit": 20, "period": 60 } }],
+  "observability": { "enabled": true }
+}

@@ -124,7 +124,7 @@
     var label = el('label', '', '내 직업은 어떨까?'); label.htmlFor = 'wdjs-q';
     var input = el('input');
     input.id = 'wdjs-q'; input.type = 'search'; input.autocomplete = 'off'; input.maxLength = 40;
-    input.placeholder = '하는 일을 적어 보세요. 예: 백엔드 개발자';
+    input.placeholder = '예: 백엔드 개발자, 마케터, 간호사';
     input.setAttribute('enterkeyhint', 'search');
     var live = el('div'); live.setAttribute('aria-live', 'polite');
     box.appendChild(label); box.appendChild(input); box.appendChild(live);

@@ -36,7 +36,7 @@
     '.wdjs-share button{height:48px;margin:0;padding:0 20px;border:2px solid #1b1b1b;border-radius:6px;background:transparent;color:#1b1b1b;font:inherit;font-weight:700;line-height:1;cursor:pointer}' +
     '.wdjs-share button:first-child{background:#1b1b1b;color:#fff}' +
     '.wdjs-share button:focus-visible{outline:3px solid #fff;outline-offset:2px}' +
-    '@media(max-width:480px){.wdjs-share strong{font-size:20px}.wdjs-share button{flex:1 1 40%;padding:0 10px}}';
+    '@media(max-width:480px){.wdjs-share strong{font-size:20px}.wdjs-share button{flex:1 1 auto;padding:0 14px}}';
 
   var S = 0xAC00, L = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ', V = 'ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ',
     T = ['', 'ㄱ', 'ㄲ', 'ㄱㅅ', 'ㄴ', 'ㄴㅈ', 'ㄴㅎ', 'ㄷ', 'ㄹ', 'ㄹㄱ', 'ㄹㅁ', 'ㄹㅂ', 'ㄹㅅ', 'ㄹㅌ', 'ㄹㅍ', 'ㄹㅎ', 'ㅁ', 'ㅂ', 'ㅂㅅ', 'ㅅ', 'ㅆ', 'ㅇ', 'ㅈ', 'ㅊ', 'ㅋ', 'ㅌ', 'ㅍ', 'ㅎ'];
@@ -161,12 +161,14 @@
     });
     if (!job || !before) return;
     var url = location.origin + '/job-outlook/' + slug + '/?ref=share';
-    var og = document.querySelector('meta[property="og:title"]');
-    var text = (og && og.content) || document.title;
-    var last = (job[3].charCodeAt(job[3].length - 1) - 0xAC00) % 28;
+    var last = (job[3].charCodeAt(job[3].length - 1) - 0xAC00) % 28, says = job[3] + (last ? '이래요' : '래요');
+    // 받은 사람이 그대로 올리거나 고쳐 쓸 글. 링크드인 글쓰기 창과 휴대폰 공유 창에 채워 넣는다
+    var text = '내 직업은 ' + says + '.\n세계경제포럼(WEF) 보고서를 보니 ' + job[0] + ' 일자리는 2032년까지 ' +
+      (job[2] ? Math.abs(job[2]) + '% ' + (job[2] > 0 ? '늘어날' : '줄어들') : '지금과 거의 같을') + ' 전망입니다.\n\n여러분의 직업은 어떨까요?';
+    var phone = window.matchMedia('(pointer: coarse)').matches;
 
     var box = el('aside', 'wdjs-share'), row = el('div');
-    var head = el('strong', '', '“내 직업은 '), verdict = el('span', '', job[3] + (last ? '이래요' : '래요') + '”');
+    var head = el('strong', '', '“내 직업은 '), verdict = el('span', '', says + '”');
     head.appendChild(verdict); box.appendChild(head);
     box.appendChild(el('p', '', '친구의 직업은 어떨까요? 내 결과를 보내고 물어보세요.'));
     function button(label, method, run) {
@@ -197,14 +199,18 @@
       if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { copied(b); }, old);
       else old();
     }
-    // 휴대폰에서는 카카오톡 등이 함께 뜨는 기본 공유 창을 연다
-    if (navigator.share && window.matchMedia('(pointer: coarse)').matches) {
-      button('공유하기', 'native', function () { navigator.share({ title: text, url: url }).catch(function () {}); });
+    // 휴대폰에서는 공유 창에서 고른 앱이 글과 링크를 받아 바로 열린다. 링크드인 웹 주소로는 앱이 열리지 않는다
+    if (navigator.share && phone) {
+      button('카카오톡·링크드인에 공유', 'native', function () { navigator.share({ text: text, url: url }).catch(function () {}); });
+      button('링크 복사', 'copy', copy);
+    } else {
+      button('링크 복사', 'copy', copy);
+      button('링크드인에 올리기', 'linkedin', function () {
+        // PC의 글쓰기 창만 글을 받는다. 공유 창이 없는 휴대폰(앱 안 브라우저)에서는 링크만 넘기는 공식 주소를 쓴다
+        window.open(phone ? 'https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(url)
+          : 'https://www.linkedin.com/feed/?shareActive=true&text=' + encodeURIComponent(text + '\n' + url), '_blank', 'noopener');
+      });
     }
-    button('링크 복사', 'copy', copy);
-    button('링크드인에 올리기', 'linkedin', function () {
-      window.open('https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(url), '_blank', 'noopener');
-    });
     box.appendChild(row);
     before.parentNode.insertBefore(box, before);
   }

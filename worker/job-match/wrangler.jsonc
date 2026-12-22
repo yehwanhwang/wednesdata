@@ -3,6 +3,9 @@
   "name": "wednesdata-job-match",
   "main": "src/index.js",
   "compatibility_date": "2026-12-01",
+  // 검색창은 workers.dev 주소로 부른다. 여기 적어 두지 않으면 다시 배포할 때 꺼질 수 있다
+  "workers_dev": true,
+  "preview_urls": false,
   "vars": {
     // 하루에 클로드를 부르는 최대 횟수. 저장해 둔 답은 세지 않는다
     "DAILY_LIMIT": "1000"

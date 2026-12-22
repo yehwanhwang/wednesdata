@@ -12,6 +12,9 @@ function reply(origin, status, body) {
   });
 }
 
+// 프롬프트나 직업 목록을 크게 바꾸면 이 이름을 바꾼다. 저장해 둔 옛 답 대신 새로 묻게 된다
+const ANSWERS = "2026-12-22-b";
+
 export default {
   async fetch(request, env) {
     const origin = allowedOrigin(request.headers.get("Origin"));
@@ -25,7 +28,7 @@ export default {
     if (!(await env.PER_VISITOR.limit({ key: visitor })).success) return reply(origin, 429, { error: "slow down" });
     if (!env.ANTHROPIC_API_KEY) return reply(origin, 503, { error: "no key" });
 
-    const ledger = env.LEDGER.getByName("all");
+    const ledger = env.LEDGER.getByName(ANSWERS);
     const day = new Date().toISOString().slice(0, 10);
     const entry = await ledger.open(title, day, Number(env.DAILY_LIMIT));
     if (entry.jobs) return reply(origin, 200, { jobs: entry.jobs });

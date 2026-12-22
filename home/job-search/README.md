@@ -21,13 +21,13 @@ Ghost 관리자 Settings → Code injection → Site footer 맨 끝에 한 줄�
 
 ## 로그
 
-GA4에 이벤트 두 가지가 남습니다. 입력이 1.5초 멈추면 `job_search`(`search_term`, `match`), 결과를 누르면 `job_search_click`(`job`까지)입니다. `match`는 `same`(같은 일), `typing`(이름 일부), `near`(가까운 직업), `maybe`(비슷한 이름), `none`(가까운 직업 없음), `miss`(못 찾음), `claude`(클로드가 고름)입니다. `miss`, `none`, `claude`는 사전을 채울 목록이고, `job_search`는 있는데 `job_search_click`이 없으면 결과를 보고도 누르지 않은 검색입니다. 보고서에서 낱말별로 보려면 `search_term`과 `match`를 맞춤 측정기준으로 등록해야 합니다.
+GA4에 이벤트 두 가지가 남습니다. 입력이 1.5초 멈추면 `job_search`(`search_term`, `match`), 결과를 누르면 `job_search_click`(`job`까지)입니다. `match`는 `same`(같은 일), `typing`(이름 일부), `near`(가까운 직업), `maybe`(비슷한 이름), `none`(가까운 직업 없음), `miss`(못 찾음), `claude`(클로드가 고름), `typo`(오타를 바로잡음)입니다. `miss`, `none`, `claude`는 사전을 채울 목록이고, `job_search`는 있는데 `job_search_click`이 없으면 결과를 보고도 누르지 않은 검색입니다. 보고서에서 낱말별로 보려면 `search_term`과 `match`를 맞춤 측정기준으로 등록해야 합니다.
 
 직함을 직업에 이은 것은 웬즈데이터의 판단이고 보고서의 분류가 아닙니다.
 
 ## 클로드 연결
 
-사전에서 못 찾은 직함(`miss`)만 [`worker/job-match`](../../worker/job-match/README.md)의 중계 서버에 물어봅니다. 서버 주소는 `job-search.js` 위쪽의 `ASK`이고, 비워 두면 묻지 않습니다. 서버가 답하지 않으면 원래의 '찾지 못했습니다' 안내가 그대로 나옵니다.
+사전에서 뚜렷한 답을 못 찾은 직함(`miss`, `maybe`)만 [`worker/job-match`](../../worker/job-match/README.md)의 중계 서버에 물어봅니다. 서버 주소는 `job-search.js` 위쪽의 `ASK`이고, 비워 두면 묻지 않습니다. 서버가 답하지 않으면 원래의 '찾지 못했습니다' 안내가 그대로 나옵니다.
 
 ## 공유 칸
 

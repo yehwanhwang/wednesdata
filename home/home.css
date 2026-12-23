@@ -4,10 +4,6 @@
    Everything inside the page is scoped to #wednesdata-home: the id outranks the Source theme's .gh-content rules
    and the site's code injection, which forces Spoqa Han Sans Neo with !important on element selectors. */
 
-/* Nanum Pen Script for the handwritten line on the hero card. text= limits the download to the glyphs of that
-   line (예를 들면, 이런 숫자를 보냅니다); add a character here before writing it into .wd-pen. */
-@import url('https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&display=swap&text=%20%2C%EB%83%85%EB%8B%88%EB%8B%A4%EB%93%A4%EB%9F%B0%EB%A5%BC%EB%A9%B4%EB%B3%B4%EC%88%AB%EC%98%88%EC%9D%B4%EC%9E%90');
-
 /* Ghost page frame (Source theme): no title block, the card spans the whole width,
    no line under the menu and no gap above the footer, so the header and the hero read as one dark block */
 .gh-article-header { display: none !important; }
@@ -40,13 +36,14 @@
 #wednesdata-home .wd-more { font-size: var(--wd-body); font-weight: 700; white-space: nowrap; }
 #wednesdata-home .wd-more:hover { text-decoration: underline; }
 
-/* Hero: starts in the navigation bar's #1b1b1b and darkens only slightly toward the bottom */
-#wednesdata-home .wd-hero { background: #1b1b1b; color: #ffffff; padding: 72px 0 88px; }
-#wednesdata-home .wd-hero-in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 440px); column-gap: 72px; align-items: center; }
+/* Hero: one centred column, no picture (left-aligned on phones). It starts in the navigation bar's #1b1b1b and darkens only slightly toward the bottom */
+#wednesdata-home .wd-hero { background: #1b1b1b; color: #ffffff; padding: 56px 0 72px; }
+#wednesdata-home .wd-hero-in { text-align: center; }
+#wednesdata-home .wd-hero-text { max-width: 720px; margin: 0 auto; }
 #wednesdata-home .wd-eyebrow { font-size: var(--wd-title); font-weight: 700; line-height: 1.5; color: #ffcc00; }
 #wednesdata-home .wd-hero h1 { margin-top: 16px; font-size: var(--wd-display); line-height: 1.22; font-weight: 700; letter-spacing: -0.025em; color: #ffffff; }
-#wednesdata-home .wd-lead { margin-top: 24px; max-width: 32em; font-size: var(--wd-title); line-height: 1.75; color: #cfcfcf; }
-#wednesdata-home .wd-signup { margin-top: 36px; max-width: 520px; }
+#wednesdata-home .wd-lead { margin: 24px auto 0; max-width: 32em; text-wrap: balance; font-size: var(--wd-title); line-height: 1.75; color: #cfcfcf; }
+#wednesdata-home .wd-signup { margin: 36px auto 0; max-width: 520px; }
 #wednesdata-home .wd-hero-more { display: inline-block; margin-top: 28px; font-size: var(--wd-body); font-weight: 700; color: #cfcfcf; }
 #wednesdata-home .wd-hero-more:hover { color: #fff; text-decoration: underline; }
 #wednesdata-home .wd-fallback { margin-top: 28px; font-size: var(--wd-body); color: #cfcfcf; }
@@ -75,24 +72,6 @@
 #wednesdata-home .wd-form-error { display: none; margin-top: 12px; font-size: var(--wd-small); line-height: 1.5; color: #ff8a80; }
 #wednesdata-home .wd-form.error .wd-form-error { display: block; }
 #wednesdata-home .wd-form-error:empty::before { content: "메일을 보내지 못했습니다. 주소를 확인하고 다시 시도해 주세요."; }
-
-/* Example card beside the form: a handwritten line and one example drawn in HTML (text in the type scale,
-   two 10 by 10 grids as inline SVG), so its letters never outgrow the page's own headings */
-#wednesdata-home .wd-fact { display: flex; flex-direction: column; padding: 36px 36px 32px; border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 14px; background: #262626; box-shadow: 0 24px 56px rgba(0, 0, 0, 0.35); }
-#wednesdata-home .wd-pen, #wednesdata-home .wd-pen * { font-family: "Nanum Pen Script", "Spoqa Han Sans Neo", sans-serif !important; font-weight: 400; }
-#wednesdata-home .wd-pen { font-size: var(--wd-heading); line-height: 1.2; color: #ffffff; }
-#wednesdata-home .wd-pen-date { color: #ffcc00; }
-#wednesdata-home .wd-fact-kicker { margin-top: 24px; font-size: var(--wd-body); line-height: 1.5; font-weight: 500; color: #e0e0e0; }
-#wednesdata-home .wd-fact-title { margin-top: 2px; font-size: var(--wd-heading); line-height: 1.3; font-weight: 700; letter-spacing: -0.01em; color: #ffffff; }
-#wednesdata-home .wd-fact b { font-weight: 700; }
-#wednesdata-home .wd-on { color: #ffcc00; }
-#wednesdata-home .wd-fact-cols { margin-top: 24px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 32px; }
-#wednesdata-home .wd-fact-name { font-size: var(--wd-small); line-height: 1.5; color: #b0b0b0; }
-#wednesdata-home .wd-fact-num { font-size: var(--wd-small); line-height: 1.5; color: #b0b0b0; }
-#wednesdata-home .wd-fact-num b { margin-left: 2px; font-size: var(--wd-title); color: #ffffff; }
-#wednesdata-home .wd-fact-num b.wd-on { color: #ffcc00; }
-#wednesdata-home .wd-waffle { display: block; width: 100%; height: auto; margin-top: 10px; }
-#wednesdata-home .wd-fact-note { margin-top: 16px; font-size: var(--wd-small); line-height: 1.5; color: #8c8c8c; }
 
 /* Issues on work and pay, one line each (filled from /featured/rss/ by home.js) */
 /* In the page the link comes after the list (where a phone shows it); on wide screens it sits beside the heading */
@@ -177,16 +156,8 @@
 #wednesdata-home .wd-textarea:focus { outline: 3px solid rgba(255, 204, 0, 0.7); outline-offset: 2px; }
 #wednesdata-home .wd-cform .wd-btn { width: 100%; margin-top: 4px; }
 
-/* Small laptops: a narrower card and gap, so the first line of the h1 fits beside it at the display size */
-@media (max-width: 1239px) {
-  #wednesdata-home .wd-hero-in { grid-template-columns: minmax(0, 1fr) minmax(0, 380px); column-gap: 48px; }
-  #wednesdata-home .wd-fact { padding: 32px 28px 28px; }
-}
-
-/* Narrow screens: one column hero */
+/* Narrow screens */
 @media (max-width: 959px) {
-  #wednesdata-home .wd-hero-in { grid-template-columns: minmax(0, 1fr); row-gap: 48px; }
-  #wednesdata-home .wd-fact { max-width: 520px; }
   #wednesdata-home .wd-points { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   #wednesdata-home .wd-split, #wednesdata-home .wd-ask { grid-template-columns: minmax(0, 1fr); row-gap: 40px; }
   #wednesdata-home .wd-split .wd-box { max-width: 520px; }
@@ -198,15 +169,13 @@
   #wednesdata-home:not([data-ready]) { padding: 48px 20px; }
   #wednesdata-home .wd-in { padding: 0 20px; }
   #wednesdata-home .wd-sec { padding: 64px 0; }
-  #wednesdata-home .wd-hero { padding: 40px 0 56px; }
+  #wednesdata-home .wd-hero { padding: 40px 0 48px; }
+  #wednesdata-home .wd-hero-in { text-align: left; }
   #wednesdata-home .wd-hero h1 { margin-top: 12px; line-height: 1.28; }
-  #wednesdata-home .wd-lead { margin-top: 16px; }
-  #wednesdata-home .wd-signup { margin-top: 24px; }
+  #wednesdata-home .wd-lead { margin: 16px 0 0; text-wrap: wrap; }
+  #wednesdata-home .wd-signup { margin: 24px 0 0; }
   #wednesdata-home .wd-form-row { flex-direction: column; }
   #wednesdata-home .wd-btn { width: 100%; }
-  #wednesdata-home .wd-hero-in { row-gap: 40px; }
-  #wednesdata-home .wd-fact { max-width: none; padding: 28px 24px 24px; }
-  #wednesdata-home .wd-fact-cols { column-gap: 24px; }
   #wednesdata-home .wd-picks-in { grid-template-columns: minmax(0, 1fr); }
   #wednesdata-home .wd-picks-in .wd-more { grid-column: 1; grid-row: 3; justify-self: start; margin-top: 20px; }
   #wednesdata-home .wd-picks { margin-top: 20px; }

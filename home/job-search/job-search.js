@@ -1,7 +1,7 @@
 /* 일자리 전망(/job-outlook/wef-2027…) 글에 '내 직업 찾기' 검색창을 넣는다.
    Ghost 코드 주입(footer)에서 불러온다. 대표 이미지 바로 아래에 들어가고, 검색 사전은 같은 폴더의 jobs.json이다.
-   직업 쪽에는 '비슷한 직업' 목록 다음에 공유 칸도 넣는다.
-   jobs.json을 읽지 못하면 아무것도 넣지 않는다(글에 있던 검색 링크와 목록은 그대로 작동). */
+   직업 쪽에는 '비슷한 직업' 목록 다음에 공유 칸도 넣고, 글 끝의 구독 문단과 버튼을 직업별 알림 칸으로 바꾼다.
+   jobs.json을 읽지 못하면 아무것도 넣지 않는다(글에 있던 검색 링크와 목록, 구독 버튼은 그대로 작동). */
 (function () {
   if (!/^\/job-outlook\/wef-2027/.test(location.pathname) || !window.fetch) return;
   var me = document.currentScript;
@@ -36,7 +36,18 @@
     '.wdjs-share button{height:48px;margin:0;padding:0 20px;border:2px solid #1b1b1b;border-radius:6px;background:transparent;color:#1b1b1b;font:inherit;font-weight:700;line-height:1;cursor:pointer}' +
     '.wdjs-share button:first-child{background:#1b1b1b;color:#fff}' +
     '.wdjs-share button:focus-visible{outline:3px solid #fff;outline-offset:2px}' +
-    '@media(max-width:480px){.wdjs-share strong{font-size:20px}.wdjs-share button{flex:1 1 auto;padding:0 14px}}';
+    '.gh-content>.wdjs-alert{margin:44px 0 0;padding:26px 24px 24px;background:#f4f4f4;color:#1b1b1b;font-size:16px;line-height:1.6;word-break:keep-all}' +
+    '.wdjs-alert strong{display:block;font-size:22px;line-height:1.4}' +
+    '.wdjs-alert p{margin:6px 0 18px}' +
+    '.wdjs-alert form{display:flex;gap:10px;margin:0}' +
+    '.wdjs-alert input{flex:1 1 auto;min-width:0;height:48px;margin:0;padding:0 14px;border:2px solid #1b1b1b;border-radius:6px;background:#fff;color:#1b1b1b;font:inherit;-webkit-appearance:none;appearance:none}' +
+    '.wdjs-alert input::placeholder{color:#767676;opacity:1}' +
+    '.wdjs-alert input:focus,.wdjs-alert button:focus-visible{outline:3px solid #ffcc00;outline-offset:0}' +
+    '.wdjs-alert button{flex:none;height:48px;margin:0;padding:0 20px;border:0;border-radius:6px;background:#1b1b1b;color:#fff;font:inherit;font-weight:700;line-height:1;cursor:pointer}' +
+    '.wdjs-alert button:disabled{opacity:.6;cursor:default}' +
+    '.wdjs-alert .wdjs-said{margin:12px 0 0}' +
+    '.wdjs-alert .wdjs-said:empty{display:none}' +
+    '@media(max-width:480px){.wdjs-share strong,.wdjs-alert strong{font-size:20px}.wdjs-share button{flex:1 1 auto;padding:0 14px}.wdjs-alert form{flex-direction:column}.wdjs-alert input{flex:none;width:100%}}';
 
   var S = 0xAC00, L = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ', V = 'ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ',
     T = ['', 'ㄱ', 'ㄲ', 'ㄱㅅ', 'ㄴ', 'ㄴㅈ', 'ㄴㅎ', 'ㄷ', 'ㄹ', 'ㄹㄱ', 'ㄹㅁ', 'ㄹㅂ', 'ㄹㅅ', 'ㄹㅌ', 'ㄹㅍ', 'ㄹㅎ', 'ㅁ', 'ㅂ', 'ㅂㅅ', 'ㅅ', 'ㅆ', 'ㅇ', 'ㅈ', 'ㅊ', 'ㅋ', 'ㅌ', 'ㅍ', 'ㅎ'];
@@ -152,15 +163,19 @@
 
   function track(name, data) { if (typeof window.gtag === 'function') window.gtag('event', name, data); }
 
+  function here(data) {
+    var slug = location.pathname.split('/')[2];
+    return data.jobs.filter(function (j) { return j[1] === slug; })[0];
+  }
+
   // 막 읽은 직업의 판정을 '내 직업은 이렇대요'로 공유하게 한다. 직업군 목록 앞, 결과를 다 본 자리에 넣는다
   function share(data, article) {
-    var slug = location.pathname.split('/')[2], job, before;
-    data.jobs.forEach(function (j) { if (j[1] === slug) job = j; });
+    var job = here(data), before;
     Array.prototype.forEach.call(article.querySelectorAll('.gh-content > h3'), function (h) {
       if (!before && /의 전망$/.test(h.textContent.trim())) before = h;
     });
     if (!job || !before) return;
-    var url = location.origin + '/job-outlook/' + slug + '/?ref=share';
+    var url = location.origin + '/job-outlook/' + job[1] + '/?ref=share';
     // 판정을 친구에게 말하듯 잇는다. '채용 중'과 '채용 동결'은 '이래요'로 자연스럽다
     var says = {
       '인재 쟁탈전': ['내 직업을 두고 ', '인재 쟁탈전이 벌어진대요'],
@@ -220,6 +235,50 @@
     before.parentNode.insertBefore(box, before);
   }
 
+  // 글 끝의 뉴스레터 소개와 구독 버튼을 '이 직업의 새 숫자가 나오면 메일로'로 바꾼다. 가입한 사람에게는 '직업: 이름' 라벨이 붙는다
+  function alertMe(data, article) {
+    var job = here(data), link = article.querySelector('.gh-content > .kg-button-card a[href$="#/portal/signup/free"]');
+    if (!job || !link) return;
+    var card = link.parentNode, intro = card.previousElementSibling;
+    var box = el('aside', 'wdjs-alert'), form = el('form'), input = el('input'), send = el('button', '', '메일로 받기');
+    var said = el('p', 'wdjs-said');
+    box.appendChild(el('strong', '', job[0] + '의 새 숫자가 나오면 메일로 보내 드립니다'));
+    box.appendChild(el('p', '', '이 직업의 숫자가 담긴 자료가 나올 때 알려 드리고, 매주 수요일 아침에는 커리어 트렌드를 숫자로 읽는 뉴스레터 웬즈데이터를 보내 드립니다.'));
+    input.type = 'email'; input.name = 'email'; input.required = true; input.autocomplete = 'email';
+    input.placeholder = '이메일 주소'; input.setAttribute('aria-label', '이메일 주소');
+    send.type = 'submit'; said.setAttribute('role', 'status');
+    form.appendChild(input); form.appendChild(send); box.appendChild(form); box.appendChild(said);
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      send.disabled = true; send.textContent = '보내는 중…'; said.textContent = '';
+      join(input.value.trim(), '직업: ' + job[0]).then(function () {
+        track('job_alert', { item_id: job[0] });
+        form.remove();
+        said.textContent = '메일을 보냈습니다. 받은편지함에서 메일 속 링크를 눌러야 구독이 끝납니다.';
+      }, function () {
+        send.disabled = false; send.textContent = '메일로 받기';
+        said.textContent = '메일을 보내지 못했습니다. 주소를 확인하고 다시 눌러 주세요.';
+      });
+    });
+    card.parentNode.insertBefore(box, card);
+    card.remove();
+    if (intro && intro.tagName === 'P') intro.remove();
+  }
+
+  // Ghost의 Portal은 페이지가 열릴 때 있던 폼에만 가입 처리를 붙인다. 나중에 넣은 폼이라 Portal과 같은 주소로 직접 보낸다
+  function join(email, label) {
+    var body = { email: email, emailType: 'signup', labels: [label], autoRedirect: true };
+    try {
+      var seen = JSON.parse(sessionStorage.getItem('ghost-history'));
+      if (Array.isArray(seen)) body.urlHistory = seen; // 어느 글을 보고 가입했는지
+    } catch (e) { /* 없어도 가입은 된다 */ }
+    function ok(r) { return r.ok ? r : Promise.reject(r.status); }
+    return fetch('/members/api/integrity-token/').then(ok).then(function (r) { return r.text(); }).then(function (token) {
+      body.integrityToken = token;
+      return fetch('/members/api/send-magic-link/', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+    }).then(ok);
+  }
+
   function start(data) {
     var article = document.querySelector('.gh-article');
     var image = article && article.querySelector('.gh-article-image');
@@ -239,6 +298,7 @@
     box.appendChild(label); box.appendChild(input); box.appendChild(live);
     if (image) image.parentNode.insertBefore(box, image.nextSibling); else header.appendChild(box);
     share(data, article);
+    alertMe(data, article);
 
     // 받침이 있으면 '과', 없거나 한글이 아니면 '와'
     function wa(word) {
